@@ -1,0 +1,1811 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 정미년 · 무료 이름풀이 | 내 이름에 숨은 대운은?</title>
+<meta name="description" content="이름과 출생연도만 넣으면 1초 만에 오행·음양·2027 정미년 운세를 풀어 드리는 무료 이름풀이. 가입·광고 없이 브라우저에서 바로 풀이됩니다.">
+<meta name="theme-color" content="#F7F3EA">
+<meta property="og:title" content="2027 정미년 · 무료 이름풀이 | 내 이름에 숨은 대운은?">
+<meta property="og:description" content="이름 3자 입력 · 1초 만에 오행·운세 풀이! 가입 없음 · 광고 없음 · 무료">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23A9372B'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='%23F7F3EA' font-family='serif'%3E%E5%90%8D%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --hanji:#F7F3EA; --hanji-deep:#EFE8D8; --card:#FFFDF7; --card-2:#FBF7EC;
+  --ink:#22201D; --ink-soft:#4B453B; --muted:#7B7263;
+  --gold:#B48A3E; --gold-deep:#8E6B2A; --gold-bright:#D9B565; --gold-line:rgba(180,138,62,.38); --gold-line-strong:rgba(180,138,62,.62);
+  --seal:#A9372B; --seal-deep:#7E2A21;
+  --e-wood:#3E7A4E; --e-fire:#B5402F; --e-earth:#B48A3E; --e-metal:#9A8A62; --e-water:#2E4057;
+  --radius:8px;
+  --shadow:0 14px 34px rgba(34,32,29,.075), 0 2px 6px rgba(34,32,29,.04);
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Noto Sans JP","Noto Sans CJK JP","Malgun Gothic","Yu Gothic",sans-serif;
+  --serif:"Noto Serif KR","Noto Serif CJK KR","Noto Serif JP","Noto Serif CJK JP","Nanum Myeongjo","AppleMyungjo","Batang","Yu Mincho",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--hanji);color:var(--ink);font-family:var(--sans);line-height:1.68;letter-spacing:-.01em;font-size:16px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .35 0 0 0 0 .22 0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:var(--gold-deep)}
+[hidden]{display:none !important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.nw{white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:30;background:rgba(247,243,234,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--gold-line)}
+.header-in{max-width:1060px;margin:0 auto;padding:11px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-seal{flex:none;width:38px;height:38px;border-radius:7px;background:var(--seal);color:#F7F3EA;display:grid;place-items:center;font-family:var(--serif);font-size:25px;font-weight:700;line-height:1;box-shadow:inset 0 0 0 1.5px rgba(247,243,234,.35), 0 2px 5px rgba(126,42,33,.28)}
+.brand-text{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-eyebrow{font-size:10.5px;letter-spacing:.16em;color:var(--gold-deep);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-name{font-family:var(--serif);font-size:15.5px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-switch{flex:none;display:flex;padding:3px;border:1px solid var(--gold-line-strong);border-radius:999px;background:var(--card);gap:2px}
+.lang-btn{border:0;background:transparent;padding:6px 13px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--muted);transition:background .18s,color .18s}
+.lang-btn.is-active{background:var(--ink);color:var(--hanji)}
+
+/* ---------- layout ---------- */
+main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 16px 54px}
+.hero{text-align:center;padding:44px 6px 26px}
+.eyebrow{margin:0 0 14px;font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--gold-deep);text-transform:uppercase}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,8.4vw,58px);line-height:1.2;letter-spacing:-.035em;margin:0 0 18px;color:var(--ink);word-break:keep-all}
+.hero h1 .accent{color:var(--gold-deep);font-variant-numeric:tabular-nums}
+.hero-sub{margin:0 auto;max-width:560px;font-size:15.5px;color:var(--ink-soft);line-height:1.75;word-break:keep-all}
+.hero-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px auto 0;max-width:260px;color:var(--gold)}
+.hero-rule::before,.hero-rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-line-strong))}
+.hero-rule::after{background:linear-gradient(90deg,var(--gold-line-strong),transparent)}
+.hero-rule span{font-size:11px;letter-spacing:.4em}
+
+/* ---------- form card ---------- */
+.form-card{position:relative;max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--gold-line);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 22px 24px;overflow:hidden}
+.form-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright) 45%,var(--gold-deep))}
+.form-card h2{font-family:var(--serif);font-size:clamp(22px,5.6vw,28px);font-weight:700;letter-spacing:-.02em;text-align:center;margin:0 0 8px}
+.form-hint{text-align:center;color:var(--muted);font-size:13.5px;margin:0 0 22px;word-break:keep-all}
+.field{margin-bottom:16px}
+.field-label{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;letter-spacing:.02em;margin-bottom:7px;color:var(--ink)}
+.field-label .dot{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:none}
+.field-label .opt{font-weight:600;color:var(--muted);font-size:12px}
+.input-wrap{position:relative}
+.text-input,.year-select{width:100%;height:56px;border:1.5px solid #D8CDB6;border-radius:6px;background:#FCF9F1;padding:0 16px;font-size:20px;font-weight:600;letter-spacing:.01em;outline:none;transition:border-color .18s, box-shadow .18s, background .18s;-webkit-appearance:none;appearance:none}
+.text-input::placeholder{color:#A69C89;font-weight:500}
+.text-input:focus,.year-select:focus{border-color:var(--gold);background:#FFFEFA;box-shadow:0 0 0 3px rgba(180,138,62,.16)}
+.text-input.has-clear{padding-right:48px}
+.clear-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:22px;line-height:1;display:none;place-items:center}
+.clear-btn.show{display:grid}
+.clear-btn:hover{background:var(--hanji-deep)}
+.year-select{padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%238E6B2A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;font-size:17px}
+.help{font-size:12.5px;color:var(--muted);margin:6px 0 0;line-height:1.55}
+.error{font-size:13px;color:var(--seal);font-weight:700;margin:6px 0 0;display:flex;align-items:flex-start;gap:6px}
+.error::before{content:"!";flex:none;width:16px;height:16px;border-radius:50%;background:var(--seal);color:#fff;font-size:11px;display:grid;place-items:center;margin-top:3px;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:6px;font-weight:800;letter-spacing:.01em;border:1.5px solid transparent;transition:transform .12s, box-shadow .18s, background .18s, border-color .18s;text-align:center}
+.btn:active{transform:translateY(1px) scale(.995)}
+.btn-primary{width:100%;height:60px;margin-top:8px;background:var(--ink);color:var(--hanji);font-size:19px;box-shadow:0 8px 20px rgba(34,32,29,.22)}
+.btn-primary:hover{background:#302C27}
+.btn-primary .seal-glyph{width:30px;height:30px;border-radius:5px;background:var(--seal);color:#F7F3EA;font-family:var(--serif);font-size:19px;display:grid;place-items:center;line-height:1;box-shadow:inset 0 0 0 1px rgba(247,243,234,.35)}
+.samples{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--gold-line)}
+.samples-label{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.04em;margin-right:2px}
+.chip{border:1px solid var(--gold-line-strong);background:#FCF9F1;color:var(--ink-soft);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:700;transition:background .15s,border-color .15s,color .15s}
+.chip:hover{background:var(--hanji-deep);border-color:var(--gold);color:var(--ink)}
+
+/* ---------- result ---------- */
+.result{margin-top:34px;scroll-margin-top:76px}
+.result-head{position:relative;text-align:center;padding:26px 16px 20px;background:var(--card);border:1px solid var(--gold-line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.result-head::before,.result-head::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold-line-strong),transparent)}
+.result-head::before{top:9px}.result-head::after{bottom:9px}
+.result-head .stamp{position:absolute;right:16px;top:16px;width:52px;height:52px;border:2.5px solid var(--seal);border-radius:6px;color:var(--seal);font-family:var(--serif);font-size:33px;font-weight:700;display:grid;place-items:center;line-height:1;transform:rotate(-7deg);opacity:.86;background:rgba(169,55,43,.04)}
+.result-head .eyebrow{margin-bottom:8px}
+.result-name{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.12;margin:0 0 14px;word-break:keep-all}
+.meta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.meta-chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ink-soft);background:var(--card-2);border:1px solid var(--gold-line);border-radius:999px;padding:5px 12px;line-height:1.4}
+.meta-chip b{color:var(--gold-deep)}
+
+.result-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+.panel{background:var(--card);border:1px solid var(--gold-line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 18px 20px;min-width:0}
+.panel-head{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+.panel-head .diamond{flex:none;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);margin-right:2px}
+.panel h3{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.35}
+.panel-sub{font-size:12.5px;color:var(--muted);margin:0 0 16px;padding-left:17px;line-height:1.55;word-break:keep-all}
+
+/* element bars */
+.el-bars{display:flex;flex-direction:column;gap:11px}
+.el-row{display:grid;grid-template-columns:72px 1fr 48px;align-items:center;gap:10px}
+.el-name{display:flex;align-items:center;gap:7px;font-weight:800;font-size:15px;white-space:nowrap}
+.el-glyph{font-family:var(--serif);font-style:normal;font-size:19px;line-height:1;width:24px;text-align:center}
+.el-track{display:block;height:15px;border-radius:8px;background:var(--hanji-deep);overflow:hidden;box-shadow:inset 0 1px 2px rgba(34,32,29,.08)}
+.el-fill{display:block;height:100%;width:0;border-radius:8px;transition:width .9s cubic-bezier(.22,.8,.26,1)}
+.el-pct{text-align:right;font-size:13px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.el-note{margin:16px 0 0;padding:12px 14px;background:var(--card-2);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:14px;line-height:1.65;color:var(--ink-soft);word-break:keep-all}
+.el-note b{color:var(--ink)}
+
+/* yin yang */
+.yin{margin-top:18px;padding-top:16px;border-top:1px dashed var(--gold-line)}
+.yin-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.yin-head h4{font-family:var(--serif);font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em}
+.yin-count{font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.yin-bar{display:flex;height:12px;border-radius:7px;overflow:hidden;background:var(--hanji-deep)}
+.yin-bar .y{background:linear-gradient(90deg,#C79F52,#B48A3E);width:0;transition:width .9s cubic-bezier(.22,.8,.26,1)}
+.yin-bar .i{background:#4A443A;flex:1}
+.yin p{margin:9px 0 0;font-size:13.5px;color:var(--ink-soft);line-height:1.6;word-break:keep-all}
+
+/* char rows */
+.char-list{display:flex;flex-direction:column;gap:15px}
+.char-row{display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center}
+.char-glyph{width:54px;height:54px;border-radius:8px;background:var(--card-2);border:1px solid var(--gold-line);display:grid;place-items:center;font-family:var(--serif);font-size:30px;font-weight:700;line-height:1;color:var(--ink)}
+.char-body{min-width:0}
+.char-chips{display:flex;flex-wrap:wrap;gap:5px 6px;margin-bottom:7px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--ink-soft);background:var(--card-2);border:1px solid var(--gold-line);border-radius:4px;padding:2px 7px;line-height:1.5;white-space:nowrap}
+.tag b{font-weight:800;color:var(--muted);font-size:11px}
+.tag .edot{width:8px;height:8px;border-radius:50%;flex:none}
+.tag.ucode{color:var(--muted);font-weight:600;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.01em}
+.char-bar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--hanji-deep)}
+.char-bar span{display:block;height:100%;width:0;transition:width .8s cubic-bezier(.22,.8,.26,1)}
+
+/* fortune */
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f-tile{background:var(--card-2);border:1px solid var(--gold-line);border-radius:8px;padding:13px 13px 12px;min-width:0}
+.f-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:2px}
+.f-name{font-size:13px;font-weight:800;color:var(--ink-soft);letter-spacing:.02em}
+.f-tier{font-size:11px;font-weight:800;color:var(--gold-deep);background:rgba(180,138,62,.14);border:1px solid var(--gold-line);border-radius:999px;padding:1px 8px;line-height:1.6;white-space:nowrap}
+.f-score{display:flex;align-items:baseline;gap:2px;line-height:1;margin-bottom:7px}
+.f-score b{font-family:var(--serif);font-size:36px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.f-score span{font-size:12px;font-weight:700;color:var(--muted)}
+.f-note{margin:0;font-size:12px;line-height:1.55;color:var(--muted);word-break:keep-all}
+
+/* lucky */
+.lucky-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.l-tile{display:flex;align-items:center;gap:11px;background:var(--card-2);border:1px solid var(--gold-line);border-radius:8px;padding:11px 12px;min-width:0}
+.l-tile.l-wide{grid-column:1 / -1}
+.l-key{flex:none;min-width:32px;height:32px;padding:0 7px;border-radius:6px;background:var(--seal);color:#F7F3EA;font-family:var(--serif);font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1;white-space:nowrap}
+.l-txt{min-width:0;display:flex;flex-direction:column;line-height:1.4}
+.l-txt small{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.03em;margin-bottom:1px}
+.l-txt b{font-size:15px;font-weight:800;letter-spacing:-.01em;word-break:keep-all}
+.l-txt em{font-style:normal;font-size:11.5px;color:var(--muted);font-weight:600;margin-top:1px;word-break:keep-all}
+.l-swatch{flex:none;margin-left:auto;width:26px;height:26px;border-radius:50%;background:var(--c);border:1px solid rgba(34,32,29,.22);box-shadow:inset 0 0 0 3px rgba(255,255,255,.55)}
+.l-tip{grid-column:1 / -1;margin:2px 0 0;font-size:13px;color:var(--ink-soft);line-height:1.65;word-break:keep-all}
+
+/* blessing */
+.panel-bless{position:relative;background:linear-gradient(180deg,#FFFDF7, #FBF6EA);overflow:hidden}
+.panel-bless::after{content:"名";position:absolute;right:14px;bottom:2px;font-family:var(--serif);font-size:98px;line-height:1;color:rgba(169,55,43,.07);pointer-events:none}
+.bless-text{position:relative;margin:8px 0 0;font-family:var(--serif);font-size:clamp(17px,4.6vw,20px);line-height:1.95;letter-spacing:-.01em;color:var(--ink);word-break:keep-all;z-index:1}
+.bless-text .q{color:var(--gold);font-size:1.35em;line-height:0;vertical-align:-.12em;margin-right:2px}
+.bless-sign{margin:14px 0 0;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--gold-deep)}
+
+/* method */
+.method{margin-top:16px;border-top:1px dashed var(--gold-line);padding-top:12px}
+.method summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--muted);list-style:none;display:flex;align-items:center;gap:6px}
+.method summary::-webkit-details-marker{display:none}
+.method summary::before{content:"+";font-weight:800;color:var(--gold-deep);width:14px;display:inline-block;text-align:center}
+.method[open] summary::before{content:"−"}
+.method p{margin:10px 0 0;font-size:12px;line-height:1.75;color:var(--muted);word-break:keep-all}
+.method .ucodes{margin-top:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.01em;color:var(--muted)}
+
+/* actions */
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.btn-save{grid-column:1 / -1;height:56px;background:var(--ink);color:var(--hanji);font-size:16.5px;box-shadow:0 8px 20px rgba(34,32,29,.2)}
+.btn-save:hover{background:#302C27}
+.btn-outline{height:50px;background:var(--card);border-color:var(--gold-line-strong);color:var(--ink);font-size:14.5px}
+.btn-outline:hover{background:var(--card-2);border-color:var(--gold)}
+.action-note{grid-column:1 / -1;text-align:center;font-size:12px;color:var(--muted);margin:2px 0 0}
+.btn-reset{grid-column:1 / -1;justify-self:center;margin-top:4px;border:0;background:transparent;color:var(--muted);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:8px 12px}
+.btn-reset:hover{color:var(--ink)}
+.btn-ico{font-size:16px;line-height:1}
+
+/* steps */
+.steps{margin-top:38px}
+.steps h2{font-family:var(--serif);font-size:21px;font-weight:700;text-align:center;margin:0 0 18px;letter-spacing:-.02em}
+.steps-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.step{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--gold-line);border-radius:var(--radius);padding:15px 15px}
+.step-n{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-deep);font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.02em;display:grid;place-items:center;line-height:1;padding:0;text-align:center;font-variant-numeric:tabular-nums}
+.step b{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em;margin-bottom:2px}
+.step-d{display:block;font-size:12.5px;color:var(--muted);line-height:1.6;word-break:keep-all}
+
+/* footer */
+.site-footer{position:relative;z-index:1;margin-top:20px;background:var(--ink);color:#E9E0CC;padding:30px 18px 34px;text-align:center}
+.site-footer::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold-deep),var(--gold-bright) 50%,var(--gold-deep))}
+.footer-in{max-width:680px;margin:0 auto}
+.footer-main{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:-.01em;margin:0 0 10px;color:#F5ECDA;word-break:keep-all}
+.footer-sub{font-size:12.5px;line-height:1.8;color:#B7AE9B;margin:0;word-break:keep-all}
+.footer-mark{margin-top:16px;font-size:11px;letter-spacing:.22em;color:var(--gold-bright);opacity:.75}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:var(--ink);color:var(--hanji);padding:12px 20px;border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 12px 30px rgba(34,32,29,.32);opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:60;max-width:calc(100vw - 32px);text-align:center;line-height:1.45}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{animation:rise .5s cubic-bezier(.22,.8,.26,1) both}/* 일본어 등 공백 없는 문장이 넘치지 않도록 */
+.hero-sub,.form-hint,.panel-sub,.el-note,.yin p,.f-note,.l-tip,.bless-text,.step-d,.footer-main,.footer-sub,.method p,.flow-gist,.flow-name,.flow-stage,.suri-text,.suri-tip,.suri-meta,.suri-formula,.suri-summary p,.suri-summary h4,.suri-hint,.stroke-preview,.field-note{overflow-wrap:anywhere}
+html[lang="ja"] :is(.hero h1,.hero-sub,.form-hint,.panel-sub,.el-note,.yin p,.f-note,.l-txt b,.l-txt em,.l-tip,.bless-text,.step-d,.footer-main,.footer-sub,.method p,.flow-gist,.flow-name,.flow-stage,.suri-text,.suri-tip,.suri-meta,.suri-formula,.suri-summary p,.suri-summary h4,.suri-hint,.stroke-preview,.field-note){word-break:normal}
+html[lang="ja"] .nw{white-space:nowrap}
+
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+/* desktop */
+@media (min-width:860px){
+  .hero{padding:64px 6px 34px}
+  .form-card{padding:36px 34px 28px}
+  .result-grid{grid-template-columns:1fr 1fr;gap:18px}
+  .panel{padding:26px 24px 24px}
+  .panel-bless{grid-column:1 / -1}
+  .steps-grid{grid-template-columns:repeat(3,1fr)}
+  .actions{grid-template-columns:1.4fr 1fr 1fr;align-items:center;max-width:760px;margin-left:auto;margin-right:auto}
+  .btn-save{grid-column:auto}
+  .action-note{order:5}
+  .btn-reset{grid-column:1 / -1}
+}
+@media (max-width:380px){
+  .brand-name{display:none}
+  .panel{padding:20px 14px 18px}
+  .f-score b{font-size:32px}
+  .el-row{grid-template-columns:64px 1fr 42px;gap:8px}
+}
+/* ---------- 한자·획수 입력 보조 ---------- */
+.hanja-picker{margin-top:10px;padding:12px 12px 10px;background:var(--card-2);border:1px solid var(--gold-line);border-radius:6px}
+.hp-title{font-size:12px;font-weight:800;color:var(--gold-deep);letter-spacing:.02em;margin-bottom:8px}
+.hp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}
+.hp-row{display:flex;align-items:center;gap:6px;min-width:0}
+.hp-char{flex:none;width:30px;height:36px;display:grid;place-items:center;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);background:var(--card);border:1px solid var(--gold-line);border-radius:5px}
+.hp-select{flex:1;min-width:0;height:36px;border:1px solid var(--gold-line-strong);border-radius:5px;background:var(--card);font-size:12.5px;font-weight:700;padding:0 4px;appearance:none;-webkit-appearance:none;text-align:center}
+.hp-none{font-size:12px;color:var(--muted)}
+.stroke-preview{margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--ink-soft);line-height:1.65;word-break:keep-all}
+.stroke-preview b{color:var(--gold-deep)}
+.field-note{margin:6px 0 0;font-size:12px;color:var(--seal);font-weight:700;line-height:1.55;word-break:keep-all}
+
+/* ---------- 4격 흐름 / 수리 ---------- */
+.panel-wide{grid-column:1 / -1}
+.badge{display:inline-flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:2px 9px;line-height:1.6;white-space:nowrap;border:1px solid transparent}
+.badge.luck-4{background:var(--seal);color:#FBF3E4;border-color:var(--seal)}
+.badge.luck-3{background:rgba(180,138,62,.18);color:var(--gold-deep);border-color:var(--gold-line-strong)}
+.badge.luck-2{background:#EFEAE0;color:#6B6253;border-color:#D6CCB8}
+.badge.luck-1{background:transparent;color:#5E574D;border-color:#B9AF9C}
+.flow-track{display:grid;grid-template-columns:1fr;gap:16px;margin-top:4px}
+.flow-step{position:relative;background:var(--card-2);border:1px solid var(--gold-line);border-radius:8px;padding:13px 14px 12px;min-width:0}
+.flow-step::after{content:"↓";position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);color:var(--gold);font-size:12px;font-weight:800;line-height:1;z-index:2}
+.flow-step:last-child::after{display:none}
+.flow-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:2px}
+.flow-stage{font-size:13px;font-weight:800;color:var(--ink)}
+.flow-grid{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.flow-num{display:flex;align-items:baseline;gap:3px;line-height:1.05;margin:3px 0 1px}
+.flow-num b{font-family:var(--serif);font-size:34px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.flow-num span{font-size:11.5px;font-weight:700;color:var(--muted)}
+.flow-name{display:block;font-size:13px;font-weight:800;color:var(--ink-soft);margin-bottom:6px}
+.flow-bar{height:9px;border-radius:5px;background:var(--hanji-deep);overflow:hidden;margin-bottom:7px}
+.flow-bar i{display:block;height:100%;width:0;border-radius:5px;transition:width .9s cubic-bezier(.22,.8,.26,1)}
+.luck-4 .flow-bar i,.luck-4 .flow-fill{background:#A9372B}
+.luck-3 .flow-bar i,.luck-3 .flow-fill{background:#B48A3E}
+.luck-2 .flow-bar i,.luck-2 .flow-fill{background:#8C8170}
+.luck-1 .flow-bar i,.luck-1 .flow-fill{background:#5E574D}
+.flow-gist{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted);word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.suri-summary{margin-top:16px;padding:15px 15px 14px;background:linear-gradient(180deg,#FBF6EA,#F7F1E2);border:1px solid var(--gold-line);border-left:3px solid var(--gold);border-radius:0 8px 8px 0}
+.suri-summary h4{display:flex;align-items:center;gap:7px;font-family:var(--serif);font-size:16.5px;font-weight:700;margin:0 0 8px;letter-spacing:-.01em}
+.suri-summary h4 .diamond{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:none}
+.suri-summary p{margin:0 0 8px;font-size:13.5px;line-height:1.75;color:var(--ink-soft);word-break:keep-all}
+.suri-summary p:last-child{margin-bottom:0}
+.suri-summary .sum-year{padding-top:9px;border-top:1px dashed var(--gold-line);font-weight:700;color:var(--ink)}
+.suri-summary .sum-year b{color:var(--gold-deep);margin-right:4px}
+.suri-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.suri-card{position:relative;background:var(--card-2);border:1px solid var(--gold-line);border-radius:8px;padding:15px 15px 14px 18px;min-width:0;overflow:hidden}
+.suri-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px}
+.suri-card.luck-4::before{background:var(--seal)}
+.suri-card.luck-3::before{background:var(--gold)}
+.suri-card.luck-2::before{background:#8C8170}
+.suri-card.luck-1::before{background:#5E574D}
+.suri-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:2px}
+.suri-gridtag{font-size:12px;font-weight:800;color:var(--gold-deep);letter-spacing:.04em}
+.suri-num{display:flex;align-items:baseline;gap:3px;line-height:1.05}
+.suri-num b{font-family:var(--serif);font-size:40px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.suri-num span{font-size:12px;font-weight:700;color:var(--muted)}
+.suri-name{font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.01em;margin:0 0 8px;color:var(--ink)}
+.suri-text{margin:0 0 9px;font-size:13.5px;line-height:1.72;color:var(--ink-soft);word-break:keep-all}
+.suri-tip{margin:0;padding:9px 11px;background:rgba(180,138,62,.09);border-radius:6px;font-size:12.5px;line-height:1.65;color:var(--ink-soft);word-break:keep-all}
+.suri-tip b{display:inline-block;color:var(--gold-deep);font-weight:800;margin-right:5px}
+.suri-meta{margin:12px 0 0;font-size:12px;color:var(--muted);line-height:1.65;word-break:keep-all}
+.suri-meta b{color:var(--ink-soft)}
+.suri-formula{margin:10px 0 0;padding-top:9px;border-top:1px dashed var(--gold-line);font-size:11.5px;color:var(--muted);line-height:1.7;word-break:keep-all}
+.suri-hint{margin:0;font-size:13.5px;line-height:1.8;color:var(--ink-soft);word-break:keep-all}
+.suri-hint b{color:var(--ink)}
+@media (min-width:860px){
+  .flow-track{grid-template-columns:repeat(4,1fr);gap:22px}
+  .flow-step::after{content:"→";left:auto;right:-17px;bottom:auto;top:50%;transform:translateY(-50%)}
+  .suri-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-in">
+    <div class="brand">
+      <span class="brand-seal" aria-hidden="true">名</span>
+      <div class="brand-text">
+        <span class="brand-eyebrow" id="brandEyebrow">2027 정미년 · 이름풀이 3탄</span>
+        <span class="brand-name" id="brandName">이름으로 보는 새해 기운</span>
+      </div>
+    </div>
+    <div class="lang-switch" role="group" id="langSwitch" aria-label="언어 선택">
+      <button type="button" class="lang-btn is-active" data-lang="kr" aria-pressed="true">KR</button>
+      <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">JP</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow" id="heroEyebrow">전통 오행(五行) · 음양(陰陽) · 2027 정미년</p>
+    <h1 id="heroTitle">내 이름에 숨은<br><span class="accent">2027</span> 대운은?</h1>
+    <p class="hero-sub" id="heroSub">이름과 출생연도만 넣으면 0.1초 만에 오행·기운·새해 운세를 풀어 드립니다. 가입 없음 · 광고 없음 · 무료</p>
+    <div class="hero-rule" aria-hidden="true"><span>◆</span></div>
+  </section>
+
+  <section class="form-card" aria-labelledby="formTitle">
+    <h2 id="formTitle">당신의 이름을 풀어 보세요</h2>
+    <p class="form-hint" id="formHint">한글 이름 1~5자를 넣어 주세요. 출생연도는 선택이에요.</p>
+    <form id="nameForm" novalidate autocomplete="off">
+      <div class="field">
+        <label class="field-label" for="nameInput"><i class="dot" aria-hidden="true"></i><span id="nameLabel">이름</span></label>
+        <div class="input-wrap">
+          <input class="text-input" id="nameInput" name="name" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="16" placeholder="예: 박전석" aria-describedby="nameHelp nameError">
+          <button type="button" class="clear-btn" id="clearBtn" aria-label="입력 지우기">×</button>
+        </div>
+        <p class="help" id="nameHelp">한글 1~5자 (공백 제외)</p>
+        <p class="error" id="nameError" role="alert" hidden></p>
+      </div>
+      <div class="field" id="strokeField">
+        <label class="field-label" for="strokeInput"><i class="dot" aria-hidden="true"></i><span id="strokeLabel">한자·획수</span> <span class="opt" id="strokeOpt">선택</span></label>
+        <div class="input-wrap">
+          <input class="text-input" id="strokeInput" name="strokes" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="예: 牟 6, 智 12, 律 9 또는 6 12 9" aria-describedby="strokeHelp strokeNote">
+        </div>
+        <p class="help" id="strokeHelp">비워 두면 대표 인명 한자로 자동 추정해요. 아는 한자나 획수를 넣으면 원·형·이·정 4격이 더 정확해집니다.</p>
+        <p class="field-note" id="strokeNote" role="status" hidden></p>
+        <div class="hanja-picker" id="hanjaPicker" hidden></div>
+        <p class="stroke-preview" id="strokePreview" hidden></p>
+      </div>
+      <div class="field">
+        <label class="field-label" for="yearSelect"><i class="dot" aria-hidden="true"></i><span id="yearLabel">출생연도</span> <span class="opt" id="yearOpt">선택</span></label>
+        <select class="year-select" id="yearSelect" name="year" aria-describedby="yearHelp"></select>
+        <p class="help" id="yearHelp">넣으면 띠와 간지(干支)까지 함께 풀어 드려요.</p>
+      </div>
+      <button type="submit" class="btn btn-primary" id="submitBtn"><span class="seal-glyph" aria-hidden="true">卜</span><span id="submitLabel">이름 풀이하기</span></button>
+    </form>
+    <div class="samples" id="sampleRow" aria-label="예시 이름"></div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite"></section>
+
+  <section class="steps" id="stepsSection" aria-labelledby="stepsTitle">
+    <h2 id="stepsTitle">이렇게 풀어 드려요</h2>
+    <div class="steps-grid" id="stepsGrid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <p class="footer-main" id="footerMain">재미와 참고로 보는 전통 오행·이름풀이·새해 덕담입니다</p>
+    <p class="footer-sub" id="footerSub">운세는 재미로만 보고, 건강·투자·법률 같은 중요한 결정의 근거로 삼지 마세요. 입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 풀이됩니다.</p>
+    <p class="footer-mark">2027 丁未年 · 名</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="cardCanvas" width="1080" height="1920" hidden aria-hidden="true"></canvas>
+<noscript><p style="text-align:center;padding:20px">이 이름풀이는 자바스크립트가 켜져 있어야 동작합니다.</p></noscript>
+
+<script>
+/* ============================================================
+   2027 정미년 이름풀이 3탄 — 100% 로컬 JS 분석 엔진 (API 0원)
+   ============================================================ */
+const KANJI_TABLE = {"佐":[7,"土"],"藤":[18,"木"],"高":[10,"金"],"橋":[16,"木"],"田":[5,"金"],"中":[4,"水"],"山":[3,"土"],"本":[5,"木"],"鈴":[13,"土"],"木":[4,"火"],"渡":[12,"水"],"辺":[5,"木"],"伊":[6,"木"],"加":[5,"火"],"吉":[6,"土"],"松":[8,"火"],"井":[4,"木"],"上":[3,"木"],"林":[8,"木"],"清":[11,"火"],"水":[4,"火"],"崎":[11,"土"],"森":[12,"火"],"池":[6,"木"],"阿":[8,"木"],"部":[10,"木"],"石":[5,"木"],"川":[3,"火"],"前":[9,"火"],"小":[3,"木"],"岡":[8,"木"],"後":[9,"火"],"長":[8,"水"],"谷":[7,"金"],"坂":[7,"土"],"遠":[13,"金"],"青":[8,"木"],"西":[6,"水"],"福":[14,"木"],"太":[4,"金"],"三":[3,"火"],"浦":[10,"木"],"原":[10,"木"],"野":[11,"水"],"竹":[6,"金"],"金":[8,"火"],"和":[8,"火"],"宮":[10,"火"],"内":[4,"木"],"島":[10,"土"],"近":[8,"金"],"千":[3,"金"],"叶":[5,"火"],"倉":[10,"火"],"葉":[13,"木"],"畑":[9,"木"],"堀":[11,"木"],"尾":[7,"木"],"増":[14,"火"],"杉":[7,"土"],"平":[5,"金"],"大":[3,"木"],"入":[2,"木"],"江":[6,"木"],"伯":[7,"木"],"斎":[11,"土"],"柴":[10,"土"],"酒":[10,"土"],"工":[3,"火"],"横":[15,"土"],"安":[6,"土"],"丸":[3,"火"],"今":[4,"木"],"河":[8,"火"],"村":[7,"火"],"桜":[10,"土"],"菊":[12,"火"],"北":[5,"火"],"明":[8,"木"],"正":[5,"火"],"光":[6,"木"],"治":[8,"木"],"夫":[4,"木"],"男":[7,"木"],"雄":[12,"土"],"一":[1,"火"],"二":[2,"水"],"朗":[10,"木"],"介":[4,"土"],"助":[7,"土"],"郎":[9,"金"],"健":[10,"火"],"翔":[12,"火"],"海":[10,"木"],"斗":[4,"金"],"湊":[12,"火"],"颯":[14,"土"],"蓮":[13,"金"],"葵":[12,"木"],"里":[7,"土"],"奈":[8,"水"],"菜":[12,"水"],"花":[8,"木"],"香":[9,"火"],"織":[18,"木"],"姫":[9,"木"],"愛":[13,"木"],"結":[12,"土"],"衣":[6,"木"],"美":[9,"火"],"咲":[9,"土"],"子":[3,"火"],"乃":[2,"水"],"心":[4,"火"],"優":[17,"土"],"希":[7,"水"],"空":[8,"土"],"未":[5,"火"],"来":[7,"金"],"亜":[7,"木"],"理":[11,"金"],"沙":[7,"土"],"梨":[11,"金"],"華":[12,"木"],"彩":[11,"木"],"恵":[10,"火"],"麻":[11,"火"],"真":[10,"火"],"琴":[12,"火"],"音":[9,"木"],"舞":[14,"火"],"桃":[10,"火"],"杏":[7,"木"],"梅":[11,"木"],"楓":[13,"火"],"芽":[8,"火"],"依":[8,"土"],"萌":[12,"火"],"翠":[14,"火"],"藍":[18,"木"],"碧":[14,"木"],"凛":[15,"金"],"紬":[11,"金"],"栞":[10,"土"],"司":[5,"金"],"史":[5,"木"],"詩":[13,"木"],"歌":[14,"木"],"月":[4,"金"],"星":[9,"木"],"雪":[11,"土"],"夏":[10,"水"],"秋":[9,"木"],"冬":[5,"木"],"春":[9,"木"],"朝":[12,"木"],"向":[6,"火"],"暖":[13,"木"],"律":[9,"金"],"朔":[10,"土"],"琉":[11,"金"],"生":[5,"木"],"蒼":[14,"木"],"風":[9,"火"],"雲":[12,"火"],"望":[11,"水"],"夢":[14,"土"],"志":[7,"火"],"帆":[6,"木"],"航":[10,"水"],"玲":[9,"金"],"七":[2,"水"],"多":[6,"金"],"万":[3,"火"],"百":[6,"火"],"日":[4,"木"],"新":[13,"水"],"古":[5,"木"],"良":[7,"金"],"好":[6,"火"],"幸":[8,"土"],"寿":[7,"火"],"喜":[12,"火"],"輔":[14,"土"],"祐":[9,"土"],"哉":[9,"火"],"也":[3,"水"],"弥":[8,"土"],"耶":[9,"土"],"之":[4,"土"],"寧":[14,"水"],"柚":[9,"土"],"樹":[16,"火"],"橙":[16,"金"],"陽":[12,"木"],"雫":[11,"土"],"莉":[10,"金"],"蘭":[20,"金"],"椿":[13,"金"],"柊":[9,"木"],"茜":[9,"木"],"菫":[11,"土"],"蛍":[11,"木"],"翼":[17,"金"],"奏":[9,"火"],"想":[13,"土"],"璃":[14,"金"]};
+const KR_HANJA = {"김":[["金",8]],"이":[["李",7],["異",11],["伊",6]],"박":[["朴",6]],"최":[["崔",11]],"정":[["鄭",15],["丁",2],["程",12],["正",5],["貞",9]],"강":[["姜",9],["康",11],["江",6],["剛",10]],"조":[["趙",14],["曺",10]],"윤":[["尹",4],["允",4],["潤",15],["胤",9]],"장":[["張",11],["蔣",14]],"임":[["林",8],["任",6]],"한":[["韓",17],["漢",14],["翰",16]],"오":[["吳",7],["伍",6],["午",4],["五",4],["吾",7]],"서":[["徐",10],["西",6],["瑞",13],["書",10],["序",7]],"신":[["申",5],["辛",7],["慎",13]],"권":[["權",21]],"황":[["黃",12],["皇",9]],"안":[["安",6]],"송":[["宋",7],["松",8]],"전":[["全",6],["田",5],["典",8],["錢",16]],"홍":[["洪",9]],"유":[["柳",9],["劉",15],["兪",9],["裕",12],["柔",9],["有",6],["侑",8]],"고":[["高",10]],"문":[["文",4],["門",8]],"양":[["梁",11],["楊",13],["襄",17]],"손":[["孫",10]],"배":[["裵",14],["培",11],["倍",10]],"백":[["白",5],["百",6]],"허":[["許",11]],"남":[["南",9]],"심":[["沈",7],["深",11]],"노":[["盧",16],["魯",15],["路",13]],"하":[["河",8],["夏",10],["荷",10]],"곽":[["郭",11]],"성":[["成",7],["星",9],["聖",13],["誠",13]],"차":[["車",7]],"주":[["朱",6],["周",8],["珠",10],["宙",8],["柱",9],["洲",9]],"우":[["禹",9],["宇",6],["佑",7],["祐",9],["雨",8]],"구":[["具",8],["九",2],["求",7],["久",3]],"민":[["旻",8],["敏",11],["民",5],["閔",12]],"나":[["羅",19],["娜",9]],"진":[["陳",10],["秦",10],["晉",10],["眞",10],["珍",9],["辰",7],["進",12],["鎭",18]],"지":[["智",12],["志",7],["知",8],["芝",6],["池",6]],"엄":[["嚴",20]],"채":[["蔡",15],["彩",11],["采",8]],"원":[["元",4],["源",13],["媛",12]],"천":[["千",3],["天",4],["川",3]],"방":[["方",4],["邦",7]],"공":[["孔",4],["公",4]],"현":[["玄",5],["賢",15],["炫",9],["鉉",13]],"함":[["咸",9]],"변":[["卞",4],["邊",18]],"염":[["廉",13],["閻",16]],"여":[["呂",7],["余",7],["麗",19]],"추":[["秋",9],["鄒",12]],"석":[["石",5],["錫",16],["碩",14],["席",10]],"선":[["宣",9],["鮮",17],["善",12]],"설":[["薛",17],["雪",11],["說",14]],"마":[["馬",10]],"길":[["吉",6]],"연":[["延",8],["淵",12],["姸",9],["燕",16]],"위":[["魏",18],["偉",11]],"표":[["表",8]],"명":[["明",8],["名",6],["命",8]],"기":[["奇",8],["基",11],["起",10]],"반":[["潘",15],["半",5]],"왕":[["王",4]],"금":[["琴",12],["今",4]],"옥":[["玉",5]],"육":[["陸",10]],"인":[["印",6],["仁",4],["寅",11]],"맹":[["孟",8]],"탁":[["卓",8]],"국":[["鞠",17],["國",11]],"어":[["魚",11]],"은":[["殷",10],["恩",10],["銀",14],["隱",16]],"편":[["片",4]],"용":[["龍",16],["容",10],["勇",9]],"예":[["芮",8],["藝",18],["睿",14],["禮",18]],"피":[["皮",5]],"두":[["杜",7],["斗",4],["頭",16]],"감":[["甘",5]],"상":[["尙",8],["商",11],["常",11],["相",9]],"시":[["施",9],["時",10]],"빈":[["賓",14],["彬",11],["斌",12]],"호":[["扈",11],["昊",8],["浩",10],["豪",14]],"동":[["董",13],["東",8],["桐",10]],"사":[["史",5],["舍",8],["四",5]],"제":[["諸",16],["祭",11]],"궁":[["宮",10],["弓",3]],"준":[["俊",9],["準",13],["埈",10]],"린":[["麟",23],["潾",15],["璘",16]],"아":[["雅",12],["娥",10],["我",7]],"도":[["度",9],["道",13],["都",12],["到",8]],"라":[["羅",19],["樂",15]],"결":[["潔",15],["結",12]],"별":[["星",9]],"담":[["潭",15],["談",15],["淡",11]],"율":[["律",9],["栗",10]],"모":[["牟",6],["慕",14]],"수":[["秀",7],["洙",9],["水",4],["壽",14]],"영":[["英",9],["永",5],["榮",14],["映",9]],"숙":[["淑",11],["熟",15]],"자":[["子",3],["慈",13],["姿",9]],"혜":[["惠",12],["慧",15],["蕙",15]],"경":[["敬",13],["京",8],["景",12],["慶",15],["耕",10]],"미":[["美",9],["米",6],["未",5]],"소":[["素",10],["昭",9],["小",3]],"희":[["熙",14],["希",7],["喜",12]],"훈":[["勳",16],["訓",10],["薰",18]],"철":[["哲",10],["徹",15],["鐵",21]],"해":[["海",10],["亥",6],["奚",10]],"달":[["達",13]],"람":[["藍",18],["嵐",12]],"가":[["佳",8],["嘉",14],["可",5]],"다":[["多",6]],"란":[["蘭",20],["欄",21]],"난":[["暖",13],["蘭",20]],"매":[["梅",11],["玫",8]],"향":[["香",9],["向",6]],"단":[["丹",4],["端",14]],"초":[["初",8],["楚",13]],"온":[["溫",13]],"건":[["建",9],["健",10],["鍵",16]],"형":[["亨",7],["炯",9],["衡",16]],"태":[["太",4],["泰",10],["兌",7]],"재":[["在",6],["才",3],["宰",10],["載",13]],"규":[["奎",9],["圭",6],["珪",10]],"산":[["山",3],["算",14]],"래":[["來",8]],"찬":[["燦",17],["贊",19],["瓚",23]],"환":[["煥",13],["桓",10],["歡",22]],"욱":[["旭",6],["昱",9],["煜",13]],"범":[["範",15],["凡",3],["汎",6]],"혁":[["赫",14],["革",9]],"승":[["承",8],["勝",12],["昇",8],["升",4]],"완":[["完",7],["玩",8]],"무":[["武",8],["戊",5],["務",11]],"열":[["烈",10],["悅",10],["熱",15]],"세":[["世",5],["勢",13]],"대":[["大",3],["代",5],["岱",8]],"중":[["中",4],["重",9],["仲",6]],"덕":[["德",15]],"복":[["福",14],["復",12]],"록":[["祿",13],["錄",16]],"보":[["寶",20],["普",12],["甫",7]],"필":[["弼",12],["筆",12],["必",5]],"의":[["義",13],["儀",15]],"리":[["利",7],["里",7],["理",11]],"솔":[["松",8],["率",11]],"빛":[["光",6]],"참":[["讚",26]],"음":[["音",9],["陰",11]],"슬":[["瑟",13],["璱",17]],"엘":[["愛",13]],"들":[["野",11]]};
+const HANJA_STROKES = {"金":8,"李":7,"異":11,"伊":6,"朴":6,"崔":11,"鄭":15,"丁":2,"程":12,"正":5,"貞":9,"姜":9,"康":11,"江":6,"剛":10,"趙":14,"曺":10,"尹":4,"允":4,"潤":15,"胤":9,"張":11,"蔣":14,"林":8,"任":6,"韓":17,"漢":14,"翰":16,"吳":7,"伍":6,"午":4,"五":4,"吾":7,"徐":10,"西":6,"瑞":13,"書":10,"序":7,"申":5,"辛":7,"慎":13,"權":21,"黃":12,"皇":9,"安":6,"宋":7,"松":8,"全":6,"田":5,"典":8,"錢":16,"洪":9,"柳":9,"劉":15,"兪":9,"裕":12,"柔":9,"有":6,"侑":8,"高":10,"文":4,"門":8,"梁":11,"楊":13,"襄":17,"孫":10,"裵":14,"培":11,"倍":10,"白":5,"百":6,"許":11,"南":9,"沈":7,"深":11,"盧":16,"魯":15,"路":13,"河":8,"夏":10,"荷":10,"郭":11,"成":7,"星":9,"聖":13,"誠":13,"車":7,"朱":6,"周":8,"珠":10,"宙":8,"柱":9,"洲":9,"禹":9,"宇":6,"佑":7,"祐":9,"雨":8,"具":8,"九":2,"求":7,"久":3,"旻":8,"敏":11,"民":5,"閔":12,"羅":19,"娜":9,"陳":10,"秦":10,"晉":10,"眞":10,"珍":9,"辰":7,"進":12,"鎭":18,"智":12,"志":7,"知":8,"芝":6,"池":6,"嚴":20,"蔡":15,"彩":11,"采":8,"元":4,"源":13,"媛":12,"千":3,"天":4,"川":3,"方":4,"邦":7,"孔":4,"公":4,"玄":5,"賢":15,"炫":9,"鉉":13,"咸":9,"卞":4,"邊":18,"廉":13,"閻":16,"呂":7,"余":7,"麗":19,"秋":9,"鄒":12,"石":5,"錫":16,"碩":14,"席":10,"宣":9,"鮮":17,"善":12,"薛":17,"雪":11,"說":14,"馬":10,"吉":6,"延":8,"淵":12,"姸":9,"燕":16,"魏":18,"偉":11,"表":8,"明":8,"名":6,"命":8,"奇":8,"基":11,"起":10,"潘":15,"半":5,"王":4,"琴":12,"今":4,"玉":5,"陸":10,"印":6,"仁":4,"寅":11,"孟":8,"卓":8,"鞠":17,"國":11,"魚":11,"殷":10,"恩":10,"銀":14,"隱":16,"片":4,"龍":16,"容":10,"勇":9,"芮":8,"藝":18,"睿":14,"禮":18,"皮":5,"杜":7,"斗":4,"頭":16,"甘":5,"尙":8,"商":11,"常":11,"相":9,"施":9,"時":10,"賓":14,"彬":11,"斌":12,"扈":11,"昊":8,"浩":10,"豪":14,"董":13,"東":8,"桐":10,"史":5,"舍":8,"四":5,"諸":16,"祭":11,"宮":10,"弓":3,"俊":9,"準":13,"埈":10,"麟":23,"潾":15,"璘":16,"雅":12,"娥":10,"我":7,"度":9,"道":13,"都":12,"到":8,"樂":15,"潔":15,"結":12,"潭":15,"談":15,"淡":11,"律":9,"栗":10,"牟":6,"慕":14,"秀":7,"洙":9,"水":4,"壽":14,"英":9,"永":5,"榮":14,"映":9,"淑":11,"熟":15,"子":3,"慈":13,"姿":9,"惠":12,"慧":15,"蕙":15,"敬":13,"京":8,"景":12,"慶":15,"耕":10,"美":9,"米":6,"未":5,"素":10,"昭":9,"小":3,"熙":14,"希":7,"喜":12,"勳":16,"訓":10,"薰":18,"哲":10,"徹":15,"鐵":21,"海":10,"亥":6,"奚":10,"達":13,"藍":18,"嵐":12,"佳":8,"嘉":14,"可":5,"多":6,"蘭":20,"欄":21,"暖":13,"梅":11,"玫":8,"香":9,"向":6,"丹":4,"端":14,"初":8,"楚":13,"溫":13,"建":9,"健":10,"鍵":16,"亨":7,"炯":9,"衡":16,"太":4,"泰":10,"兌":7,"在":6,"才":3,"宰":10,"載":13,"奎":9,"圭":6,"珪":10,"山":3,"算":14,"來":8,"燦":17,"贊":19,"瓚":23,"煥":13,"桓":10,"歡":22,"旭":6,"昱":9,"煜":13,"範":15,"凡":3,"汎":6,"赫":14,"革":9,"承":8,"勝":12,"昇":8,"升":4,"完":7,"玩":8,"武":8,"戊":5,"務":11,"烈":10,"悅":10,"熱":15,"世":5,"勢":13,"大":3,"代":5,"岱":8,"中":4,"重":9,"仲":6,"德":15,"福":14,"復":12,"祿":13,"錄":16,"寶":20,"普":12,"甫":7,"弼":12,"筆":12,"必":5,"義":13,"儀":15,"利":7,"里":7,"理":11,"率":11,"光":6,"讚":26,"音":9,"陰":11,"瑟":13,"璱":17,"愛":13,"野":11,"佐":7,"藤":18,"橋":16,"本":5,"鈴":13,"木":4,"渡":12,"辺":5,"加":5,"井":4,"上":3,"清":11,"崎":11,"森":12,"阿":8,"部":10,"前":9,"岡":8,"後":9,"長":8,"谷":7,"坂":7,"遠":13,"青":8,"三":3,"浦":10,"原":10,"竹":6,"和":8,"内":4,"島":10,"近":8,"叶":5,"倉":10,"葉":13,"畑":9,"堀":11,"尾":7,"増":14,"杉":7,"平":5,"入":2,"伯":7,"斎":11,"柴":10,"酒":10,"工":3,"横":15,"丸":3,"村":7,"桜":10,"菊":12,"北":5,"治":8,"夫":4,"男":7,"雄":12,"一":1,"二":2,"朗":10,"介":4,"助":7,"郎":9,"翔":12,"湊":12,"颯":14,"蓮":13,"葵":12,"奈":8,"菜":12,"花":8,"織":18,"姫":9,"衣":6,"咲":9,"乃":2,"心":4,"優":17,"空":8,"来":7,"亜":7,"沙":7,"梨":11,"華":12,"恵":10,"麻":11,"真":10,"舞":14,"桃":10,"杏":7,"楓":13,"芽":8,"依":8,"萌":12,"翠":14,"碧":14,"凛":15,"紬":11,"栞":10,"司":5,"詩":13,"歌":14,"月":4,"冬":5,"春":9,"朝":12,"朔":10,"琉":11,"生":5,"蒼":14,"風":9,"雲":12,"望":11,"夢":14,"帆":6,"航":10,"玲":9,"七":2,"万":3,"日":4,"新":13,"古":5,"良":7,"好":6,"幸":8,"寿":7,"輔":14,"哉":9,"也":3,"弥":8,"耶":9,"之":4,"寧":14,"柚":9,"樹":16,"橙":16,"陽":12,"雫":11,"莉":10,"椿":13,"柊":9,"茜":9,"菫":11,"蛍":11,"翼":17,"奏":9,"想":13,"璃":14};
+const SURI = {"kr":{"1":{"n":1,"name":"태초격","badge":"대길","text":"만물이 처음 열리는 수리로, 밝고 순수한 기운이 가득합니다. 새 일을 시작하고 이름을 알리기에 좋은 토대가 됩니다.","tip":"첫걸음을 두려워하지 말고 길게 이어 갈 계획을 함께 세워 보세요."},"2":{"n":2,"name":"분리격","badge":"흉","text":"기운이 둘로 나뉘어 마음이 흩어지기 쉬운 수리입니다. 혼자 모든 걸 감당하려 하면 지치기 쉬워요.","tip":"가까운 사람과 힘을 나누고, 결정은 하루 천천히 해 보세요."},"3":{"n":3,"name":"명덕격","badge":"길","text":"밝은 지혜와 덕망이 함께하는 수리로, 주변의 신뢰를 얻기 쉬운 이름입니다.","tip":"배움과 이야기를 나누는 자리에서 좋은 인연이 자랍니다."},"4":{"n":4,"name":"중단격","badge":"흉","text":"애써 이어 온 일이 중간에 흔들리기 쉬운 수리입니다. 기초를 다지는 인내가 무엇보다 중요해요.","tip":"큰 욕심보다 작은 습관 하나를 끝까지 지켜 보세요."},"5":{"n":5,"name":"통솔격","badge":"대길","text":"사람을 아우르는 기상과 추진력이 강한 수리로, 앞에 서는 자리에서 빛을 봅니다.","tip":"내 편만 챙기지 말고 함께 이끄는 리더십을 발휘해 보세요."},"6":{"n":6,"name":"승복격","badge":"길","text":"윗사람의 덕과 주변의 도움이 따르는 수리로, 안정된 바탕 위에서 자랍니다.","tip":"받은 도움을 기억하고 베풀 때 복이 더 오래 머뭅니다."},"7":{"n":7,"name":"정한격","badge":"길","text":"굳센 의지와 결단력이 있는 수리로, 어려움을 뚫고 나가는 힘이 있습니다.","tip":"고집은 잠시 접고 유연함을 곁들이면 길이 더 넓어집니다."},"8":{"n":8,"name":"개물격","badge":"길","text":"새로운 길을 열고 꾸준히 키워 가는 힘이 있는 수리로, 중년 이후 발전이 기대됩니다.","tip":"작게 시작한 씨앗을 성급히 거두지 말고 꾸준히 가꿔 주세요."},"9":{"n":9,"name":"궁박격","badge":"흉","text":"기운이 막히고 곤궁함이 따르기 쉬운 수리입니다. 무리한 확장보다 안정이 필요해요.","tip":"지출과 일정을 단순하게 줄이고 몸을 쉬게 해 주세요."},"10":{"n":10,"name":"공허격","badge":"흉","text":"겉은 그럴듯해도 속이 비기 쉬운 수리로, 마음의 중심을 잡는 것이 중요합니다.","tip":"남의 기준보다 나의 리듬을 믿고 한 가지에 집중해 보세요."},"11":{"n":11,"name":"흥가격","badge":"대길","text":"가문을 일으키고 신망을 얻는 수리로, 차근차근 재물과 명예가 따릅니다.","tip":"오늘의 씨앗을 오래 기르면 가정과 일터 모두 넉넉해집니다."},"12":{"n":12,"name":"박약격","badge":"흉","text":"의지가 약해져 작은 벽에도 마음이 흔들리기 쉬운 수리입니다.","tip":"기운을 북돋아 주는 산책과 규칙적인 수면을 먼저 챙기세요."},"13":{"n":13,"name":"지능격","badge":"대길","text":"지혜와 재능이 뛰어나 배움과 창작에서 두각을 나타내는 수리입니다.","tip":"아는 것을 글로 남기고 나누면 이름이 더 널리 퍼집니다."},"14":{"n":14,"name":"노고격","badge":"흉","text":"애쓰는 만큼 몸과 마음이 지치기 쉬운 수리로, 쉼표가 꼭 필요합니다.","tip":"해낼 일을 셋만 고르고 나머지는 미루어도 괜찮아요."},"15":{"n":15,"name":"복록격","badge":"대길","text":"복과 장수, 인덕이 함께하는 수리로, 사람들이 곁에 모여드는 이름입니다.","tip":"베푸는 마음이 클수록 복이 두 배로 돌아옵니다."},"16":{"n":16,"name":"후중격","badge":"대길","text":"덕이 두텁고 신망이 높아 재물과 사람을 함께 모으는 수리입니다.","tip":"큰 결정일수록 주변과 상의하면 더 좋은 결실을 맺습니다."},"17":{"n":17,"name":"강의격","badge":"길","text":"굳센 의지로 고난을 뚫고 목표를 이루는 수리입니다.","tip":"추진력을 살리되 동료의 속도도 함께 살펴 주세요."},"18":{"n":18,"name":"성취격","badge":"길","text":"노력이 결실로 이어져 일과 명예를 이루는 수리로, 중년에 성취가 빛납니다.","tip":"성과를 기록하고 쌓아 두면 더 큰 기회로 이어집니다."},"19":{"n":19,"name":"다난격","badge":"흉","text":"장애와 고난이 겹치기 쉬운 수리로, 마음의 그릇을 키우는 연습이 필요합니다.","tip":"큰일을 나누어 작은 단계로 만들고 도움을 청해 보세요."},"20":{"n":20,"name":"허망격","badge":"흉","text":"바람이 크나 결실이 적어 공허함이 따르기 쉬운 수리입니다.","tip":"가진 것에 감사하며 지금 할 수 있는 작은 일에 집중하세요."},"21":{"n":21,"name":"두령격","badge":"대길","text":"우두머리의 기상으로 사람을 이끌고 이름을 떨치는 수리입니다. 독립과 창업에 특히 좋습니다.","tip":"솔선하는 모습이 가장 큰 힘이 됩니다. 겸손을 곁들여 보세요."},"22":{"n":22,"name":"추초격","badge":"흉","text":"가을 풀잎처럼 중도에 시들기 쉬운 수리로, 인내와 재정비가 필요합니다.","tip":"지치기 전에 잠시 멈추고 체력을 회복하는 것이 최선입니다."},"23":{"n":23,"name":"융창격","badge":"대길","text":"떠오르는 태양처럼 기운이 융성해지고 재물과 명예가 함께 따르는 수리입니다.","tip":"기세가 좋을 때 좋은 사람을 넓게 만나 두세요."},"24":{"n":24,"name":"진취격","badge":"대길","text":"꾸준히 쌓아 큰 부귀를 이루는 수리로, 젊은 시절의 노력이 빛을 봅니다.","tip":"저축과 기록처럼 쌓이는 습관을 하나 정해 이어 가세요."},"25":{"n":25,"name":"안전격","badge":"길","text":"재능이 있고 안정된 흐름을 타는 수리로, 차분히 성장합니다.","tip":"편안함에 머물지 말고 새로운 배움을 한 가지 더해 보세요."},"26":{"n":26,"name":"파란격","badge":"흉","text":"큰 뜻과 영웅적 기개가 있으나 파도가 잦은 수리입니다. 담대함과 신중함의 균형이 열쇠예요.","tip":"결정 전에 하룻밤 생각하는 습관이 큰 화를 막아 줍니다."},"27":{"n":27,"name":"중단격","badge":"반길반흉","text":"기운이 강해 반드시 이룰 듯하다가도 고비에서 한 번 멈추기 쉬운 수리입니다.","tip":"고집을 누그러뜨리고 주변의 조언을 들으면 길이 열립니다."},"28":{"n":28,"name":"조난격","badge":"흉","text":"풍파와 변화가 잦아 몸과 마음이 지치기 쉬운 수리입니다.","tip":"욕심을 줄이고 가까운 사람과의 신뢰를 단단히 챙기세요."},"29":{"n":29,"name":"성공격","badge":"길","text":"재물과 성공이 따르는 수리로, 유능한 인재로 인정받습니다.","tip":"성공의 쓸쓸함을 피하려면 곁을 따뜻하게 챙겨 주세요."},"30":{"n":30,"name":"부침격","badge":"반길반흉","text":"기복이 있어 길과 흉이 번갈아 오는 수리입니다. 마음의 균형이 무엇보다 중요해요.","tip":"좋을 때와 나쁠 때 모두 같은 마음으로 대비해 두세요."},"31":{"n":31,"name":"흥성격","badge":"대길","text":"지혜와 용기, 인덕을 고루 갖춰 크게 흥성하는 수리입니다.","tip":"큰일일수록 동료와 함께 이룰 때 복이 배가 됩니다."},"32":{"n":32,"name":"요행격","badge":"대길","text":"뜻밖의 행운과 귀인의 도움이 따르는 수리로, 재물이 넉넉해집니다.","tip":"행운에만 기대지 말고 실력을 한 겹 더 쌓아 두세요."},"33":{"n":33,"name":"승천격","badge":"대길","text":"태양이 하늘에 오르듯 명예와 권위가 높아지는 수리입니다.","tip":"높은 자리일수록 낮은 곳을 살피는 마음을 잊지 마세요."},"34":{"n":34,"name":"파손격","badge":"흉","text":"기운이 흩어지고 손실이 생기기 쉬운 수리입니다. 받침과 보관이 중요해요.","tip":"사람과 재물을 무리하게 늘리지 말고 가진 것을 돌보세요."},"35":{"n":35,"name":"평안격","badge":"길","text":"학문과 예술에 어울리고 평안한 흐름을 타는 수리입니다.","tip":"조용한 곳에서의 배움이 인생의 든든한 밑천이 됩니다."},"36":{"n":36,"name":"영웅격","badge":"반길반흉","text":"영웅적인 기개와 의협심이 넘치지만 굴곡도 큰 수리입니다.","tip":"남을 돕는 마음은 좋되 나의 체력을 먼저 챙겨 주세요."},"37":{"n":37,"name":"맹호격","badge":"길","text":"범처럼 강한 권위와 출세가 따르는 수리로, 중년 이후 단단해집니다.","tip":"날카로움을 따뜻함으로 다듬으면 사람이 더 따릅니다."},"38":{"n":38,"name":"예술격","badge":"반길반흉","text":"예술적 재능과 섬세한 지혜가 있으나 실천이 늦어지기 쉬운 수리입니다.","tip":"완벽을 기다리지 말고 오늘 한 조각을 세상에 꺼내 보세요."},"39":{"n":39,"name":"부귀격","badge":"대길","text":"부귀와 장수를 누리는 수리로, 중년과 말년이 더욱 풍성합니다.","tip":"넉넉할수록 나눔과 절제를 함께 실천해 보세요."},"40":{"n":40,"name":"퇴보격","badge":"반길반흉","text":"지혜와 재능은 있으나 한 번 물러서는 고비가 오는 수리입니다.","tip":"물러설 때는 쉬어 가는 시간으로 삼고 재정비 뒤 다시 나아가세요."},"41":{"n":41,"name":"고상격","badge":"대길","text":"덕망과 명예, 재물을 고루 갖춘 수리로, 존경받는 자리에 오릅니다.","tip":"품격 있는 말과 행동이 좋은 기회를 불러옵니다."},"42":{"n":42,"name":"한고격","badge":"흉","text":"노력에 비해 고생이 많고 결실이 더디게 오는 수리입니다.","tip":"비교하지 말고 어제의 나보다 한 걸음만 나아가면 됩니다."},"43":{"n":43,"name":"산재격","badge":"흉","text":"재물이 모여도 흩어지기 쉬운 수리로, 돈과 마음의 관리가 필요합니다.","tip":"자동이체 저축처럼 새는 곳을 막는 장치를 만들어 두세요."},"44":{"n":44,"name":"괴기격","badge":"흉","text":"기이한 일과 뜻밖의 변화가 잦은 수리입니다. 중심을 잡는 것이 중요해요.","tip":"소문보다 사실을 확인하고 조용히 실력을 기르세요."},"45":{"n":45,"name":"순풍격","badge":"대길","text":"순풍을 만난 배처럼 뜻이 잘 이루어지고 재물과 명예가 따르는 수리입니다.","tip":"좋은 흐름에 올라탈 때 동료와 함께 기쁨을 나누세요."},"46":{"n":46,"name":"비운격","badge":"흉","text":"역경과 고독이 따르기 쉬운 수리로, 내면을 단단히 하는 수련이 필요합니다.","tip":"외로울수록 사람을 찾고 몸을 움직여 기운을 돌리세요."},"47":{"n":47,"name":"개화격","badge":"대길","text":"꽃이 활짝 피듯 재능이 꽃피고 성공과 행복이 따르는 수리입니다.","tip":"빛나는 순간일수록 겸손함이 오래가게 해 줍니다."},"48":{"n":48,"name":"유덕격","badge":"대길","text":"덕과 지혜가 넉넉해 사람을 살리고 성공을 나누는 수리입니다.","tip":"내가 받은 도움을 다음 사람에게 이어 주세요."},"49":{"n":49,"name":"은퇴격","badge":"흉","text":"변화가 많고 한 번 물러서는 시기가 오는 수리입니다.","tip":"무리한 확장보다 한 발 물러서 정리하는 지혜가 필요해요."},"50":{"n":50,"name":"불행격","badge":"흉","text":"기운이 약해지고 마음고생이 따르기 쉬운 수리입니다.","tip":"작은 기쁨을 가까이 두고 규칙적인 생활로 중심을 잡으세요."},"51":{"n":51,"name":"춘추격","badge":"반길반흉","text":"성함과 쇠함이 번갈아 오는 수리로, 흐름을 읽는 지혜가 필요합니다.","tip":"잘될 때를 대비해 두고 어려울 때는 배움으로 채우세요."},"52":{"n":52,"name":"달안격","badge":"대길","text":"통찰력과 선견지명이 뛰어나 큰 성공과 명예를 얻는 수리입니다.","tip":"보이는 것을 넘어 사람의 마음까지 살펴보면 더 좋습니다."},"53":{"n":53,"name":"곡절격","badge":"흉","text":"겉은 좋아 보이나 안으로 굴곡이 많은 수리입니다.","tip":"서두르지 말고 한 단계씩 확인하며 나아가세요."},"54":{"n":54,"name":"무공격","badge":"흉","text":"애쓰는 만큼 결실이 적어 지치기 쉬운 수리입니다.","tip":"혼자 짊어지지 말고 역할을 나누어 부담을 덜어 보세요."},"55":{"n":55,"name":"외관격","badge":"반길반흉","text":"겉은 화려하고 좋아 보이나 속정이 부족해 보일 수 있는 수리입니다.","tip":"겉모습보다 내실을 다지는 데 마음을 써 보세요."},"56":{"n":56,"name":"낭적격","badge":"흉","text":"떠돌고 변화가 많은 수리로, 안정된 터전이 간절해집니다.","tip":"한 곳에 뿌리내릴 작은 계획부터 세워 보세요."},"57":{"n":57,"name":"노력격","badge":"길","text":"노력 끝에 큰 성공을 거두는 수리로, 꾸준함이 무기입니다.","tip":"힘들 때 조금만 더 버티면 문이 열립니다."},"58":{"n":58,"name":"후영격","badge":"반길반흉","text":"초년에 고생이 따르나 말년에 빛을 보는 수리입니다. 늦게 피는 꽃이 더 오래갑니다.","tip":"서두르지 말고 말년에 누릴 좋은 습관을 지금부터 심어 두세요."},"59":{"n":59,"name":"재액격","badge":"흉","text":"뜻밖의 어려움과 손실이 따르기 쉬운 수리입니다.","tip":"계약과 지출은 두 번 확인하고 겁먹지 말고 차근차근 풀어 보세요."},"60":{"n":60,"name":"동요격","badge":"흉","text":"마음과 상황이 흔들리기 쉬운 수리로, 중심을 지키는 힘이 필요합니다.","tip":"결정은 마음이 잠잠해질 때 하고 하루 한 가지 작은 약속을 지켜 보세요."},"61":{"n":61,"name":"영화격","badge":"길","text":"영화와 명예가 따르는 수리로, 노력이 좋은 결실을 맺습니다.","tip":"좋은 이름이 오래가도록 말과 행동을 떳떳하게 지키세요."},"62":{"n":62,"name":"고독격","badge":"흉","text":"쓸쓸함과 쇠퇴가 따르기 쉬운 수리로, 마음의 벗이 필요합니다.","tip":"먼저 손을 내밀어 좋은 관계를 가꾸어 보세요."},"63":{"n":63,"name":"길상격","badge":"대길","text":"만사형통의 길상이 가득한 수리로, 큰 성공과 행복을 누립니다.","tip":"좋은 기운을 나누면 복이 더욱 넓어집니다."},"64":{"n":64,"name":"침체격","badge":"흉","text":"기운이 막혀 일이 더디게 풀리기 쉬운 수리입니다.","tip":"조급함을 내려놓고 기초를 다시 점검해 보세요."},"65":{"n":65,"name":"거부격","badge":"대길","text":"큰 재물과 부귀를 이룩하는 수리로, 사업과 재테크에 힘이 있습니다.","tip":"재물의 목적을 분명히 세워 좋은 곳에 써 보세요."},"66":{"n":66,"name":"역난격","badge":"흉","text":"역경과 난관이 겹치기 쉬운 수리로, 내면의 힘을 키워야 합니다.","tip":"한 번에 해결하려 하지 말고 한 가지씩 차례로 풀어 보세요."},"67":{"n":67,"name":"통달격","badge":"길","text":"사리에 통달하고 뜻을 이루는 수리로, 노년까지 존경받습니다.","tip":"아는 것을 이웃과 나누면 기쁨이 더해집니다."},"68":{"n":68,"name":"명예격","badge":"길","text":"명예와 발명, 성공이 따르는 수리로, 재능이 이름을 빛냅니다.","tip":"작은 성과도 기록으로 남겨 자신을 격려해 주세요."},"69":{"n":69,"name":"불안격","badge":"흉","text":"마음이 불안하고 정신적 고생이 따르기 쉬운 수리입니다.","tip":"생각이 많아질수록 몸을 움직이고 잠을 충분히 자세요."},"70":{"n":70,"name":"공허격","badge":"흉","text":"기운이 비어 쓸쓸함이 따르기 쉬운 수리입니다.","tip":"가족·친구와 따뜻한 대화를 자주 나누어 마음을 채우세요."},"71":{"n":71,"name":"양육격","badge":"반길반흉","text":"노력으로 성취하나 속을 많이 앓기 쉬운 수리입니다.","tip":"남을 돌보듯 나에게도 다정한 시간을 주세요."},"72":{"n":72,"name":"후운격","badge":"흉","text":"말년에 고독과 쇠퇴가 따르기 쉬운 수리로, 미리 준비하는 지혜가 필요합니다.","tip":"지금부터 건강과 관계, 노후 계획을 차근차근 세워 두세요."},"73":{"n":73,"name":"평길격","badge":"길","text":"평온하고 무난한 흐름을 타는 수리로, 노력하면 복이 따릅니다.","tip":"무리하지 않고 지금의 리듬을 이어 가세요."},"74":{"n":74,"name":"불입격","badge":"흉","text":"재물과 기회가 들어오지 않기 쉬운 수리로, 안일함을 경계해야 합니다.","tip":"새로운 배움 하나로 눈을 돌려 보세요."},"75":{"n":75,"name":"퇴수격","badge":"반길반흉","text":"지키면 길하고 나서면 흉해지는 수리로, 현명한 판단이 필요합니다.","tip":"확장보다 지금 가진 것을 단단히 지키는 데 힘써 보세요."},"76":{"n":76,"name":"이산격","badge":"흉","text":"이별과 흩어짐이 따르기 쉬운 수리로, 소중한 것을 붙드는 노력이 필요합니다.","tip":"고마운 사람에게 자주 표현해 보세요."},"77":{"n":77,"name":"전길격","badge":"반길반흉","text":"앞은 길하나 뒤가 흔들리기 쉬운 수리입니다.","tip":"좋을 때일수록 겸손과 저축으로 대비하세요."},"78":{"n":78,"name":"후길격","badge":"반길반흉","text":"초반에 고생이 있으나 후반에 길함이 오는 수리입니다.","tip":"지금의 노력이 말년의 복이 됩니다. 마음을 다독여 주세요."},"79":{"n":79,"name":"종말격","badge":"흉","text":"기운이 다해 곤궁함이 따르기 쉬운 수리입니다.","tip":"큰 욕심을 멈추고 조용히 가진 것을 돌보세요."},"80":{"n":80,"name":"둔세격","badge":"흉","text":"물러나 숨기 쉬운 수리로, 큰일을 벌이기보다 정리하는 편이 좋습니다.","tip":"조용히 정리하고 건강과 마음의 평화를 우선하세요."},"81":{"n":81,"name":"환원격","badge":"대길","text":"모든 것이 태초로 돌아가 완성되는 수리로, 최상의 길함과 장수를 누립니다.","tip":"이룬 것을 다음 세대와 나누면 복이 완성됩니다."}},"jp":{"1":{"n":1,"name":"太初運","badge":"大吉","text":"万物がはじめて開く数。明るく素直な気が満ち、新しいことを始めるのに最良です。","tip":"最初の一歩を恐れず、長く続く計画も一緒に立ててみましょう。"},"2":{"n":2,"name":"分離運","badge":"凶","text":"気が二つに分かれ、心が散りやすい数です。一人で抱え込むと疲れやすくなります。","tip":"近い人と力を分け合い、決断は一晩おいて落ち着いてから。"},"3":{"n":3,"name":"明徳運","badge":"吉","text":"知恵と徳望がともに備わり、周りから信頼されやすい数です。","tip":"学びや語らいの場で、良いご縁が育っていきます。"},"4":{"n":4,"name":"中断運","badge":"凶","text":"努力が途中で揺らぎやすい数。土台をすえる忍耐が大切です。","tip":"大きく欲張らず、小さな習慣を一つ、最後まで続けてみましょう。"},"5":{"n":5,"name":"統率運","badge":"大吉","text":"人をまとめる器と推進力に恵まれ、先頭に立つ場で輝きます。","tip":"自分だけを優先せず、みんなを導く姿勢を大切に。"},"6":{"n":6,"name":"承福運","badge":"吉","text":"上の人や周囲の助けに恵まれ、安定した土台の上で育つ数です。","tip":"受けた助けを覚えて恩返しするとき、福がさらに長く残ります。"},"7":{"n":7,"name":"精悍運","badge":"吉","text":"意志が強く決断力のある数。難しさを切り開く力があります。","tip":"頑固さは少しゆるめ、しなやかさを添えると道が広がります。"},"8":{"n":8,"name":"開物運","badge":"吉","text":"新しい道を開いて育てる力のある数。中年以降の発展が期待されます。","tip":"小さな種を急いで摘まず、こつこつ育ててみましょう。"},"9":{"n":9,"name":"窮迫運","badge":"凶","text":"気が行き詰まり、苦しさが伴いやすい数です。拡大より安定を。","tip":"出費と予定を減らし、体をゆっくり休めてください。"},"10":{"n":10,"name":"空虚運","badge":"凶","text":"見た目は整っても中身が空になりやすい数。心の軸が大切です。","tip":"人の基準より自分のリズムを信じ、一つに集中してみましょう。"},"11":{"n":11,"name":"興家運","badge":"大吉","text":"家を興し信望を得る数。少しずつ財と名誉がついてきます。","tip":"今日の種を長く育てれば、家庭も仕事もゆたかになります。"},"12":{"n":12,"name":"薄弱運","badge":"凶","text":"意志が弱まりやすく、小さな壁でも心が揺れやすい数です。","tip":"散歩や規則正しい睡眠で、まず気を満たしてあげましょう。"},"13":{"n":13,"name":"智略運","badge":"大吉","text":"知恵と才能に優れ、学びや創作で頭角を現す数です。","tip":"知っていることを書き残して分かち合うと、名がさらに広がります。"},"14":{"n":14,"name":"労苦運","badge":"凶","text":"努力するほど心身が疲れやすい数。休む時間がどうしても必要です。","tip":"やることを三つに絞り、残りは先延ばしにして大丈夫。"},"15":{"n":15,"name":"福寿運","badge":"大吉","text":"福と長寿、人徳が備わった数。人が自然と集まる名前です。","tip":"分かち合う心が大きいほど、福は二倍になって返ります。"},"16":{"n":16,"name":"厚重運","badge":"大吉","text":"徳が厚く信望が高い数。財も人も一緒に集まります。","tip":"大きな決断ほど、周りと相談すると良い実りになります。"},"17":{"n":17,"name":"剛毅運","badge":"吉","text":"強い意志で困難を切り抜け、目標を成し遂げる数です。","tip":"推進力を活かしつつ、仲間の歩みにも目を配りましょう。"},"18":{"n":18,"name":"発展運","badge":"吉","text":"努力が実を結び、仕事と名誉を成す数。中年の成就が光ります。","tip":"成果を記録して積み重ねると、さらに大きな機会につながります。"},"19":{"n":19,"name":"多難運","badge":"凶","text":"障害や苦労が重なりやすい数。心の器を大きくする練習が必要です。","tip":"大きな仕事を小さな段階に分け、助けを求めてみましょう。"},"20":{"n":20,"name":"虚妄運","badge":"凶","text":"願いは大きいのに実りが少なく、むなしさが伴いやすい数です。","tip":"持っているものに感謝し、今できる小さなことに集中を。"},"21":{"n":21,"name":"頭領運","badge":"大吉","text":"頭領の器で人を導き名を上げる数。独立や起業に特に良いです。","tip":"自ら先に立つ姿が最大の力。謙虚さを添えてみましょう。"},"22":{"n":22,"name":"秋草運","badge":"凶","text":"秋の草のように途中でしぼみやすい数。忍耐と立て直しが必要です。","tip":"疲れ切る前に一度立ち止まり、体力を回復させましょう。"},"23":{"n":23,"name":"隆昌運","badge":"大吉","text":"昇る太陽のように気が盛んになり、財と名誉が共に付いてくる数です。","tip":"勢いのあるうちに、良い人との縁を広く結んでおきましょう。"},"24":{"n":24,"name":"進取運","badge":"大吉","text":"積み重ねて大きな富貴を成す数。若い頃の努力が実を結びます。","tip":"貯蓄や記録など、積み上がる習慣を一つ決めて続けましょう。"},"25":{"n":25,"name":"安全運","badge":"吉","text":"才能があり安定した流れに乗る数。穏やかに成長します。","tip":"居心地の良さに甘んじず、新しい学びを一つ足してみましょう。"},"26":{"n":26,"name":"波瀾運","badge":"凶","text":"大きな志と英雄的な気概がある一方、波が多めの数です。","tip":"決める前に一晩考える習慣が、大きな災いを防ぎます。"},"27":{"n":27,"name":"中断運","badge":"半吉半凶","text":"気は強いのに、肝心なところで一度止まりやすい数です。","tip":"我を通しすぎず、周りの助言に耳を傾けると道が開けます。"},"28":{"n":28,"name":"遭難運","badge":"凶","text":"風波や変化が多く、心も体も疲れやすい数です。","tip":"欲を減らし、身近な人との信頼をしっかり育みましょう。"},"29":{"n":29,"name":"成功運","badge":"吉","text":"財と成功が伴い、有能な人として認められる数です。","tip":"成功の寂しさを避けるため、そばの人を温かく気遣って。"},"30":{"n":30,"name":"浮沈運","badge":"半吉半凶","text":"吉と凶が交互に来る浮き沈みのある数。心の均衡が大切です。","tip":"良い時も悪い時も、同じ心で備えておきましょう。"},"31":{"n":31,"name":"興盛運","badge":"大吉","text":"知恵と勇気、人徳をバランスよく備え、大きく栄える数です。","tip":"大きなことは仲間と一緒に成すとき、福が倍になります。"},"32":{"n":32,"name":"僥倖運","badge":"大吉","text":"思わぬ幸運と貴人の助けに恵まれ、財がゆたかになる数です。","tip":"幸運だけに頼らず、実力をもう一層積んでおきましょう。"},"33":{"n":33,"name":"昇天運","badge":"大吉","text":"太陽が天に昇るように、名誉と権威が高まる数です。","tip":"高い位置に立つほど、低い場所に目を向ける心を忘れずに。"},"34":{"n":34,"name":"破壊運","badge":"凶","text":"気が散り、損失が生じやすい数。支えと保管が大切です。","tip":"人も財も無理に増やさず、今あるものを大切に手入れして。"},"35":{"n":35,"name":"平安運","badge":"吉","text":"学問や芸術にふさわしく、穏やかな流れの数です。","tip":"静かな場所での学びが、人生の確かな土台になります。"},"36":{"n":36,"name":"英雄運","badge":"半吉半凶","text":"英雄的な気概と義侠心にあふれる一方、起伏も大きい数です。","tip":"人を助ける心は素晴らしいもの。まず自分の体力を大切に。"},"37":{"n":37,"name":"猛虎運","badge":"吉","text":"虎のように強い権威と出世が伴う数。中年以降に強くなります。","tip":"鋭さを温かさに磨くと、人がさらに付いてきます。"},"38":{"n":38,"name":"芸術運","badge":"半吉半凶","text":"芸術的な才能と繊細な知恵があるのに、実行が遅れやすい数です。","tip":"完璧を待たず、今日ひと欠片を世に出してみましょう。"},"39":{"n":39,"name":"富貴運","badge":"大吉","text":"富貴と長寿を楽しむ数。中年と晩年がいっそう豊かになります。","tip":"ゆたかなときこそ、分かち合いと節度を大切に。"},"40":{"n":40,"name":"退歩運","badge":"半吉半凶","text":"知恵と才能はあるのに、一度下がる試練が来る数です。","tip":"下がる時は休む時間と思い、立て直してからまた進みましょう。"},"41":{"n":41,"name":"高尚運","badge":"大吉","text":"徳望と名誉、財を兼ね備え、尊敬される立場に就く数です。","tip":"品格ある言葉と行いが、良い機会を呼び込みます。"},"42":{"n":42,"name":"寒苦運","badge":"凶","text":"努力に比べて苦労が多く、実りが遅い数です。","tip":"人と比べず、昨日の自分より一歩だけ進めば十分です。"},"43":{"n":43,"name":"散財運","badge":"凶","text":"財が集まっても散りやすい数。お金と心の管理が必要です。","tip":"自動引き落としの貯蓄など、漏れをふさぐ仕組みを作りましょう。"},"44":{"n":44,"name":"怪奇運","badge":"凶","text":"不思議な出来事や予想外の変化が多い数。軸を保つことが大切です。","tip":"噂より事実を確かめ、静かに実力を伸ばしましょう。"},"45":{"n":45,"name":"順風運","badge":"大吉","text":"追い風を受けた船のように願いが叶い、財と名誉が伴う数です。","tip":"良い流れに乗ったときは、仲間と喜びを分かち合って。"},"46":{"n":46,"name":"非運","badge":"凶","text":"逆境や孤独が伴いやすい数。内面を強くする修練が必要です。","tip":"寂しいときほど人を訪ね、体を動かして気を巡らせましょう。"},"47":{"n":47,"name":"開花運","badge":"大吉","text":"花が咲き誇るように才能が開き、成功と幸福が伴う数です。","tip":"輝く瞬間ほど、謙虚さが長持ちさせてくれます。"},"48":{"n":48,"name":"有徳運","badge":"大吉","text":"徳と知恵がゆたかで、人を生かし成功を分け合う数です。","tip":"受けた助けを、次の誰かへつないでいきましょう。"},"49":{"n":49,"name":"隠退運","badge":"凶","text":"変化が多く、一度身を引く時期が来る数です。","tip":"無理な拡大より、一歩下がって整理する知恵が必要です。"},"50":{"n":50,"name":"不幸運","badge":"凶","text":"気が弱まり、心の苦労が伴いやすい数です。","tip":"小さな喜びを身近に置き、規則正しい生活で軸を保ちましょう。"},"51":{"n":51,"name":"春秋運","badge":"半吉半凶","text":"盛んと衰えが交互に訪れる数。流れを読む知恵が必要です。","tip":"良い時のうちに備え、苦しい時は学びで満たしましょう。"},"52":{"n":52,"name":"達眼運","badge":"大吉","text":"洞察力と先見の明に優れ、大きな成功と名誉を得る数です。","tip":"見えるものを超えて、人の心まで眺めるとさらに良いです。"},"53":{"n":53,"name":"曲節運","badge":"凶","text":"外見は良く見えても、内に屈折が多い数です。","tip":"急がず、一段ずつ確認しながら進みましょう。"},"54":{"n":54,"name":"無功運","badge":"凶","text":"努力の割に実りが少なく、疲れやすい数です。","tip":"一人で抱えず、役割を分けて負担を軽くしましょう。"},"55":{"n":55,"name":"外観運","badge":"半吉半凶","text":"外見は華やかでも、内実が伴いにくい数です。","tip":"見た目より中身を整えることに心を使ってみましょう。"},"56":{"n":56,"name":"浪跡運","badge":"凶","text":"漂うことが多く変化の激しい数。安定した居場所が恋しくなります。","tip":"一つの場所に根を下ろす小さな計画から始めましょう。"},"57":{"n":57,"name":"努力運","badge":"吉","text":"努力の末に大きな成功をつかむ数。続けることが武器です。","tip":"苦しい時にもう少しだけ続けると、扉が開きます。"},"58":{"n":58,"name":"後栄運","badge":"半吉半凶","text":"若い頃の苦労のあと、晩年に栄える数。遅咲きの花ほど長持ちします。","tip":"急がず、晩年に楽しむ良い習慣を今から植えておきましょう。"},"59":{"n":59,"name":"災厄運","badge":"凶","text":"思わぬ困難や損失が伴いやすい数です。","tip":"契約と出費は二度確かめ、慌てず一つずつ片付けましょう。"},"60":{"n":60,"name":"動揺運","badge":"凶","text":"心と状況が揺れやすい数。軸を保つ力が必要です。","tip":"決断は心が落ち着いてから。一日一つの小さな約束を守って。"},"61":{"n":61,"name":"栄華運","badge":"吉","text":"栄華と名誉が伴う数。努力が良い実りをもたらします。","tip":"良い名が長く続くよう、言葉と行いを正しく保ちましょう。"},"62":{"n":62,"name":"孤独運","badge":"凶","text":"寂しさや衰えが伴いやすい数。心の友が必要です。","tip":"自分から手を伸ばして、良い関係を育ててみましょう。"},"63":{"n":63,"name":"吉祥運","badge":"大吉","text":"万事吉祥に満ちた数。大きな成功と幸福を楽しめます。","tip":"良い気を分かち合うほど、福はさらに広がります。"},"64":{"n":64,"name":"沈滞運","badge":"凶","text":"気が滞り、物事が進みにくい数です。","tip":"焦りを手放し、基礎をもう一度点検してみましょう。"},"65":{"n":65,"name":"巨富運","badge":"大吉","text":"大きな財と富貴を成す数。事業や資産づくりに力があります。","tip":"お金の目的をはっきり決めて、良いことに使いましょう。"},"66":{"n":66,"name":"逆難運","badge":"凶","text":"逆境や難関が重なりやすい数。内面の力を育てる必要があります。","tip":"一度に解決しようとせず、一つずつ順番に片付けましょう。"},"67":{"n":67,"name":"通達運","badge":"吉","text":"道理に通じ願いを成す数。年を重ねても尊敬されます。","tip":"知っていることを隣人と分かち合うと、喜びが増します。"},"68":{"n":68,"name":"名誉運","badge":"吉","text":"名誉と発明、成功が伴う数。才能が名を輝かせます。","tip":"小さな成果も記録に残して、自分をねぎらいましょう。"},"69":{"n":69,"name":"不安運","badge":"凶","text":"心が落ち着かず、精神的な苦労が伴いやすい数です。","tip":"考えすぎるほど体を動かし、しっかり眠りましょう。"},"70":{"n":70,"name":"空虚運","badge":"凶","text":"気が抜けて寂しさが伴いやすい数です。","tip":"家族や友人と温かい会話を重ねて、心を満たしましょう。"},"71":{"n":71,"name":"養育運","badge":"半吉半凶","text":"努力で成就する一方、内に悩みを抱えやすい数です。","tip":"人をいたわるように、自分にも優しい時間をあげてください。"},"72":{"n":72,"name":"後運","badge":"凶","text":"晩年に孤独や衰えが伴いやすい数。早めの備えが大切です。","tip":"今から健康・関係・老後の計画を少しずつ立てておきましょう。"},"73":{"n":73,"name":"無力運","badge":"吉","text":"穏やかで無難な流れの数。努力すれば福が伴います。","tip":"無理をせず、今のリズムをそのまま続けましょう。"},"74":{"n":74,"name":"不入運","badge":"凶","text":"財や機会が入りにくい数。油断を戒める必要があります。","tip":"新しい学びを一つ始めて、目を外へ向けてみましょう。"},"75":{"n":75,"name":"退守運","badge":"半吉半凶","text":"守れば吉、進めば凶となる数。賢い判断が必要です。","tip":"拡大より、今あるものをしっかり守ることに力を注ぎましょう。"},"76":{"n":76,"name":"離散運","badge":"凶","text":"別れや散らばりが伴いやすい数。大切なものを留める努力が必要です。","tip":"ありがとうをこまめに伝えてみましょう。"},"77":{"n":77,"name":"前吉運","badge":"半吉半凶","text":"前半は吉ですが、後半が揺れやすい数です。","tip":"良い時ほど謙虚に、貯蓄で備えておきましょう。"},"78":{"n":78,"name":"後吉運","badge":"半吉半凶","text":"初めは苦労しますが、後半に吉が訪れる数です。","tip":"今の努力が晩年の福になります。自分を励ましてください。"},"79":{"n":79,"name":"終末運","badge":"凶","text":"気が尽きて困窮が伴いやすい数です。","tip":"大きな欲を止め、静かに今あるものを大切にしましょう。"},"80":{"n":80,"name":"遁世運","badge":"凶","text":"身を引いて隠れやすい数。大きく構えるより整理が向いています。","tip":"静かに片付け、健康と心の平和を第一にしましょう。"},"81":{"n":81,"name":"還元運","badge":"大吉","text":"すべてが太初に還り完成する数。最上の吉と長寿を楽しめます。","tip":"成し遂げたことを次の世代に分け与えると、福が完成します。"}}};
+
+'use strict';
+
+/* ---------- 상수 ---------- */
+const EL = ['木','火','土','金','水'];
+const EL_COLOR = {'木':'#3E7A4E','火':'#B5402F','土':'#B48A3E','金':'#9A8A62','水':'#2E4057'};
+const EL_DESC = {
+  kr:{'木':'성장·시작','火':'열정·표현','土':'안정·중심','金':'결단·정리','水':'지혜·유연'},
+  jp:{'木':'成長・始まり','火':'情熱・表現','土':'安定・中心','金':'決断・整理','水':'知恵・柔軟'}
+};
+const GEN = {'木':'火','火':'土','土':'金','金':'水','水':'木'};   // 상생
+const DOMAINS = [
+  {key:'wealth',   fav:'金', gen:'土', conf:'火'},
+  {key:'health',   fav:'木', gen:'水', conf:'金'},
+  {key:'bond',     fav:'火', gen:'木', conf:'水'},
+  {key:'vitality', fav:'土', gen:'火', conf:'木'}
+];
+
+/* 한글 발음오행: 초성·종성 */
+const CHO = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ','ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+const JONG = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ','ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+const VOWELS = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ'];
+const CONS_EL = {'ㄱ':'木','ㄲ':'木','ㅋ':'木','ㄴ':'火','ㄷ':'火','ㄸ':'火','ㄹ':'火','ㅌ':'火','ㅇ':'土','ㅎ':'土','ㅅ':'金','ㅆ':'金','ㅈ':'金','ㅉ':'金','ㅊ':'金','ㅁ':'水','ㅂ':'水','ㅃ':'水','ㅍ':'水'};
+const JONG_EL = {'ㄱ':'木','ㄲ':'木','ㄳ':'木','ㄴ':'火','ㄵ':'火','ㄶ':'火','ㄷ':'火','ㄹ':'火','ㄺ':'火','ㄻ':'水','ㄼ':'火','ㄽ':'火','ㄾ':'火','ㄿ':'水','ㅀ':'火','ㅁ':'水','ㅂ':'水','ㅄ':'水','ㅅ':'金','ㅆ':'金','ㅇ':'土','ㅈ':'金','ㅊ':'金','ㅋ':'木','ㅌ':'火','ㅍ':'水','ㅎ':'土'};
+const YANG = new Set(['ㅏ','ㅐ','ㅑ','ㅒ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ']);
+
+/* 일본어 五十音 行 근사 오행 */
+const HIRA_ROWS = [
+  ['a','あいうえおぁぃぅぇぉ'],
+  ['ka','かきくけこがぎぐげご'],
+  ['sa','さしすせそざじずぜぞ'],
+  ['ta','たちつてとだぢづでどっ'],
+  ['na','なにぬねの'],
+  ['ha','はひふへほばびぶべぼぱぴぷぺぽ'],
+  ['ma','まみむめも'],
+  ['ya','やゆよゃゅょ'],
+  ['ra','らりるれろ'],
+  ['wa','わをんゎ']
+];
+const ROW_EL = {a:'木',ka:'火',sa:'土',ta:'金',na:'水',ha:'木',ma:'火',ya:'土',ra:'金',wa:'水'};
+const ROW_KANA = {a:'あ',ka:'か',sa:'さ',ta:'た',na:'な',ha:'は',ma:'ま',ya:'や',ra:'ら',wa:'わ'};
+
+/* 간지 */
+const STEMS_KR = ['갑','을','병','정','무','기','경','신','임','계'];
+const STEMS_H = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
+const BRANCH_KR = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
+const BRANCH_H = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
+const ZODIAC_KR = ['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
+const ZODIAC_JP = ['ねずみ','うし','とら','うさぎ','たつ','へび','うま','ひつじ','さる','とり','いぬ','いのしし'];
+const STEM_EL = ['木','木','火','火','土','土','金','金','水','水'];
+
+/* ---------- 문구 ---------- */
+const I18N = {
+  kr: {
+    htmlLang:'ko',
+    title:'2027 정미년 · 무료 이름풀이 | 내 이름에 숨은 대운은?',
+    brandEyebrow:'2027 정미년 · 이름풀이 3탄',
+    brandName:'이름으로 보는 새해 기운',
+    langAria:'언어 선택',
+    heroEyebrow:'전통 오행(五行) · 음양(陰陽) · 2027 정미년',
+    heroTitle1:'내 이름에 숨은',
+    heroTitle2:'2027 대운은?',
+    heroSub:'이름과 출생연도만 넣으면 0.1초 만에 오행·기운·새해 운세를 풀어 드립니다. 가입 없음 · 광고 없음 · 무료',
+    formTitle:'당신의 이름을 풀어 보세요',
+    formHint:'한글 이름 1~5자를 넣어 주세요. 출생연도는 선택이에요.',
+    nameLabel:'이름',
+    namePlaceholder:'예: 박전석',
+    clearAria:'입력 지우기',
+    nameHelp:'한글 1~5자 (공백 제외)',
+    yearLabel:'출생연도',
+    yearOpt:'선택',
+    yearNone:'선택 안 함',
+    yearHelp:'넣으면 띠와 간지(干支)까지 함께 풀어 드려요.',
+    submit:'이름 풀이하기',
+    samplesLabel:'바로 해 보기',
+    errEmpty:'이름을 입력해 주세요.',
+    errInvalid:'한글 이름 1~5자로 입력해 주세요. (예: 박전석)',
+    errLong:'이름은 5자까지 풀 수 있어요.',
+    resultEyebrow:'이름 풀이 결과',
+    resultNoYear:'출생연도 미입력 · 이름 기운만으로 풀이',
+    metaMain:'주 기운',
+    metaStrokes:'한자 획수',
+    secElementTitle:'오행(五行) 기운',
+    secElementSub:'초성과 받침의 발음오행을 합산한 기운의 지도',
+    secCharTitle:'글자별 기운 막대',
+    secCharSub:'한 글자마다 초성(1.0)과 받침(0.5)의 기운을 담았습니다',
+    yinTitle:'모음 음양(陰陽)',
+    yinCount:(y,n)=>`양 陽 ${y} · 음 陰 ${n}`,
+    yinMore:'양(陽)의 기운이 조금 앞서 밝고 추진력 있는 이름입니다.',
+    yinLess:'음(陰)의 기운이 조금 앞서 차분하고 섬세한 이름입니다.',
+    yinEven:'양과 음이 고르게 어우러져 균형 잡힌 이름입니다.',
+    secFortuneTitle:'2027 정미년 종합 운세',
+    secFortuneSub:'丁未年 · 양(羊)띠 · 불이 흙을 데우는 해',
+    secLuckyTitle:'행운 아이템',
+    secLuckySub:(lack,desc)=>`이름에 가장 드문 ${lack} 기운(${desc})을 곁들여 균형을 맞춰 주는 색·숫자·방향·차`,
+    secBlessTitle:'새해 한 줄 덕담',
+    blessSign:'2027 정미년 · 새해 덕담',
+    luckyKey:{color:'색', num:'숫자', dir:'방향', tea:'차'},
+    luckyColorNote:(hex)=>hex,
+    actionSave:'결과 카드 저장 (9:16 PNG)',
+    actionShare:'공유하기',
+    actionCopy:'링크 복사',
+    actionReset:'다시 풀기',
+    actionNote:'결과 카드는 한지 느낌의 1080×1920 이미지로 저장됩니다.',
+    toastSaved:'결과 카드를 저장했어요.',
+    toastShared:'공유 창을 열었어요.',
+    toastCopied:'결과 링크를 복사했어요.',
+    toastCopyFail:'링크를 복사하지 못했어요. 주소창의 주소를 복사해 주세요.',
+    toastSaveFail:'카드를 저장하지 못했어요. 다시 시도해 주세요.',
+    methodSummary:'이 이름은 어떻게 풀이했나요?',
+    methodText:'발음오행은 훈민정음 오음(아음 ㄱ·ㅋ=木, 설음 ㄴ·ㄷ·ㄹ·ㅌ=火, 후음 ㅇ·ㅎ=土, 치음 ㅅ·ㅈ·ㅊ=金, 순음 ㅁ·ㅂ·ㅍ=水)을 초성(1.0)과 받침(0.5)에 적용했습니다. 모음은 ㅏ·ㅑ·ㅗ·ㅛ·ㅐ·ㅒ·ㅘ·ㅙ·ㅚ를 양(陽), 나머지를 음(陰)으로 보았습니다. 2027년은 丁未(정미)년으로 천간 丁(火)과 지지 未(土)가 만나 火生土의 결을 이룹니다. 운세 점수는 이름의 오행 분포와 2027년 기운의 상생·상극을 바탕으로 계산한 참고용 수치입니다.',
+    footerMain:'재미와 참고로 보는 전통 오행·이름풀이·새해 덕담입니다',
+    footerSub:'운세는 재미로만 보고, 건강·투자·법률 같은 중요한 결정의 근거로 삼지 마세요. 전통 성명학 풀이는 학파나 한자 획수 기준에 따라 차이가 있으니 재미와 참고로 보세요. 입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 풀이됩니다.',
+    stepsTitle:'이렇게 풀어 드려요',
+    steps:[
+      {n:'01', t:'이름 입력', d:'한글 1~5자. 출생연도는 선택이에요.'},
+      {n:'02', t:'오행·음양 풀이', d:'초성·종성 발음오행과 모음 음양을 막대 그래프로 보여 드려요.'},
+      {n:'03', t:'2027 운세·행운', d:'정미년 네 가지 운세와 행운 아이템, 새해 덕담까지 한 번에.'}
+    ],
+    domains:{wealth:'재물운', health:'건강운', bond:'인연운', vitality:'활력운'},
+    tiers:{4:'대길',3:'길',2:'무난',1:'차분'},
+    elDisp:e=>({'木':'목(木)','火':'화(火)','土':'토(土)','金':'금(金)','水':'水(수)'}[e]||e),
+    samples:['모지율','박전석','김민수','이영숙'],
+    // 한자·획수 입력 보조
+    strokeLabel:'한자·획수',
+    strokeOpt:'선택',
+    strokePlaceholder:'예: 牟 6, 智 12, 律 9',
+    strokeHelp:'비워 두면 대표 인명 한자로 자동 추정해요. 아는 한자나 획수를 넣으면 원·형·이·정 4격이 더 정확해집니다.',
+    strokePickHint:'자주 쓰는 인명 한자로 고르기',
+    strokePreviewInput:'직접 입력',
+    strokePreviewAuto:'대표 한자 자동 추정',
+    strokePreviewLabel:(s)=>`적용 획수: ${s}`,
+    strokeIncomplete:'획수가 이름 글자 수와 맞지 않아 자동 추정으로 풀이했어요. (예: 6 12 9)',
+    strokeBadValue:'획수는 1~50 사이 숫자로 넣어 주세요. 자동 추정으로 풀이했어요.',
+    // 성명학 4격
+    suriTitle:'성명학 4격 풀이',
+    suriSub:'한자 획수로 보는 원(元)·형(亨)·이(利)·정(貞) 4격 수리',
+    flowTitle:'초년 → 중년 → 말년 흐름',
+    flowSub:'원·형·이·정 4격의 수리를 가로 막대로 한눈에',
+    detailTitle:'원·형·이·정 4격 자세히 보기',
+    detailSub:'각 격의 81수리 명칭·길흉·인생 풀이와 따뜻한 조언',
+    summaryTitle:'전체 요약 & 2027 정미년 조언',
+    suriUnit:'획',
+    suriTipLabel:'한마디',
+    suriNote:'전통 성명학 풀이는 학파나 한자 획수 기준에 따라 차이가 있으니 재미와 참고로 보세요.',
+    suriFormula:'원격=이름1+이름2(외자 이름+1) · 형격=성+이름1 · 이격=성+이름2(외자 성+1) · 정격=성+이름1+이름2. 81을 넘으면 80을 뺀 수리로 봅니다.',
+    suriSummaryTier:{4:'네 격의 기운이 대체로 환하게 열려 있어, 시작한 일이 결실로 이어지기 좋은 이름입니다.',3:'네 격의 기운이 고르게 좋아, 꾸준히 이어 가면 알찬 한 해와 넉넉한 말년이 기다립니다.',2:'길과 고비가 번갈아 오는 흐름이라, 고비 때의 지혜가 복을 지켜 주는 이름입니다.',1:'잠시 숨을 고르며 기초를 다지는 흐름이라, 서두르지 않을 때 오히려 길이 열립니다.'},
+    suriHintMissing:(ch)=>`‘${ch}’의 대표 한자를 찾지 못해 4격을 계산하지 못했어요. 위 「한자·획수」에 획수를 직접 넣어 주세요(예: 6 12 9).`,
+    charTags:{cho:'초성', jong:'받침', none:'받침 없음'},
+    scoreUnit:'점',
+    resultStamp:'名'
+  },
+  jp: {
+    htmlLang:'ja',
+    title:'2027年・無料名前診断｜名前に隠された大運は？',
+    brandEyebrow:'2027年・名前診断 3',
+    brandName:'名前で見る新年の気',
+    langAria:'言語選択',
+    heroEyebrow:'伝統の五行・陰陽・2027年 丁未年',
+    heroTitle1:'名前に隠された',
+    heroTitle2:'2027年の大運は？',
+    heroSub:'名前と生まれ年を入れるだけ。0.1秒で五行・気のバランス・新年の運勢を診断します。登録不要・広告なし・無料',
+    formTitle:'あなたの名前を紐解きます',
+    formHint:'ひらがな・カタカナ・漢字で1〜8文字入力してください。生まれ年は任意です。',
+    nameLabel:'名前',
+    namePlaceholder:'例：佐藤陽子',
+    clearAria:'入力を消す',
+    nameHelp:'ひらがな・カタカナ・漢字 1〜8文字（空白を除く）',
+    yearLabel:'生まれ年',
+    yearOpt:'任意',
+    yearNone:'選択しない',
+    yearHelp:'入れると干支と十二支もあわせて診断します。',
+    submit:'名前を診断する',
+    samplesLabel:'サンプル',
+    errEmpty:'名前を入力してください。',
+    errInvalid:'ひらがな・カタカナ・漢字で1〜8文字入力してください。（例：佐藤陽子）',
+    errLong:'名前は8文字まで診断できます。',
+    resultEyebrow:'診断結果',
+    resultNoYear:'生まれ年なし・名前の気だけで診断',
+    metaMain:'主な気',
+    metaStrokes:'漢字の総画',
+    secElementTitle:'五行の気',
+    secElementSub:'文字の音（行）から見た気のバランス',
+    secCharTitle:'一文字ごとの気',
+    secCharSub:'漢字は画数と読みの行、かなは五十音の行で判定しました',
+    secFortuneTitle:'2027年 丁未年の総合運勢',
+    secFortuneSub:'丁未年・未（ひつじ）年・火が土を温める年',
+    secLuckyTitle:'幸運の色・数字・方角・お茶',
+    secLuckySub:(lack,desc)=>`名前で足りない${lack}（${desc}）の気を補う色・数字・方角・お茶`,
+    secBlessTitle:'新年のひとこと',
+    blessSign:'2027年 丁未年・新年のご挨拶',
+    luckyKey:{color:'色', num:'数字', dir:'方角', tea:'茶'},
+    luckyColorNote:(hex)=>hex,
+    actionSave:'結果カードを保存（9:16 PNG）',
+    actionShare:'シェアする',
+    actionCopy:'リンクをコピー',
+    actionReset:'もう一度占う',
+    actionNote:'結果カードは和紙風の1080×1920画像で保存されます。',
+    toastSaved:'結果カードを保存しました。',
+    toastShared:'シェア画面を開きました。',
+    toastCopied:'結果リンクをコピーしました。',
+    toastCopyFail:'リンクをコピーできませんでした。アドレスバーのURLをコピーしてください。',
+    toastSaveFail:'カードを保存できませんでした。もう一度お試しください。',
+    methodSummary:'この診断の計算方法',
+    methodText:'五行の気は、ひらがな・カタカナは五十音の行（あ行＝木、か行＝火、さ行＝土、た行＝金、な行＝水、は行＝木、ま行＝火、や行＝土、ら行＝金、わ行＝水）による簡易判定、漢字は名前読みの行と画数（Unicode Unihan kTotalStrokes 基準）で近似しました。2027年は丁未年、天干の丁（火）と地支の未（土）が火生土の気をなす年です。運勢スコアは名前の五行分布と2027年の気の相性から算出した参考値です。',
+    footerMain:'伝統の五行・名前診断・新年のご挨拶を楽しむための参考情報です',
+    footerSub:'運勢は楽しむためのもので、健康・投資・法律などの大切な判断の根拠にはしないでください。伝統的な姓名判断は学派や漢字の画数基準によって違いがあります。楽しみと参考までにご覧ください。入力した名前はサーバーに送信されず、このブラウザの中だけで診断されます。',
+    stepsTitle:'診断の流れ',
+    steps:[
+      {n:'01', t:'名前を入力', d:'かな・漢字1〜8文字。生まれ年は任意です。'},
+      {n:'02', t:'五行・気を読む', d:'五十音の行と画数から気のバランスを棒グラフで。'},
+      {n:'03', t:'2027年の運勢', d:'4つの運勢と幸運アイテム、新年のひとことまで。'}
+    ],
+    domains:{wealth:'金運', health:'健康運', bond:'ご縁運', vitality:'活力運'},
+    tiers:{4:'大吉',3:'吉',2:'中吉',1:'小吉'},
+    elDisp:e=>e,
+    samples:['佐藤陽子','さくら','高橋美咲'],
+    strokeLabel:'漢字・画数',
+    strokeOpt:'任意',
+    strokePlaceholder:'例：7 18 12 3',
+    strokeHelp:'空欄なら漢字の画数（Unicode Unihan 基準）で自動計算します。かなの名前は画数を入力してください。',
+    strokePreviewInput:'入力した画数',
+    strokePreviewAuto:'漢字の画数から自動計算',
+    strokePreviewLabel:(s)=>`適用画数：${s}`,
+    strokeIncomplete:'画数が名前の文字数と合わないため、自動計算で診断しました。',
+    strokeBadValue:'画数は1〜50の数字で入力してください。',
+    strokeKana:'かなには画数がありません。漢字の名前か、画数の入力をお使いください（例：7 18 12 3）。',
+    suriTitle:'姓名判断 五格',
+    suriSub:'漢字の画数から見る 天格・人格・地格・外格・総格',
+    flowTitle:'初年運 → 中年運 → 晩年運・総運',
+    flowSub:'四つの運の流れを横棒グラフでひと目で',
+    detailTitle:'五格の詳細',
+    detailSub:'それぞれの数理・吉凶・運勢とひとことアドバイス',
+    summaryTitle:'全体のまとめ & 2027年のアドバイス',
+    suriUnit:'画',
+    suriTipLabel:'ひとこと',
+    suriNote:'伝統的な姓名判断は学派や漢字の画数基準によって違いがあります。楽しみと参考までにご覧ください。',
+    suriFormula:'天格＝姓の画数、人格＝姓＋名の1字目、地格＝名の画数（一字名は＋1）、外格＝総格−人格＋1、総格＝全体の画数。81を超える数は80を引いて数理を見ます。',
+    suriSummaryTier:{4:'四つの運の気が明るく開いていて、始めたことが実になりやすい名前です。',3:'四つの運がバランスよく良い流れで、続けるほど実りとゆたかな晩年が待っています。',2:'吉と試練が交互に来る流れ。試練のときの知恵が福を守ってくれる名前です。',1:'少し立ち止まって土台を整える流れ。焦らず進むほど道が開けます。'},
+    flowStage:{chi:'初年運',jin:'中年運',gai:'晩年運',sou:'総運'},
+    suriHintMissing:(ch)=>`「${ch}」の画数がわかりませんでした。上の「漢字・画数」に画数を入力してください（例：7 18 12 3）。`,
+    suriHintKana:'かなには画数がないため、姓名判断の五格はまだ表示できません。漢字の名前（例：佐藤陽子）か、上の「漢字・画数」に画数を入れてください。',
+    charTags:{cho:'', jong:'', none:''},
+    scoreUnit:'点',
+    resultStamp:'名'
+  }
+};
+
+/* 기운별 성격 한 줄 */
+const DOM_TEXT = {
+  kr:{
+    '木':'나무가 뿌리내리며 한 계절씩 자라듯, 꾸준함이 곧 복이 되는 이름입니다.',
+    '火':'불씨가 주변을 따뜻하게 데우듯, 사람을 밝히고 이끄는 기운이 이름에 담겨 있습니다.',
+    '土':'넓은 들판처럼 품이 크고 든든해, 곁에 있는 사람이 편안해지는 이름입니다.',
+    '金':'잘 벼린 그릇처럼 단단하고 결이 곧아, 맡은 일을 반듯하게 해내는 이름입니다.',
+    '水':'물이 흐르며 길을 내듯 유연하고 지혜로워, 어려운 때일수록 길을 찾아내는 이름입니다.'
+  },
+  jp:{
+    '木':'木が根を張り季節ごとに育つように、積み重ねが実を結ぶ名前です。',
+    '火':'火が周りを温めるように、人を照らし導く気が名前には宿っています。',
+    '土':'広い大地のように懐が深く、そばにいる人が安心できる名前です。',
+    '金':'鍛えられた器のように芯が強く筋が通った、任されたことをきちんと成し遂げる名前です。',
+    '水':'水が道を探して流れるように柔らかく賢く、困ったときほど道を見つける名前です。'
+  }
+};
+const OPEN_TEXT = {
+  kr:'2027년은 丁未(정미)년, 불(火)이 흙(土)을 데워 주는 양(羊)띠 해입니다.',
+  jp:'2027年は丁未年、火が土を温める未（ひつじ）年の年にあたります。'
+};
+const ADVICE = {
+  kr:{
+    4:'2027 정미년에는 그동안 미뤄 둔 일에 작은 첫걸음을 떼어 보세요. 흐름이 당신 편입니다.',
+    3:'2027 정미년에는 서두르지 않고 한 가지씩 정리해 나갈 때 가장 좋은 결실이 옵니다.',
+    2:'2027 정미년에는 욕심을 반만 내려놓고 몸과 마음의 리듬을 지키면 한결 넉넉해집니다.',
+    1:'2027 정미년에는 새로운 것을 벌이기보다 이미 가진 것을 돌보고 가다듬는 데 마음을 쓰면 좋습니다.'
+  },
+  jp:{
+    4:'2027年・丁未年は、先延ばしにしていたことに小さな一歩を踏み出してみてください。流れが味方する年です。',
+    3:'2027年・丁未年は、焦らず一つずつ整えていくと、いちばん良い実りが届きます。',
+    2:'2027年・丁未年は、欲を半分手放して心と体のリズムを保つと、ぐっとゆとりが生まれます。',
+    1:'2027年・丁未年は、新しく何かを始めるより、すでに持っているものを手入れする時間が実を結びます。'
+  }
+};
+const DOMAIN_NOTES = {
+  kr:{
+    wealth:{4:'들어오는 흐름이 맑습니다. 작게 시작한 일이 알차게 돌아와요.',3:'꾸준히 모으면 알찬 한 해. 새는 지출만 막아도 든든합니다.',2:'큰 욕심보다 살림을 정리하는 절약이 복을 지켜 줍니다.',1:'지출을 한 번 더 살피고, 작은 목돈 계획부터 세워 보세요.'},
+    health:{4:'기운이 잘 돌아요. 산책과 규칙적인 수면을 이어 가기 좋습니다.',3:'컨디션의 흐름이 고른 편. 무리만 피하면 한 해가 가볍습니다.',2:'바쁠수록 식사와 휴식의 리듬을 먼저 챙겨 주세요.',1:'따뜻한 물과 이른 잠자리로 기운을 채우는 데 마음을 쓰세요.'},
+    bond:{4:'귀한 인연이 곁을 찾아옵니다. 먼저 손을 내밀어 보세요.',3:'오래된 인연을 한 번 더 챙기면 따뜻한 소식이 생깁니다.',2:'서두르지 않고 마음을 열면 좋은 인연이 천천히 자리 잡아요.',1:'가까운 사람의 말을 조금 더 들어 주는 것이 인연의 열쇠입니다.'},
+    vitality:{4:'새로운 시작에 힘이 붙는 해. 밖으로 나가고 싶은 마음이 샘솟습니다.',3:'작은 목표 하나를 정해 매일 조금씩 이어 가기 좋습니다.',2:'해낼 것만 추려 두면 하루의 리듬이 한결 가벼워집니다.',1:'충분히 쉬며 체력을 다지면 다음 흐름을 받을 준비가 됩니다.'}
+  },
+  jp:{
+    wealth:{4:'入ってくる流れが澄んでいます。小さく始めたことが実を結びます。',3:'こつこつ貯めれば実りのある一年。余計な出費を抑えると安心です。',2:'大きな欲より、暮らしを整える節約が福を守ってくれます。',1:'支出をもう一度見直し、小さな貯蓄計画から始めてみましょう。'},
+    health:{4:'気の巡りが良い年。散歩と規則正しい睡眠を続けたいですね。',3:'調子の波が穏やか。無理さえ避ければ軽やかな一年です。',2:'忙しいときほど、食事と休憩のリズムを先に整えましょう。',1:'温かいお茶と早めの就寝で、気を満たすことを心がけてください。'},
+    bond:{4:'大切なご縁が近づいてきます。自分から手を伸ばしてみてください。',3:'古いご縁を大切にすると、温かい知らせが届きます。',2:'焦らず心を開けば、良いご縁がゆっくりと育ちます。',1:'身近な人の話にゆっくり耳を傾けることがご縁の鍵です。'},
+    vitality:{4:'新しい一歩に力が湧く年。外へ出たくなる気持ちがわいてきます。',3:'小さな目標を一つ決めて、毎日少しずつ続けると吉。',2:'やることを絞ると、毎日のリズムがぐっと軽くなります。',1:'しっかり休んで体力を整えると、次の流れを受け取る準備ができます。'}
+  }
+};
+const LUCKY = {
+  '木':{
+    kr:{color:'연두·쪽빛', hex:'#4E7D57', num:'3 · 8', dir:'동쪽 (東)', tea:'봄 · 쑥차', tip:'봄 햇살 같은 연두빛 소품과 향긋한 쑥차 한 잔으로 새해의 문을 열어 보세요.'},
+    jp:{color:'若草・青', hex:'#4E7D57', num:'3・8', dir:'東', tea:'春・よもぎ茶', tip:'若草色の小物と香りよいよもぎ茶で、新年の扉をそっと開いてみましょう。'}
+  },
+  '火':{
+    kr:{color:'주홍빛', hex:'#B5402F', num:'2 · 7', dir:'남쪽 (南)', tea:'여름 · 매실차', tip:'붉은 주홍 소품과 새콤한 매실차 한 잔이 하루의 활기를 돋워 줍니다.'},
+    jp:{color:'朱赤', hex:'#B5402F', num:'2・7', dir:'南', tea:'夏・梅茶', tip:'朱赤の小物とさっぱりした梅茶で、毎日の元気をチャージしてみましょう。'}
+  },
+  '土':{
+    kr:{color:'대추빛 황금', hex:'#B48A3E', num:'5 · 10', dir:'가운데 (中央)', tea:'환절기 · 대추차', tip:'대추빛 소품과 달큰한 대추차 한 잔이 마음의 중심을 잡아 줍니다.'},
+    jp:{color:'黄土・山吹', hex:'#B48A3E', num:'5・10', dir:'中央', tea:'季節の変わり目・棗茶', tip:'山吹色の小物と甘い棗茶で、心の真ん中を整えてみましょう。'}
+  },
+  '金':{
+    kr:{color:'백자빛 흰색', hex:'#D9D2BF', num:'4 · 9', dir:'서쪽 (西)', tea:'가을 · 배차', tip:'백자 같은 흰 소품과 은은한 배차 한 잔이 하루의 결을 곧게 다듬어 줍니다.'},
+    jp:{color:'白磁', hex:'#D9D2BF', num:'4・9', dir:'西', tea:'秋・梨茶', tip:'白磁のような白い小物とやさしい梨茶で、気持ちを整えてみましょう。'}
+  },
+  '水':{
+    kr:{color:'먹빛 감청', hex:'#2E4057', num:'1 · 6', dir:'북쪽 (北)', tea:'겨울 · 생강차', tip:'감청빛 소품과 따뜻한 생강차 한 잔이 지혜의 흐름을 도와줍니다.'},
+    jp:{color:'紺・墨', hex:'#2E4057', num:'1・6', dir:'北', tea:'冬・生姜茶', tip:'紺色の小物と温かい生姜茶で、知恵の流れを整えてみましょう。'}
+  }
+};
+
+/* ---------- 유틸 ---------- */
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function hashStr(s){let h=2166136261>>>0;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return h>>>0;}
+function ucode(ch){return 'U+'+ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+
+/* ---------- 간지 계산 ---------- */
+function ganzhi(year){
+  const s=((year-4)%10+10)%10, b=((year-4)%12+12)%12;
+  return {s,b,hanja:STEMS_H[s]+BRANCH_H[b],kr:STEMS_KR[s]+BRANCH_KR[b],zodiacKr:ZODIAC_KR[b],zodiacJp:ZODIAC_JP[b],stemEl:STEM_EL[s]};
+}
+function yearLabel(year, lang){
+  const g=ganzhi(year);
+  if(lang==='kr') return `${year}년 · ${g.kr}(${g.hanja})년 · ${g.zodiacKr}띠`;
+  return `${year}年・${g.hanja}年・${BRANCH_H[g.b]}（${g.zodiacJp}）年`;
+}
+
+/* ---------- 전통 성명학 4격(원·형·이·정) · JP 五格 ---------- */
+const COMPOUND_SURNAMES = ['남궁','황보','선우','제갈','사공','서문','독고','동방','어금','강전'];
+const LUCK_VAL = {'대길':4,'길':3,'반길반흉':2,'흉':1,'大吉':4,'吉':3,'半吉半凶':2,'凶':1};
+function luckClass(badge){ return 'luck-'+(LUCK_VAL[badge]||2); }
+
+/* "圭6 智12 律9" / "6,12,9" / "圭智律" 형식의 선택 입력 파싱 */
+function parseStrokeInput(raw, nameLen){
+  const s=String(raw||'').trim();
+  if(!s) return null;
+  const re=/([\u4E00-\u9FFF\uF900-\uFAFF])|(\d{1,3})/g;
+  const tokens=[]; let m;
+  while((m=re.exec(s))){ if(m[1]) tokens.push({type:'hanja', ch:m[1]}); else tokens.push({type:'num', n:parseInt(m[2],10)}); }
+  if(!tokens.length) return {error:'value'};
+  const items=[];
+  for(let i=0;i<tokens.length;i++){
+    const t=tokens[i];
+    if(t.type==='hanja'){
+      if(tokens[i+1] && tokens[i+1].type==='num'){ items.push({char:t.ch, strokes:tokens[i+1].n}); i++; }
+      else if(HANJA_STROKES[t.ch]!=null){ items.push({char:t.ch, strokes:HANJA_STROKES[t.ch]}); }
+      else items.push({char:t.ch, strokes:null});
+    }else{
+      items.push({char:null, strokes:t.n});
+    }
+  }
+  if(items.length!==nameLen) return {error:'count'};
+  if(items.some(it=>it.strokes==null || it.strokes<1 || it.strokes>50)) return {error:'value'};
+  return {ok:true, strokes:items.map(it=>it.strokes), chars:items.map(it=>it.char)};
+}
+
+/* 획수 결정: 직접 입력 → (KR) 대표 한자 자동 추정 / (JP) 한자 테이블 자동 */
+function resolveStrokes(name, lang, strokeRaw){
+  const chars=[...name]; const n=chars.length;
+  const parsed=parseStrokeInput(strokeRaw, n);
+  if(parsed && parsed.ok) return {ok:true, source:'input', strokes:parsed.strokes, chars:parsed.chars, note:null};
+  const pnote = parsed && parsed.error ? parsed.error : null;
+  if(lang==='kr'){
+    const strokes=[], hs=[]; let missing=null;
+    for(const ch of chars){
+      const c=KR_HANJA[ch];
+      if(c && c.length){ hs.push(c[0][0]); strokes.push(c[0][1]); }
+      else { hs.push(null); strokes.push(null); if(!missing) missing=ch; }
+    }
+    if(!missing) return {ok:true, source:'auto', strokes, chars:hs, note:pnote};
+    return {ok:false, reason:'missing', char:missing, note:pnote};
+  }
+  // 日本語: 漢字は KANJI_TABLE の画数から自動計算
+  const strokes=[], hs=[]; let kana=null, unknown=null, prev=null;
+  for(const ch of chars){
+    if(ch==='々'){ if(prev==null){ unknown=ch; break; } strokes.push(prev); hs.push('々'); continue; }
+    const code=ch.codePointAt(0);
+    const k=(code>=0x30A1&&code<=0x30F6)?String.fromCodePoint(code-0x60):ch;
+    if(kanaRow(k)){ kana=ch; break; }
+    const t=KANJI_TABLE[ch];
+    if(t){ strokes.push(t[0]); hs.push(ch); prev=t[0]; }
+    else { unknown=ch; break; }
+  }
+  if(kana) return {ok:false, reason:'kana', char:kana, note:pnote};
+  if(unknown) return {ok:false, reason:'missing', char:unknown, note:pnote};
+  return {ok:true, source:'auto', strokes, chars:hs, note:pnote};
+}
+
+function suriGrid(key, hanja, label, stage, num, data, flowStage){
+  const reduced=((num-1)%81)+1;
+  const e=data[String(reduced)];
+  return {key, hanja, label, stage, flowStage: flowStage||stage, rawNum:num, num:reduced,
+          name:e.name, badge:e.badge, text:e.text, tip:e.tip, luck:LUCK_VAL[e.badge]||2};
+}
+function computeSuri(name, strokes, lang){
+  const n=strokes.length; const chars=[...name]; const data=SURI[lang];
+  if(lang==='kr'){
+    let sLen=1;
+    if(n>=3 && COMPOUND_SURNAMES.includes(chars.slice(0,2).join(''))) sLen=2;
+    let seong, g1, g2=null, single=false;
+    if(n===2){ seong=strokes[0]; g1=strokes[1]; single=true; }
+    else if(sLen===2){
+      seong=strokes[0]+strokes[1];
+      if(n===3){ g1=strokes[2]; single=true; }
+      else { g1=strokes[2]; g2=strokes.slice(3).reduce((a,b)=>a+b,0); }
+    }else{
+      seong=strokes[0];
+      if(n===3){ g1=strokes[1]; g2=strokes[2]; }
+      else { g1=strokes[1]; g2=strokes.slice(2).reduce((a,b)=>a+b,0); }
+    }
+    let gs;
+    if(single){
+      gs=[ suriGrid('won','元','원격','초년운', g1+1, data),
+           suriGrid('hyeong','亨','형격','청·중년운', seong+g1, data),
+           suriGrid('i','利','이격','중·장년운', seong+1, data),
+           suriGrid('jeong','貞','정격','말년운·총운', seong+g1, data) ];
+    }else{
+      gs=[ suriGrid('won','元','원격','초년운', g1+g2, data),
+           suriGrid('hyeong','亨','형격','청·중년운', seong+g1, data),
+           suriGrid('i','利','이격','중·장년운', seong+g2, data),
+           suriGrid('jeong','貞','정격','말년운·총운', seong+g1+g2, data) ];
+    }
+    return {ok:true, grids:gs, flow:gs.slice()};
+  }
+  // 日本語: 天格・人格・地格・外格・総格（姓は1〜2字、3字以上は2字姓として簡易判定）
+  const fs=I18N.jp.flowStage;
+  if(n===1){
+    const v=strokes[0];
+    const g1=[ suriGrid('ten','天','天格','祖運・初年', v+1, data, '天格'), suriGrid('jin','人','人格','主運・中年', v+1, data, fs.jin), suriGrid('chi','地','地格','前運・初年', v+1, data, fs.chi), suriGrid('gai','外','外格','副運・晩年', 2, data, fs.gai), suriGrid('sou','総','総格','総運・晩年', v+1, data, fs.sou) ];
+    return {ok:true, grids:g1, flow:['chi','jin','gai','sou'].map(k=>g1.find(x=>x.key===k))};
+  }
+  const ONE_KANJI_SURNAMES = new Set([...'林森原岡関堀辻西東南北谷嶋島清殿阿角広畑堀']);
+  let sLen;
+  if(n===2) sLen=1;
+  else sLen = ONE_KANJI_SURNAMES.has(chars[0]) ? 1 : 2;
+  if(sLen>=n) sLen=n-1;
+  const surSum=strokes.slice(0,sLen).reduce((a,b)=>a+b,0);
+  const surLast=strokes[sLen-1];
+  const given=strokes.slice(sLen);
+  const givenSum=given.reduce((a,b)=>a+b,0);
+  const ten=surSum;
+  const jin=surLast+given[0];
+  const chi=given.length===1 ? given[0]+1 : givenSum;
+  const sou=surSum+givenSum;
+  const gai=sou-jin+1;
+  const gs=[ suriGrid('ten','天','天格','祖運・初年', ten, data, '天格'),
+             suriGrid('jin','人','人格','主運・中年', jin, data, fs.jin),
+             suriGrid('chi','地','地格','前運・初年', chi, data, fs.chi),
+             suriGrid('gai','外','外格','副運・晩年', gai, data, fs.gai),
+             suriGrid('sou','総','総格','総運・晩年', sou, data, fs.sou) ];
+  const flowKeys=['chi','jin','gai','sou'];
+  return {ok:true, grids:gs, flow:flowKeys.map(k=>gs.find(x=>x.key===k))};
+}
+function summarizeSuri(flow){
+  const avg=flow.reduce((a,b)=>a+b.luck,0)/flow.length;
+  const tier= avg>=3.7?4: avg>=2.9?3: avg>=2.2?2:1;
+  let best=flow[0], weak=flow[0];
+  for(const g of flow){
+    if(g.luck>best.luck || (g.luck===best.luck && g.num>best.num)) best=g;
+    if(g.luck<weak.luck || (g.luck===weak.luck && g.num<weak.num)) weak=g;
+  }
+  return {tier, best, weak};
+}
+function buildSuri(name, lang, strokeRaw){
+  const r=resolveStrokes(name, lang, strokeRaw);
+  if(!r.ok) return {ok:false, reason:r.reason, char:r.char, note:r.note};
+  const c=computeSuri(name, r.strokes, lang);
+  c.source=r.source; c.strokes=r.strokes; c.chars=r.chars; c.note=r.note;
+  c.summary=summarizeSuri(c.flow);
+  return c;
+}
+
+/* ---------- 한글 분석 ---------- */
+function analyzeKoreanChar(ch){
+  const code=ch.codePointAt(0)-0xAC00;
+  const cho=CHO[Math.floor(code/588)];
+  const jung=VOWELS[Math.floor((code%588)/28)];
+  const jong=JONG[code%28];
+  const initialEl=CONS_EL[cho];
+  const finalEl=jong?JONG_EL[jong]:null;
+  return {char:ch, kind:'hangul', cho, jung, jong, initialEl, finalEl, yinYang:YANG.has(jung)?'yang':'yin'};
+}
+
+/* ---------- 일본어 분석 ---------- */
+function kanaRow(k){
+  const c=k.codePointAt(0);
+  if(c>=0x3041&&c<=0x3096){
+    for(const [row,chars] of HIRA_ROWS){ if(chars.includes(k)) return row; }
+  }
+  return null;
+}
+function analyzeJPChar(ch, prevEl){
+  const code=ch.codePointAt(0);
+  const k=(code>=0x30A1&&code<=0x30F6)?String.fromCodePoint(code-0x60):ch; // 가타카나→히라가나
+  const u=ucode(ch);
+  if(k==='ー'||k==='々'){
+    return {char:ch, kind:'repeat', el:prevEl||'土', weight:0.5, strokes:null, label:k==='ー'?'長音':'繰返', ucode:u};
+  }
+  const row=kanaRow(k);
+  if(row){
+    return {char:ch, kind:'kana', row, el:ROW_EL[row], weight:1, strokes:null, label:ROW_KANA[row]+(ROW_KANA[row]==='あ'?'':'')+'行', ucode:u};
+  }
+  const t=KANJI_TABLE[ch];
+  if(t){
+    return {char:ch, kind:'kanji', el:t[1], weight:1, strokes:t[0], label:t[0]+'画', ucode:u};
+  }
+  return {char:ch, kind:'unknown', el:EL[code%5], weight:1, strokes:null, label:'簡易', ucode:u, unknown:true};
+}
+
+/* ---------- 이름 분석 ---------- */
+function analyze(name, year, lang){
+  const chars=[...name];
+  const counts={'木':0,'火':0,'土':0,'金':0,'水':0};
+  const infos=[];
+  let yang=0, yin=0, strokesTotal=0, anyKanji=false, unknownKanji=false;
+  if(lang==='kr'){
+    for(const ch of chars){
+      const info=analyzeKoreanChar(ch);
+      counts[info.initialEl]+=1;
+      if(info.finalEl) counts[info.finalEl]+=0.5;
+      if(info.yinYang==='yang') yang++; else yin++;
+      infos.push(info);
+    }
+  }else{
+    let prev=null;
+    for(const ch of chars){
+      const info=analyzeJPChar(ch, prev);
+      counts[info.el]+=info.weight;
+      prev=info.el;
+      if(info.kind==='kanji'){anyKanji=true;strokesTotal+=info.strokes;}
+      if(info.kind==='unknown') unknownKanji=true;
+      infos.push(info);
+    }
+  }
+  const total=EL.reduce((s,e)=>s+counts[e],0);
+  const pct={}; EL.forEach(e=>pct[e]=total?counts[e]/total*100:0);
+  let dominant=EL[0];
+  for(const e of EL){ if(counts[e]>counts[dominant]) dominant=e; }
+  const minCnt=Math.min(...EL.map(e=>counts[e]));
+  const lacks=EL.filter(e=>counts[e]===minCnt);
+  const lacking=lacks.find(e=>GEN[e]===dominant)||lacks[0];
+
+  const g = year ? ganzhi(year) : null;
+  const scores={};
+  const seedBase=name+'|'+(year||'x');
+  for(const d of DOMAINS){
+    let sc=70;
+    sc+=Math.min(counts[d.fav],3)*6;
+    sc+=Math.min(counts[d.gen],2)*3.5;
+    sc-=Math.min(counts[d.conf],2)*2.5;
+    if(d.fav==='火'||d.fav==='土') sc+=4; else if(d.gen==='火'||d.gen==='土') sc+=2;
+    if(g){ if(g.stemEl===d.fav) sc+=4; else if(g.stemEl===d.gen) sc+=2; else if(g.stemEl===d.conf) sc-=2; }
+    sc+=hashStr(seedBase+'|'+d.key)%6;
+    scores[d.key]=clamp(Math.round(sc),70,98);
+  }
+  const tierOf=sc=>sc>=90?4:sc>=82?3:sc>=75?2:1;
+  const fortunes=DOMAINS.map(d=>({key:d.key, score:scores[d.key], tier:tierOf(scores[d.key])}));
+  const avg=Math.round(fortunes.reduce((s,f)=>s+f.score,0)/fortunes.length);
+  const overallTier=tierOf(avg);
+
+  return {
+    name, lang, year, g, infos, counts, pct, total, dominant, lacking, yang, yin,
+    scores, fortunes, avg, overallTier,
+    strokesTotal: anyKanji && !unknownKanji ? strokesTotal : null,
+    unknownKanji
+  };
+}
+
+/* ============================================================
+   상태 & DOM
+   ============================================================ */
+const state = { lang:'kr', result:null, lastQuery:null };
+const $=id=>document.getElementById(id);
+const el={};
+['brandEyebrow','brandName','heroEyebrow','heroTitle','heroSub','formTitle','formHint','nameLabel','nameInput','nameHelp','nameError','clearBtn','yearLabel','yearOpt','yearSelect','yearHelp','submitLabel','nameForm','sampleRow','result','stepsTitle','stepsGrid','footerMain','footerSub','toast','cardCanvas','langSwitch','submitBtn','strokeInput','strokeLabel','strokeOpt','strokeHelp','strokeField','strokeNote','hanjaPicker','strokePreview'].forEach(k=>el[k]=$(k));
+
+/* ---------- 언어 적용 ---------- */
+function applyLang(lang, opts){
+  opts=opts||{};
+  state.lang=lang;
+  const t=I18N[lang];
+  document.documentElement.lang=t.htmlLang;
+  document.title=t.title;
+  const md=document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content',t.heroSub);
+
+  el.brandEyebrow.textContent=t.brandEyebrow;
+  el.brandName.textContent=t.brandName;
+  el.heroEyebrow.textContent=t.heroEyebrow;
+  el.heroTitle.innerHTML=esc(t.heroTitle1)+'<br>'+(lang==='kr'?'<span class="accent">2027</span>':esc(t.heroTitle2));
+  if(lang==='kr'){ el.heroTitle.innerHTML=esc(t.heroTitle1)+'<br><span class="accent">2027</span> 대운은?'; }
+  el.heroSub.textContent=t.heroSub;
+  el.formTitle.textContent=t.formTitle;
+  el.formHint.textContent=t.formHint;
+  el.nameLabel.textContent=t.nameLabel;
+  el.nameInput.placeholder=t.namePlaceholder;
+  el.nameInput.setAttribute('aria-label',t.nameLabel);
+  el.clearBtn.setAttribute('aria-label',t.clearAria);
+  el.nameHelp.textContent=t.nameHelp;
+  if(el.strokeLabel) el.strokeLabel.textContent=t.strokeLabel;
+  if(el.strokeOpt) el.strokeOpt.textContent=t.strokeOpt;
+  if(el.strokeHelp) el.strokeHelp.textContent=t.strokeHelp;
+  if(el.strokeInput){ el.strokeInput.placeholder=t.strokePlaceholder; el.strokeInput.setAttribute('aria-label',t.strokeLabel); }
+  el.yearLabel.textContent=t.yearLabel;
+  el.yearOpt.textContent=t.yearOpt;
+  el.yearHelp.textContent=t.yearHelp;
+  el.submitLabel.textContent=t.submit;
+  el.langSwitch.setAttribute('aria-label',t.langAria);
+  el.stepsTitle.textContent=t.stepsTitle;
+  el.footerMain.textContent=t.footerMain;
+  el.footerSub.textContent=t.footerSub;
+
+  // 연도 셀렉트
+  const prevYear=el.yearSelect.value;
+  const years=[]; for(let y=2026;y>=1930;y--) years.push(y);
+  el.yearSelect.innerHTML='<option value="">'+esc(t.yearNone)+'</option>'+years.map(y=>`<option value="${y}">${esc(yearLabel(y,lang))}</option>`).join('');
+  if(prevYear) el.yearSelect.value=prevYear;
+
+  // 예시 칩
+  // 예시 칩 (이름, 출생연도, 한자 획수 선택값)
+  const sampleMeta = lang==='kr'
+    ? [['모지율','2005','6 12 9'],['박전석','1966',''],['김민수','',''],['이영숙','','']]
+    : [['佐藤陽子','1990',''],['さくら','',''],['高橋美咲','','']];
+  el.sampleRow.innerHTML='<span class="samples-label">'+esc(t.samplesLabel)+'</span>'+sampleMeta.map(([n,y,s])=>`<button type="button" class="chip" data-name="${esc(n)}" data-year="${y}" data-strokes="${esc(s)}">${esc(n)}</button>`).join('');
+  el.sampleRow.setAttribute('aria-label',t.samplesLabel);
+
+  // 단계
+  el.stepsGrid.innerHTML=t.steps.map(s=>`<div class="step"><span class="step-n" aria-hidden="true">${esc(s.n)}</span><div><b>${esc(s.t)}</b><span class="step-d">${esc(s.d)}</span></div></div>`).join('');
+
+  // 언어 버튼
+  el.langSwitch.querySelectorAll('.lang-btn').forEach(b=>{
+    const on=b.dataset.lang===lang;
+    b.classList.toggle('is-active',on);
+    b.setAttribute('aria-pressed',on?'true':'false');
+  });
+
+  // 토스트 초기화 (언어 전환 시 이전 언어 문구가 남지 않게)
+  if(el.toast){ el.toast.classList.remove('show'); el.toast.textContent=''; clearTimeout(toastTimer); }
+
+  hideError();
+
+  // 현재 입력이 새 언어에 유효하면 결과 재렌더, 아니면 숨김
+  if(state.result){
+    if(validName(state.result.name,lang)){ runAnalyze(state.result.name, state.result.year, {lang, scroll:false, silent:true}); }
+    else { hideResult(); state.result=null; state.lastQuery=null; }
+  } else if(opts.keepInput===false){
+    el.nameInput.value='';
+  }
+  if(typeof updateStrokeAssist==='function') updateStrokeAssist();
+  updateClearBtn();
+}
+
+/* ---------- 검증 ---------- */
+const KR_RE=/^[가-힣]{1,5}$/;
+const JP_CHAR=/[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u3005\u3006\u30FC]/;
+function normalizeName(v, lang){
+  let s=String(v||'').replace(/\s+/g,'');
+  if(lang==='jp'){ // 전각 영숫자 등은 그대로 두고 검증에서 거른다
+    s=s.normalize('NFC');
+  }
+  return s;
+}
+function validName(name, lang){
+  if(lang==='kr') return KR_RE.test(name);
+  if(!name || [...name].length>8) return false;
+  return [...name].every(ch=>JP_CHAR.test(ch));
+}
+function validateInput(raw, lang){
+  const name=normalizeName(raw, lang);
+  const t=I18N[lang];
+  if(!name) return {ok:false, code:'empty', msg:t.errEmpty, name};
+  if(lang==='kr'){
+    if([...name].length>5 && [...name].every(ch=>/[가-힣]/.test(ch))) return {ok:false, code:'long', msg:t.errLong, name};
+    if(!KR_RE.test(name)) return {ok:false, code:'invalid', msg:t.errInvalid, name};
+  }else{
+    if([...name].length>8) return {ok:false, code:'long', msg:t.errLong, name};
+    if(!validName(name, lang)) return {ok:false, code:'invalid', msg:t.errInvalid, name};
+  }
+  return {ok:true, name};
+}
+function showError(msg){ el.nameError.textContent=msg; el.nameError.hidden=false; el.nameInput.setAttribute('aria-invalid','true'); }
+function hideError(){ el.nameError.hidden=true; el.nameError.textContent=''; el.nameInput.removeAttribute('aria-invalid'); }
+function updateClearBtn(){ el.clearBtn.classList.toggle('show', el.nameInput.value.length>0); }
+
+/* ---------- 결과 그리기 ---------- */
+function elRowHTML(e, pct, lang){
+  const nameDisp = lang==='kr' ? {'木':'목','火':'화','土':'토','金':'금','水':'수'}[e] : e;
+  const glyph = e;
+  return `<div class="el-row">
+    <span class="el-name"><i class="el-glyph" style="color:${EL_COLOR[e]}">${glyph}</i><span>${esc(nameDisp)}</span></span>
+    <span class="el-track"><span class="el-fill" data-w="${pct.toFixed(1)}" style="background:${EL_COLOR[e]}"></span></span>
+    <span class="el-pct">${Math.round(pct)}%</span>
+  </div>`;
+}
+function charRowHTML(info, lang, t){
+  let chips='';
+  if(lang==='kr'){
+    const choTag=`<span class="tag"><b>${t.charTags.cho}</b> ${esc(info.cho)} <i class="edot" style="background:${EL_COLOR[info.initialEl]}"></i>${esc(I18N.kr.elDisp(info.initialEl))}</span>`;
+    const jongTag=info.finalEl
+      ? `<span class="tag"><b>${t.charTags.jong}</b> ${esc(info.jong)} <i class="edot" style="background:${EL_COLOR[info.finalEl]}"></i>${esc(I18N.kr.elDisp(info.finalEl))}</span>`
+      : `<span class="tag"><b>${t.charTags.none}</b></span>`;
+    chips=choTag+jongTag;
+  }else{
+    const cls=info.kind==='unknown'?'':'';
+    chips=`<span class="tag"><b>${esc(info.label)}</b> <i class="edot" style="background:${EL_COLOR[info.el]}"></i>${esc(info.el)}</span><span class="tag ucode">${esc(info.ucode)}</span>`;
+  }
+  // 막대: 글자 안 기운 비율
+  let bar='';
+  if(lang==='kr'){
+    const wSum=1+(info.finalEl?0.5:0);
+    bar+=`<span data-w="${(1/wSum*100).toFixed(1)}" style="background:${EL_COLOR[info.initialEl]}"></span>`;
+    if(info.finalEl) bar+=`<span data-w="${(0.5/wSum*100).toFixed(1)}" style="background:${EL_COLOR[info.finalEl]}"></span>`;
+  }else{
+    bar+=`<span data-w="100" style="background:${EL_COLOR[info.el]}"></span>`;
+  }
+  return `<div class="char-row"><div class="char-glyph" aria-hidden="true">${esc(info.char)}</div><div class="char-body"><div class="char-chips">${chips}</div><div class="char-bar">${bar}</div></div></div>`;
+}
+
+function renderSuri(res, t){
+  const lang=res.lang;
+  const s=res.suri;
+  if(!s || !s.ok){
+    let hint;
+    if(s && s.reason==='kana') hint=t.suriHintKana||(t.suriHintMissing?t.suriHintMissing(''):'');
+    else if(s && s.reason==='missing') hint=(t.suriHintMissing?t.suriHintMissing(s.char):(t.suriHintKana||''));
+    else hint=t.suriHintKana||(t.suriHintMissing?t.suriHintMissing(''):'');
+    return `<article class="panel panel-wide reveal" style="animation-delay:.03s">
+      <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.suriTitle)}</h3></div>
+      <p class="panel-sub">${esc(t.suriSub)}</p>
+      <p class="suri-hint">${esc(hint)}</p>
+    </article>`;
+  }
+  const gridTag = g => lang==='kr' ? `${g.label}${(t.suriGridTag&&t.suriGridTag[g.key])?' '+t.suriGridTag[g.key]:''} · ${g.stage}` : `${g.label} · ${g.stage}`;
+  const flowTag = g => lang==='kr' ? ((t.suriGridTag&&t.suriGridTag[g.key])||g.label) : g.label;
+  const flowStep = g => `<div class="flow-step ${luckClass(g.badge)}">
+      <div class="flow-top"><span class="flow-stage">${esc(g.flowStage)}</span><span class="flow-grid">${esc(flowTag(g))}</span></div>
+      <div class="flow-num"><b>${g.num}</b><span>${esc(t.suriUnit)}</span><span class="badge ${luckClass(g.badge)}" style="margin-left:auto;align-self:center">${esc(g.badge)}</span></div>
+      <span class="flow-name">${esc(g.name)}</span>
+      <div class="flow-bar"><i data-w="${(g.num/81*100).toFixed(1)}"></i></div>
+      <p class="flow-gist">${esc(g.text)}</p>
+    </div>`;
+  const card = g => `<div class="suri-card ${luckClass(g.badge)}">
+      <div class="suri-top"><span class="suri-gridtag">${esc(gridTag(g))}</span><span class="badge ${luckClass(g.badge)}">${esc(g.badge)}</span></div>
+      <div class="suri-num"><b>${g.num}</b><span>${esc(t.suriUnit)}</span></div>
+      <h4 class="suri-name">${esc(g.name)}</h4>
+      <p class="suri-text">${esc(g.text)}</p>
+      <p class="suri-tip"><b>${esc(t.suriTipLabel)}</b>${esc(g.tip)}</p>
+    </div>`;
+  const sm=s.summary, best=sm.best, weak=sm.weak;
+  const tierText=t.suriSummaryTier[sm.tier];
+  let sumText;
+  if(weak.luck>=3){
+    sumText = lang==='kr'
+      ? `가장 밝은 자리는 ${best.flowStage}의 ${best.num}획 ${best.name}(${best.badge})이고, ${weak.flowStage} ${weak.num}획 ${weak.name}(${weak.badge})까지 고르게 좋은 기운이 이어집니다. ${tierText}`
+      : `もっとも明るい場所は${best.flowStage}の${best.num}画・${best.name}（${best.badge}）で、${weak.flowStage}の${weak.num}画・${weak.name}（${weak.badge}）まで均整のとれた良い気が続きます。${tierText}`;
+  }else{
+    sumText = lang==='kr'
+      ? `가장 밝은 자리는 ${best.flowStage}의 ${best.num}획 ${best.name}(${best.badge}), 한 번 숨을 고르는 자리는 ${weak.flowStage}의 ${weak.num}획 ${weak.name}(${weak.badge})예요. ${tierText}`
+      : `もっとも明るい場所は${best.flowStage}の${best.num}画・${best.name}（${best.badge}）、一息つく場所は${weak.flowStage}の${weak.num}画・${weak.name}（${weak.badge}）です。${tierText}`;
+  }
+  const yearText = lang==='kr'
+    ? `${weak.tip} ${best.flowStage}에 실린 ${best.name}의 기운을 새해 계획에 담아 보세요.`
+    : `${weak.tip} ${best.flowStage}の${best.name}の気を新年の計画に添えてみてください。`;
+  const strokeList = s.strokes.map((n,i)=>{
+    const ch=s.chars[i] || [...res.name][i] || '';
+    return `${ch}(${n})`;
+  }).join(' · ');
+  const srcLabel = s.source==='input' ? t.strokePreviewInput : t.strokePreviewAuto;
+  let noteTxt='';
+  if(s.note==='count') noteTxt=' · '+t.strokeIncomplete;
+  else if(s.note==='value') noteTxt=' · '+t.strokeBadValue;
+  const meta = `<p class="suri-meta"><b>${esc(t.strokePreviewLabel(strokeList))}</b> · ${esc(srcLabel)}${esc(noteTxt)}</p>`;
+  return `<article class="panel panel-wide panel-flow reveal" style="animation-delay:.04s">
+      <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.flowTitle)}</h3></div>
+      <p class="panel-sub">${esc(t.flowSub)}</p>
+      <div class="flow-track">${s.flow.map(flowStep).join('')}</div>
+      <div class="suri-summary">
+        <h4><span class="diamond" aria-hidden="true"></span>${esc(t.summaryTitle)}</h4>
+        <p>${esc(sumText)}</p>
+        <p class="sum-year"><b>${lang==='kr'?'2027 정미년':'2027年 丁未年'}</b> ${esc(yearText)}</p>
+      </div>
+    </article>
+    <article class="panel panel-wide panel-suri reveal" style="animation-delay:.08s">
+      <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.detailTitle)}</h3></div>
+      <p class="panel-sub">${esc(t.detailSub)}</p>
+      <div class="suri-grid">${s.grids.map(card).join('')}</div>
+      ${meta}
+      <p class="suri-formula">${esc(t.suriFormula)}</p>
+      <p class="suri-meta">${esc(t.suriNote)}</p>
+    </article>`;
+}
+
+function renderResult(res){
+  const lang=res.lang, t=I18N[lang];
+  const suriHTML = renderSuri(res, t);
+  const nameLen=[...res.name].length;
+  const nameVw=Math.min(82/Math.max(nameLen,1), 26);
+  const domDisp = lang==='kr' ? I18N.kr.elDisp(res.dominant) : res.dominant;
+  const lackDisp = lang==='kr' ? I18N.kr.elDisp(res.lacking) : res.lacking;
+  const birthChip = res.year ? esc(yearLabel(res.year,lang)) : esc(t.resultNoYear);
+  const metaChips = [birthChip, `<b>${esc(t.metaMain)}</b> ${esc(domDisp)}`];
+  if(lang==='jp' && res.strokesTotal) metaChips.push(`<b>${esc(t.metaStrokes)}</b> ${res.strokesTotal}画`);
+
+  const elBars = EL.map(e=>elRowHTML(e, res.pct[e], lang)).join('');
+
+  let yinHTML='';
+  if(lang==='kr'){
+    const totalV=res.yang+res.yin||1;
+    const ypct=res.yang/totalV*100;
+    const yinNote = res.yang>res.yin ? t.yinMore : (res.yin>res.yang ? t.yinLess : t.yinEven);
+    yinHTML=`<div class="yin">
+      <div class="yin-head"><h4>${esc(t.yinTitle)}</h4><span class="yin-count">${esc(t.yinCount(res.yang,res.yin))}</span></div>
+      <div class="yin-bar"><span class="y" data-w="${ypct.toFixed(1)}"></span><span class="i"></span></div>
+      <p>${esc(yinNote)}</p>
+    </div>`;
+  }
+
+  const elNote = lang==='kr'
+    ? `이름에는 <b class="nw">${esc(I18N.kr.elDisp(res.dominant))}</b> 기운(${EL_DESC.kr[res.dominant]})이 가장 많고, <b class="nw">${esc(I18N.kr.elDisp(res.lacking))}</b> 기운(${EL_DESC.kr[res.lacking]})이 가장 드물어요.`
+    : `名前には<b class="nw">${res.dominant}</b>（${EL_DESC.jp[res.dominant]}）の気がいちばん多く、<b class="nw">${res.lacking}</b>（${EL_DESC.jp[res.lacking]}）の気が少なめです。`;
+
+  const methodU = lang==='jp' ? `<p class="ucodes">${res.infos.map(i=>esc(i.char)+' '+esc(i.ucode)).join(' · ')}</p>` : '';
+
+  const charRows = res.infos.map(i=>charRowHTML(i,lang,t)).join('');
+
+  const fortunes = res.fortunes.map(f=>`<div class="f-tile">
+      <div class="f-top"><span class="f-name">${esc(t.domains[f.key])}</span><span class="f-tier">${esc(t.tiers[f.tier])}</span></div>
+      <div class="f-score"><b>${f.score}</b><span>${esc(t.scoreUnit)}</span></div>
+      <p class="f-note">${esc(DOMAIN_NOTES[lang][f.key][f.tier])}</p>
+    </div>`).join('');
+
+  const lk=LUCKY[res.lacking][lang];
+  const luckyHTML=`<div class="lucky-grid">
+      <div class="l-tile"><span class="l-key" aria-hidden="true">${esc(t.luckyKey.color)}</span><div class="l-txt"><b>${esc(lk.color)}</b><small>${esc(lk.hex.toUpperCase())}</small></div><i class="l-swatch" style="--c:${lk.hex}"></i></div>
+      <div class="l-tile"><span class="l-key" aria-hidden="true">${esc(t.luckyKey.num)}</span><div class="l-txt"><b>${esc(lk.num)}</b></div></div>
+      <div class="l-tile"><span class="l-key" aria-hidden="true">${esc(t.luckyKey.dir)}</span><div class="l-txt"><b>${esc(lk.dir)}</b></div></div>
+      <div class="l-tile"><span class="l-key" aria-hidden="true">${esc(t.luckyKey.tea)}</span><div class="l-txt"><b>${esc(lk.tea)}</b></div></div>
+      <p class="l-tip">${esc(lk.tip)}</p>
+    </div>`;
+
+  const bless = OPEN_TEXT[lang]+' '+DOM_TEXT[lang][res.dominant]+' '+ADVICE[lang][res.overallTier];
+
+  el.result.innerHTML = `
+    <div class="result-head reveal">
+      <div class="stamp" aria-hidden="true">${esc(t.resultStamp)}</div>
+      <p class="eyebrow">${esc(t.resultEyebrow)}</p>
+      <h2 class="result-name" style="font-size:min(72px, ${nameVw.toFixed(1)}vw)">${esc(res.name)}</h2>
+      <div class="meta-row">${metaChips.map(c=>`<span class="meta-chip">${c}</span>`).join('')}</div>
+    </div>
+    <div class="result-grid">
+      ${suriHTML}
+      <article class="panel reveal" style="animation-delay:.05s">
+        <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.secElementTitle)}</h3></div>
+        <p class="panel-sub">${esc(t.secElementSub)}</p>
+        <div class="el-bars">${elBars}</div>
+        <p class="el-note">${elNote}</p>
+        ${yinHTML}
+        <details class="method"><summary>${esc(t.methodSummary)}</summary><p>${esc(t.methodText)}</p>${methodU}</details>
+      </article>
+      <article class="panel reveal" style="animation-delay:.1s">
+        <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.secCharTitle)}</h3></div>
+        <p class="panel-sub">${esc(t.secCharSub)}</p>
+        <div class="char-list">${charRows}</div>
+      </article>
+      <article class="panel reveal" style="animation-delay:.15s">
+        <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.secFortuneTitle)}</h3></div>
+        <p class="panel-sub">${esc(t.secFortuneSub)}</p>
+        <div class="f-grid">${fortunes}</div>
+      </article>
+      <article class="panel reveal" style="animation-delay:.2s">
+        <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.secLuckyTitle)}</h3></div>
+        <p class="panel-sub">${esc(t.secLuckySub(lackDisp, EL_DESC[lang][res.lacking]))}</p>
+        ${luckyHTML}
+      </article>
+      <article class="panel panel-bless reveal" style="animation-delay:.25s">
+        <div class="panel-head"><span class="diamond" aria-hidden="true"></span><h3>${esc(t.secBlessTitle)}</h3></div>
+        <p class="bless-text"><span class="q" aria-hidden="true">“</span>${esc(bless)}</p>
+        <p class="bless-sign">${esc(t.blessSign)}</p>
+      </article>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-save" id="btnSave"><span class="btn-ico" aria-hidden="true">▣</span>${esc(t.actionSave)}</button>
+      <button type="button" class="btn btn-outline" id="btnShare"><span class="btn-ico" aria-hidden="true">↗</span>${esc(t.actionShare)}</button>
+      <button type="button" class="btn btn-outline" id="btnCopy"><span class="btn-ico" aria-hidden="true">⧉</span>${esc(t.actionCopy)}</button>
+      <p class="action-note">${esc(t.actionNote)}</p>
+      <button type="button" class="btn-reset" id="btnReset">${esc(t.actionReset)}</button>
+    </div>`;
+
+  el.result.hidden=false;
+
+  // 그래프 애니메이션
+  requestAnimationFrame(()=>{
+    requestAnimationFrame(()=>{
+      el.result.querySelectorAll('[data-w]').forEach(n=>{ n.style.width=n.dataset.w+'%'; });
+    });
+  });
+
+  // 이벤트 연결
+  $('btnSave').addEventListener('click', saveCard);
+  $('btnShare').addEventListener('click', shareResult);
+  $('btnCopy').addEventListener('click', copyLink);
+  $('btnReset').addEventListener('click', resetForm);
+}
+
+function hideResult(){ el.result.hidden=true; el.result.innerHTML=''; }
+
+/* ---------- 실행 ---------- */
+function runAnalyze(name, year, opts){
+  opts=opts||{};
+  const lang=opts.lang||state.lang;
+  const t=I18N[lang];
+  const res=analyze(name, year||null, lang);
+  res.suri=buildSuri(name, lang, el.strokeInput.value);
+  state.result=res;
+  state.lastQuery={name, year:year||null};
+  renderResult(res);
+  if(!opts.silent){ try{ history.replaceState(null,'', buildShareUrl(lang,name,year,el.strokeInput.value)); }catch(e){} }
+  if(opts.scroll!==false){ el.result.scrollIntoView({behavior:'smooth', block:'start'}); }
+}
+
+function buildShareUrl(lang, name, year, sRaw){
+  const base=location.href.split('#')[0].split('?')[0];
+  const p=new URLSearchParams(); p.set('lang',lang); p.set('name',name); if(year) p.set('y',String(year));
+  if(sRaw && String(sRaw).trim()) p.set('s', String(sRaw).trim());
+  return base+'?'+p.toString();
+}
+
+/* ---------- 입력 처리 ---------- */
+el.nameForm.addEventListener('submit', e=>{
+  e.preventDefault();
+  const v=validateInput(el.nameInput.value, state.lang);
+  if(!v.ok){ showError(v.msg); el.nameInput.focus(); return; }
+  hideError();
+  el.nameInput.value=v.name;
+  const y=el.yearSelect.value?parseInt(el.yearSelect.value,10):null;
+  runAnalyze(v.name, y, {scroll:true});
+});
+el.nameInput.addEventListener('input', ()=>{ updateClearBtn(); if(!el.nameError.hidden) hideError(); updateStrokeAssist(); });
+el.clearBtn.addEventListener('click', ()=>{ el.nameInput.value=''; el.strokeInput.value=''; updateClearBtn(); hideError(); updateStrokeAssist(); el.nameInput.focus(); });
+el.yearSelect.addEventListener('change', ()=>{
+  if(state.result && state.lastQuery && state.result.name===normalizeName(el.nameInput.value,state.lang)){
+    const y=el.yearSelect.value?parseInt(el.yearSelect.value,10):null;
+    runAnalyze(state.result.name, y, {scroll:false, silent:true});
+  }
+});
+el.sampleRow.addEventListener('click', e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  el.nameInput.value=b.dataset.name;
+  el.strokeInput.value=b.dataset.strokes||'';
+  el.yearSelect.value=b.dataset.year||'';
+  updateClearBtn(); hideError(); updateStrokeAssist();
+  runAnalyze(b.dataset.name, b.dataset.year?parseInt(b.dataset.year,10):null, {scroll:true});
+});
+el.langSwitch.addEventListener('click', e=>{
+  const b=e.target.closest('.lang-btn'); if(!b||b.dataset.lang===state.lang) return;
+  const lang=b.dataset.lang;
+  // 다른 언어의 이름 형식이면 입력은 그대로 두고 결과만 정리
+  el.strokeInput.value='';
+  applyLang(lang);
+  if(state.result && validName(state.result.name, lang)){
+    // applyLang 안에서 재렌더됨
+  }else{
+    // 입력값이 새 언어에 유효하면 남기고 아니면 비운다
+    const nm=normalizeName(el.nameInput.value, lang);
+    if(!validName(nm, lang) && nm) el.nameInput.value='';
+    updateClearBtn();
+    updateStrokeAssist();
+  }
+});
+
+function resetForm(){
+  hideResult(); state.result=null; state.lastQuery=null;
+  el.nameInput.value=''; el.strokeInput.value=''; el.yearSelect.value=''; hideError(); updateClearBtn(); updateStrokeAssist();
+  try{ history.replaceState(null,'', location.href.split('?')[0]); }catch(e){}
+  el.nameInput.focus();
+  document.querySelector('.form-card').scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+/* ---------- 한자·획수 입력 보조 ---------- */
+let strokeTimer=null;
+function updateStrokeAssist(){
+  const lang=state.lang, t=I18N[lang];
+  const picker=$('hanjaPicker'), preview=$('strokePreview'), noteEl=$('strokeNote');
+  if(!picker||!preview||!noteEl) return;
+  const nm=normalizeName(el.nameInput.value, lang);
+  const raw=el.strokeInput.value;
+  const parsed=parseStrokeInput(raw, [...nm].length);
+  // 한국어: 자주 쓰는 인명 한자 선택
+  if(lang==='kr' && KR_RE.test(nm)){
+    const chars=[...nm];
+    const rows=chars.map((ch,i)=>{
+      const cands=KR_HANJA[ch]||[];
+      if(!cands.length) return `<div class="hp-row"><span class="hp-char" aria-hidden="true">${esc(ch)}</span><span class="hp-none">대표 한자 없음</span></div>`;
+      let sel=0;
+      if(parsed && parsed.ok){
+        const idx=cands.findIndex(c=>c[1]===parsed.strokes[i] && (!parsed.chars[i] || parsed.chars[i]===c[0]));
+        sel = idx>=0 ? idx : -1;
+      }
+      const opts=(sel===-1?`<option value="-1" selected>직접 입력</option>`:'')+cands.map((c,idx)=>`<option value="${idx}" ${idx===sel?'selected':''}>${c[0]} · ${c[1]}획</option>`).join('');
+      return `<label class="hp-row"><span class="hp-char" aria-hidden="true">${esc(ch)}</span><select class="hp-select" data-idx="${i}" aria-label="${esc(ch)} 한자">${opts}</select></label>`;
+    });
+    picker.innerHTML=`<div class="hp-title">${esc(t.strokePickHint)}</div><div class="hp-grid">${rows.join('')}</div>`;
+    picker.hidden=false;
+  }else{
+    picker.hidden=true; picker.innerHTML='';
+  }
+  // 미리보기 + 안내
+  const r=resolveStrokes(nm, lang, raw);
+  let note='';
+  if(r.note==='count') note=t.strokeIncomplete;
+  else if(r.note==='value') note=t.strokeBadValue;
+  if(!r.ok){
+    if(lang==='kr' && r.reason==='missing') note=t.suriHintMissing(r.char);
+    else if(lang==='jp' && r.reason==='kana') note=t.suriHintKana||'';
+    else if(lang==='jp' && r.reason==='missing') note=(t.suriHintMissing?t.suriHintMissing(r.char):'');
+  }
+  noteEl.hidden=!note; noteEl.textContent=note||'';
+  if(validName(nm, lang) && r.ok){
+    const c=computeSuri(nm, r.strokes, lang);
+    const list=r.strokes.map((n,i)=>`${(r.chars[i]||[...nm][i]||'')}(${n})`).join(' · ');
+    let nums;
+    if(lang==='kr'){ const gg=c.grids; nums=`원 ${gg[0].num} · 형 ${gg[1].num} · 이 ${gg[2].num} · 정 ${gg[3].num}`; }
+    else{ const gg=c.grids; nums=`天 ${gg[0].num} · 人 ${gg[1].num} · 地 ${gg[2].num} · 外 ${gg[3].num} · 総 ${gg[4].num}`; }
+    const src=r.source==='input'?t.strokePreviewInput:t.strokePreviewAuto;
+    preview.innerHTML=`<b>${esc(t.strokePreviewLabel(list))}</b> · ${esc(src)} → <b>${esc(nums)}</b>`;
+    preview.hidden=false;
+  }else{
+    preview.hidden=true; preview.innerHTML='';
+  }
+}
+$('hanjaPicker').addEventListener('change', e=>{
+  const selEl=e.target.closest('.hp-select'); if(!selEl) return;
+  const nm=normalizeName(el.nameInput.value,'kr'); const chars=[...nm];
+  const sels=[...document.querySelectorAll('#hanjaPicker .hp-select')];
+  if(sels.length!==chars.length) return;
+  const strokes=[]; let okAll=true;
+  sels.forEach((s,i)=>{
+    const idx=parseInt(s.value,10);
+    const cands=KR_HANJA[chars[i]]||[];
+    if(idx<0 || !cands[idx]) okAll=false; else strokes.push(cands[idx][1]);
+  });
+  if(!okAll) return;
+  el.strokeInput.value=strokes.join(' ');
+  updateStrokeAssist();
+  if(state.result && state.result.name===nm){ runAnalyze(nm, state.result.year, {scroll:false, silent:true}); }
+});
+$('strokeInput').addEventListener('input', ()=>{
+  updateStrokeAssist();
+  clearTimeout(strokeTimer);
+  strokeTimer=setTimeout(()=>{
+    const lang=state.lang; const nm=normalizeName(el.nameInput.value, lang);
+    if(state.result && state.result.name===nm && validName(nm,lang)){
+      runAnalyze(nm, state.result.year, {scroll:false, silent:true});
+    }
+  }, 300);
+});
+
+/* ---------- 토스트 ---------- */
+let toastTimer=null;
+function toast(msg){
+  el.toast.textContent=msg; el.toast.classList.add('show');
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.toast.classList.remove('show'), 2400);
+}
+
+/* ---------- 링크 복사 · 공유 ---------- */
+function copyText(text){
+  if(navigator.clipboard && window.isSecureContext){
+    return navigator.clipboard.writeText(text).then(()=>true).catch(()=>fallbackCopy(text));
+  }
+  return Promise.resolve(fallbackCopy(text));
+}
+function fallbackCopy(text){
+  try{
+    const ta=document.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+    const ok=document.execCommand('copy'); ta.remove(); return ok;
+  }catch(e){ return false; }
+}
+function copyLink(){
+  if(!state.result) return;
+  const url=buildShareUrl(state.lang, state.result.name, state.result.year, el.strokeInput.value);
+  Promise.resolve(copyText(url)).then(ok=>toast(ok?I18N[state.lang].toastCopied:I18N[state.lang].toastCopyFail));
+}
+function shareResult(){
+  if(!state.result) return;
+  const t=I18N[state.lang];
+  const url=buildShareUrl(state.lang, state.result.name, state.result.year, el.strokeInput.value);
+  const title = state.lang==='kr' ? `${state.result.name} · 2027 정미년 이름풀이` : `${state.result.name}・2027年 名前診断`;
+  const text = state.lang==='kr' ? `내 이름에 숨은 2027 대운은? · ${state.result.name} 이름풀이` : `名前に隠された2027年の大運は？・${state.result.name}の名前診断`;
+  const finish=()=>{
+    if(navigator.share){
+      navigator.share({title, text, url}).then(()=>{}).catch(err=>{ if(err && err.name==='AbortError') return; copyLink(); });
+    }else{ copyLink(); }
+  };
+  // 카드 이미지 파일까지 함께 공유 가능하면 더 좋다
+  if(navigator.canShare && state.result){
+    canvasToBlob(blob=>{
+      try{
+        const file=new File([blob], cardFileName(), {type:'image/png'});
+        if(navigator.canShare({files:[file]})){
+          navigator.share({title, text, files:[file]}).catch(err=>{ if(err&&err.name==='AbortError') return; finish(); });
+        }else{ finish(); }
+      }catch(e){ finish(); }
+    });
+  }else{ finish(); }
+}
+
+/* ============================================================
+   결과 카드 (1080×1920 한지 PNG)
+   ============================================================ */
+function cardFileName(){
+  const r=state.result; return `name_2027_${r?r.name:'card'}.png`;
+}
+function canvasToBlob(cb){
+  const c=el.cardCanvas;
+  if(c.toBlob) c.toBlob(b=>cb(b),'image/png');
+  else{
+    const data=c.toDataURL('image/png'); const bin=atob(data.split(',')[1]); const arr=new Uint8Array(bin.length);
+    for(let i=0;i<bin.length;i++) arr[i]=bin.charCodeAt(i);
+    cb(new Blob([arr],{type:'image/png'}));
+  }
+}
+function drawRoundRect(ctx,x,y,w,h,r){
+  const rr=Math.min(r,w/2,h/2);
+  ctx.beginPath(); ctx.moveTo(x+rr,y); ctx.arcTo(x+w,y,x+w,y+h,rr); ctx.arcTo(x+w,y+h,x,y+h,rr);
+  ctx.arcTo(x,y+h,x,y,rr); ctx.arcTo(x,y,x+w,y,rr); ctx.closePath();
+}
+function fitText(ctx, text, maxWidth, weight, maxSize, family, minSize){
+  let size=maxSize;
+  while(size>(minSize||18)){
+    ctx.font=`${weight} ${size}px ${family}`;
+    if(ctx.measureText(text).width<=maxWidth) break;
+    size-=1;
+  }
+  ctx.font=`${weight} ${size}px ${family}`;
+  return size;
+}
+const CLOSING_PUNCT = '、。，．！？）」』】・';
+function wrapText(ctx, text, maxWidth, charWrap){
+  const lines=[]; let line='';
+  const hasSpace=/\s/.test(text) && !charWrap;
+  if(hasSpace){
+    for(const word of text.split(' ')){
+      const test=line?line+' '+word:word;
+      if(ctx.measureText(test).width>maxWidth && line){ lines.push(line); line=word; }
+      else line=test;
+    }
+    if(line) lines.push(line);
+  }else{
+    for(const ch of text){
+      if(ch===' ') continue;
+      const test=line+ch;
+      if(ctx.measureText(test).width>maxWidth && line){
+        if(CLOSING_PUNCT.includes(ch)){ line=test; continue; }
+        lines.push(line); line=ch;
+      }else line=test;
+    }
+    if(line) lines.push(line);
+  }
+  return lines;
+}
+
+function drawCard(res){
+  const ctx=el.cardCanvas.getContext('2d');
+  const W=1080,H=1920;
+  const lang=res.lang, t=I18N[lang];
+  const SERIF='"Noto Serif KR","Noto Serif CJK KR","Noto Serif JP","Noto Serif CJK JP","Nanum Myeongjo","Batang",serif';
+  const SANS='"Noto Sans KR","Noto Sans CJK KR","Noto Sans JP","Noto Sans CJK JP","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+  const GOLD='#B48A3E', GOLD_D='#8E6B2A', INK='#22201D', INK_S='#4B453B', MUTED='#7B7263', SEAL='#A9372B';
+  ctx.clearRect(0,0,W,H);
+
+  // 1) 한지 배경
+  ctx.fillStyle='#F7F3EA'; ctx.fillRect(0,0,W,H);
+  let seed=hashStr(res.name+res.lang)|0;
+  const rnd=()=>{ seed=(seed*1664525+1013904223)>>>0; return seed/4294967296; };
+  for(let i=0;i<2400;i++){
+    const x=rnd()*W, y=rnd()*H, w=1+rnd()*3, h=1+rnd()*2;
+    ctx.fillStyle=`rgba(120,98,62,${0.02+rnd()*0.03})`;
+    ctx.fillRect(x,y,w,h);
+  }
+  const bgGrad=ctx.createLinearGradient(0,0,0,H);
+  bgGrad.addColorStop(0,'rgba(255,252,244,0.55)'); bgGrad.addColorStop(.45,'rgba(255,253,247,0.12)'); bgGrad.addColorStop(1,'rgba(240,232,215,0.55)');
+  ctx.fillStyle=bgGrad; ctx.fillRect(0,0,W,H);
+
+  // 2) 금박 이중 프레임
+  ctx.strokeStyle=GOLD; ctx.lineWidth=3; ctx.strokeRect(52,52,W-104,H-104);
+  ctx.strokeStyle='rgba(180,138,62,.55)'; ctx.lineWidth=1.5; ctx.strokeRect(68,68,W-136,H-136);
+  [[52,52],[W-52,52],[52,H-52],[W-52,H-52]].forEach(([x,y])=>{ ctx.fillStyle='#F7F3EA'; ctx.fillRect(x-11,y-11,22,22); ctx.strokeStyle=GOLD; ctx.lineWidth=2.5; ctx.strokeRect(x-7,y-7,14,14); });
+
+  // 3) 상단 브랜드
+  drawRoundRect(ctx,104,100,84,84,10); ctx.fillStyle=SEAL; ctx.fill();
+  ctx.strokeStyle='rgba(247,243,234,.55)'; ctx.lineWidth=2; drawRoundRect(ctx,110,106,72,72,6); ctx.stroke();
+  ctx.fillStyle='#F7F3EA'; ctx.font=`700 54px ${SERIF}`; ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillText('名',146,145);
+  ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+  ctx.fillStyle=GOLD_D; ctx.font=`800 34px ${SANS}`;
+  ctx.fillText(lang==='kr'?'2027 정미년 · 무료 이름풀이':'2027年・無料名前診断', 212, 142);
+  ctx.fillStyle=MUTED; ctx.font=`600 24px ${SANS}`;
+  ctx.fillText(lang==='kr'?'이름으로 보는 새해 기운':'名前で見る新年の気', 212, 182);
+  ctx.textAlign='right'; ctx.fillStyle=GOLD_D; ctx.font=`800 25px ${SANS}`;
+  ctx.fillText(lang==='kr'?'이름풀이 3탄':'名前診断 3', W-104, 140);
+  ctx.fillStyle=MUTED; ctx.font=`600 21px ${SANS}`;
+  ctx.fillText('NO. 2027', W-104, 174);
+  // 구분선
+  ctx.strokeStyle='rgba(180,138,62,.55)'; ctx.lineWidth=1.5;
+  ctx.beginPath(); ctx.moveTo(104,232); ctx.lineTo(W-104,232); ctx.stroke();
+  ctx.fillStyle='#F7F3EA'; ctx.fillRect(W/2-24,225,48,14);
+  ctx.fillStyle=GOLD; ctx.beginPath(); ctx.moveTo(W/2,226); ctx.lineTo(W/2+8,232); ctx.lineTo(W/2,238); ctx.lineTo(W/2-8,232); ctx.closePath(); ctx.fill();
+
+  // 4) 이름
+  ctx.textAlign='center'; ctx.textBaseline='alphabetic';
+  ctx.fillStyle=MUTED; ctx.font=`800 27px ${SANS}`;
+  ctx.fillText(lang==='kr'?'이 름':'お 名 前', W/2, 296);
+  const nameSize=fitText(ctx, res.name, 860, 700, 172, SERIF, 64);
+  const nameBaseY=296+34+nameSize*0.83;
+  ctx.fillStyle=INK; ctx.font=`700 ${nameSize}px ${SERIF}`;
+  ctx.fillText(res.name, W/2, nameBaseY);
+  const ruleY=nameBaseY+30;
+  ctx.strokeStyle=GOLD; ctx.lineWidth=5; ctx.beginPath(); ctx.moveTo(W/2-72,ruleY); ctx.lineTo(W/2-12,ruleY); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(W/2+12,ruleY); ctx.lineTo(W/2+72,ruleY); ctx.stroke();
+  ctx.fillStyle=GOLD; ctx.beginPath(); ctx.moveTo(W/2,ruleY-8); ctx.lineTo(W/2+8,ruleY); ctx.lineTo(W/2,ruleY+8); ctx.lineTo(W/2-8,ruleY); ctx.closePath(); ctx.fill();
+
+  // 5) 생년·주 기운
+  const metaY=ruleY+50;
+  const birth=res.year?yearLabel(res.year,lang):t.resultNoYear;
+  const domDisp=lang==='kr'?I18N.kr.elDisp(res.dominant):res.dominant;
+  const metaText=birth+'  ·  '+(lang==='kr'?`주 기운 ${domDisp}`:`主な気 ${domDisp}`)+(lang==='jp'&&res.strokesTotal?`  ·  ${res.strokesTotal}画`:'');
+  const metaSize=fitText(ctx, metaText, 900, 700, 32, SANS, 21);
+  ctx.fillStyle=INK_S; ctx.font=`700 ${metaSize}px ${SANS}`; ctx.textAlign='center';
+  ctx.fillText(metaText, W/2, metaY);
+
+  // 6) 오행 바
+  let hY=metaY+64;
+  // 4격 미니 배지 줄 (성명학 수리)
+  if(res.suri && res.suri.ok){
+    const flow=res.suri.flow;
+    const labels = lang==='kr' ? ['초년','청·중년','중·장년','말년'] : ['初年','中年','晩年','総運'];
+    const texts = flow.map((g,i)=>`${labels[i]} ${g.num} ${g.badge}`);
+    ctx.font=`800 25px ${SANS}`;
+    const widths=texts.map(t=>ctx.measureText(t).width+30);
+    const total=widths.reduce((a,b)=>a+b,0)+(flow.length-1)*10;
+    let px=W/2-total/2; const py=metaY+16;
+    flow.forEach((g,i)=>{
+      const w=widths[i], v=g.luck;
+      const fill = v===4?'#A9372B': v===3?'rgba(180,138,62,.20)': v===2?'#EFEAE0':'rgba(255,253,247,.75)';
+      const col = v===4?'#FBF3E4': v===3?'#8E6B2A': v===2?'#6B6253':'#5E574D';
+      const line = v===4?'#A9372B': v===3?'rgba(142,107,42,.6)': v===2?'#D6CCB8':'#B9AF9C';
+      drawRoundRect(ctx,px,py,w,40,20); ctx.fillStyle=fill; ctx.fill(); ctx.strokeStyle=line; ctx.lineWidth=1.5; ctx.stroke();
+      ctx.fillStyle=col; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.font=`800 25px ${SANS}`;
+      ctx.fillText(texts[i], px+w/2, py+21);
+      px+=w+10;
+    });
+    ctx.textAlign='center'; ctx.textBaseline='alphabetic';
+    hY=py+40+44;
+  }
+  ctx.textAlign='left';
+  ctx.fillStyle=SEAL; ctx.fillRect(104,hY-30,6,34);
+  ctx.fillStyle=INK; ctx.font=`700 37px ${SERIF}`; ctx.fillText(t.secElementTitle, 124, hY);
+  ctx.fillStyle=MUTED; ctx.font=`600 21px ${SANS}`; ctx.textAlign='right';
+  ctx.fillText(lang==='kr'?'발음오행 합산':'音の行から見た気', W-104, hY-4);
+  const barsY=hY+32, barStep=44, barH=16, barX=270, barW=592;
+  EL.forEach((e,i)=>{
+    const ry=barsY+i*barStep;
+    ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+    ctx.fillStyle=EL_COLOR[e]; ctx.font=`700 29px ${SERIF}`; ctx.fillText(e, 112, ry+21);
+    if(lang==='kr'){
+      const kw={'木':'목','火':'화','土':'토','金':'금','水':'수'}[e];
+      ctx.fillStyle=INK_S; ctx.font=`700 24px ${SANS}`; ctx.fillText(kw, 150, ry+20);
+    }
+    drawRoundRect(ctx,barX,ry,barW,barH,8); ctx.fillStyle='#E8DFCB'; ctx.fill();
+    const bw=res.pct[e]>0?Math.max(8,barW*res.pct[e]/100):0;
+    if(bw>0){ drawRoundRect(ctx,barX,ry,bw,barH,8); ctx.fillStyle=EL_COLOR[e]; ctx.fill(); }
+    ctx.textAlign='right'; ctx.fillStyle=MUTED; ctx.font=`700 24px ${SANS}`;
+    ctx.fillText(Math.round(res.pct[e])+'%', 994, ry+19);
+  });
+  let y=barsY+4*barStep+barH+14;
+
+  if(lang==='kr'){
+    ctx.textAlign='left'; ctx.fillStyle=INK_S; ctx.font=`700 23px ${SANS}`;
+    ctx.fillText(`모음 음양  ·  양 陽 ${res.yang} : 음 陰 ${res.yin}`, 112, y+18);
+    y+=32;
+  }
+
+  // 7) 2027 운세 2×2
+  hY=y+52;
+  ctx.textAlign='left'; ctx.fillStyle=SEAL; ctx.fillRect(104,hY-30,6,34);
+  ctx.fillStyle=INK; ctx.font=`700 37px ${SERIF}`; ctx.fillText(t.secFortuneTitle, 124, hY);
+  ctx.fillStyle=MUTED; ctx.font=`600 21px ${SANS}`; ctx.textAlign='right';
+  ctx.fillText('丁未年 · 火生土', W-104, hY-4);
+  const tilesY=hY+26, tileW=418, tileH=110, gapX=36, gapY=14, startX=104;
+  res.fortunes.forEach((f,i)=>{
+    const col=i%2, row=Math.floor(i/2);
+    const tx=startX+col*(tileW+gapX), ty=tilesY+row*(tileH+gapY);
+    drawRoundRect(ctx,tx,ty,tileW,tileH,14); ctx.fillStyle='#FBF7EC'; ctx.fill(); ctx.strokeStyle='rgba(180,138,62,.42)'; ctx.lineWidth=1.5; ctx.stroke();
+    ctx.textAlign='left'; ctx.fillStyle=INK_S; ctx.font=`800 25px ${SANS}`; ctx.fillText(t.domains[f.key], tx+24, ty+38);
+    ctx.font=`800 21px ${SANS}`; const tw=ctx.measureText(t.tiers[f.tier]).width+28;
+    drawRoundRect(ctx,tx+tileW-24-tw, ty+15, tw, 32, 16); ctx.fillStyle='rgba(180,138,62,.15)'; ctx.fill(); ctx.strokeStyle='rgba(180,138,62,.5)'; ctx.lineWidth=1.2; ctx.stroke();
+    ctx.textAlign='center'; ctx.fillStyle=GOLD_D; ctx.fillText(t.tiers[f.tier], tx+tileW-24-tw/2, ty+39);
+    ctx.textAlign='left'; ctx.fillStyle=INK; ctx.font=`700 54px ${SERIF}`; ctx.fillText(String(f.score), tx+24, ty+94);
+    const sw=ctx.measureText(String(f.score)).width;
+    ctx.fillStyle=MUTED; ctx.font=`700 21px ${SANS}`; ctx.fillText(t.scoreUnit, tx+24+sw+6, ty+92);
+    const pbX=tx+150, pbW=tileW-150-26;
+    drawRoundRect(ctx,pbX,ty+72,pbW,10,5); ctx.fillStyle='#EAE1CD'; ctx.fill();
+    drawRoundRect(ctx,pbX,ty+72,Math.max(8,pbW*f.score/100),10,5); ctx.fillStyle=GOLD; ctx.fill();
+  });
+  y=tilesY+2*tileH+gapY+10;
+
+  // 8) 행운 아이템
+  hY=y+52;
+  ctx.textAlign='left'; ctx.fillStyle=SEAL; ctx.fillRect(104,hY-30,6,34);
+  ctx.fillStyle=INK; ctx.font=`700 37px ${SERIF}`; ctx.fillText(t.secLuckyTitle, 124, hY);
+  const itemsY=hY+20, cw=212, cgap=16, itemH=96;
+  const lk=LUCKY[res.lacking][lang];
+  const items=[[lang==='kr'?'색':'色', lk.color],[lang==='kr'?'숫자':'数字', lk.num],[lang==='kr'?'방향':'方角', lk.dir],[lang==='kr'?'계절 차':'お茶', lk.tea]];
+  items.forEach((it,i)=>{
+    const ix=104+i*(cw+cgap);
+    drawRoundRect(ctx,ix,itemsY,cw,itemH,12); ctx.fillStyle='#FBF7EC'; ctx.fill(); ctx.strokeStyle='rgba(180,138,62,.42)'; ctx.lineWidth=1.5; ctx.stroke();
+    ctx.fillStyle=GOLD_D; ctx.font=`800 21px ${SANS}`; ctx.textAlign='left'; ctx.fillText(it[0], ix+18, itemsY+32);
+    const vsize=fitText(ctx, it[1], i===0?cw-66:cw-32, 800, 27, SANS, 16);
+    ctx.fillStyle=INK; ctx.font=`800 ${vsize}px ${SANS}`; ctx.fillText(it[1], ix+18, itemsY+74);
+    if(i===0){ ctx.fillStyle=lk.hex; ctx.beginPath(); ctx.arc(ix+cw-30, itemsY+76, 14, 0, Math.PI*2); ctx.fill(); ctx.strokeStyle='rgba(34,32,29,.25)'; ctx.lineWidth=1.5; ctx.stroke(); }
+  });
+  y=itemsY+itemH+34;
+  const tipSize=fitText(ctx, lk.tip, 872, 600, 23, SANS, 17);
+  ctx.textAlign='left'; ctx.fillStyle=INK_S; ctx.font=`600 ${tipSize}px ${SANS}`;
+  ctx.fillText(lk.tip, 104, y);
+
+  // 9) 새해 덕담 (카드에는 핵심 두 문장만)
+  const blessRuleY=y+34;
+  ctx.strokeStyle='rgba(180,138,62,.5)'; ctx.lineWidth=2; ctx.beginPath(); ctx.moveTo(104,blessRuleY); ctx.lineTo(W-104,blessRuleY); ctx.stroke();
+  hY=blessRuleY+50;
+  ctx.fillStyle=SEAL; ctx.fillRect(104,hY-28,6,32);
+  ctx.fillStyle=INK; ctx.font=`700 35px ${SERIF}`; ctx.fillText(t.secBlessTitle, 124, hY);
+  const bless=DOM_TEXT[lang][res.dominant]+' '+ADVICE[lang][res.overallTier];
+  const textStart=hY+40;
+  let bSize=30, lines=[], lh=45;
+  for(const sz of [30,28,26,24]){
+    bSize=sz; lh=Math.round(sz*1.5);
+    ctx.font=`600 ${bSize}px ${SERIF}`;
+    lines=wrapText(ctx, bless, 852, lang==='jp');
+    if(lines.length<=4) break;
+  }
+  if(lines.length>4){ lines=lines.slice(0,4); lines[3]=lines[3].slice(0,-1)+'…'; }
+  ctx.fillStyle=INK; ctx.font=`600 ${bSize}px ${SERIF}`;
+  lines.forEach((ln,i)=>ctx.fillText(ln, 104, textStart+i*lh));
+
+  // 10) 푸터 고지
+  const frY=1718;
+  ctx.strokeStyle='rgba(180,138,62,.45)'; ctx.lineWidth=1.5;
+  ctx.beginPath(); ctx.moveTo(104,frY); ctx.lineTo(W-104,frY); ctx.stroke();
+  ctx.textAlign='center'; ctx.fillStyle=INK_S; ctx.font=`700 26px ${SERIF}`;
+  ctx.fillText(t.footerMain, W/2, frY+36);
+  ctx.fillStyle=MUTED; ctx.font=`600 20px ${SANS}`;
+  ctx.fillText(lang==='kr'?'운세는 재미로만 · 성명학은 학파별 차이 · 무료 이름풀이':'運勢は楽しむための参考・姓名判断は学派により差があります', W/2, frY+70);
+  ctx.textBaseline='alphabetic';
+  return {nameSize, blessSize:bSize, blessLines:lines.length, blessEnd:textStart+(lines.length-1)*lh, footerRuleY:frY};
+}
+
+function saveCard(){
+  if(!state.result) return;
+  drawCard(state.result);
+  canvasToBlob(blob=>{
+    if(!blob){ toast(I18N[state.lang].toastSaveFail); return; }
+    try{
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a'); a.href=url; a.download=cardFileName();
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url), 5000);
+      toast(I18N[state.lang].toastSaved);
+    }catch(e){ toast(I18N[state.lang].toastSaveFail); }
+  });
+}
+
+/* ============================================================
+   초기화
+   ============================================================ */
+(function init(){
+  const params=new URLSearchParams(location.search);
+  const qLang=params.get('lang')==='jp'?'jp':'kr';
+  applyLang(qLang, {keepInput:false});
+  const qName=params.get('name');
+  const qYear=params.get('y');
+  const qS=params.get('s');
+  if(qS) el.strokeInput.value=qS;
+  if(qName){
+    const v=validateInput(qName, qLang);
+    if(v.ok){
+      el.nameInput.value=v.name;
+      if(qYear && /^\d{4}$/.test(qYear)) el.yearSelect.value=qYear;
+      updateClearBtn(); updateStrokeAssist();
+      runAnalyze(v.name, el.yearSelect.value?parseInt(el.yearSelect.value,10):null, {scroll:false, silent:true});
+    }else{
+      el.nameInput.value=qName;
+      updateClearBtn(); updateStrokeAssist();
+    }
+  }
+})();
+</script>
+</body>
+</html>
