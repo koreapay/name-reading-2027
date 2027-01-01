@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>2027 정미년 · 무료 이름풀이 | 내 이름에 숨은 대운은?</title>
-<meta name="description" content="이름과 출생연도만 넣으면 1초 만에 오행·음양·2027 정미년 운세를 풀어 드리는 무료 이름풀이. 가입·광고 없이 브라우저에서 바로 풀이됩니다.">
+<meta name="description" content="생년월일 없음 · 사주풀이 X! 오직 이름만으로 1초 만에 오행·음양·전통 성명학 4격과 2027 정미년 운세를 풀어 드리는 무료 이름풀이. 가입·광고 없이 브라우저에서 바로 풀이됩니다.">
 <meta name="theme-color" content="#F7F3EA">
 <meta property="og:title" content="2027 정미년 · 무료 이름풀이 | 내 이름에 숨은 대운은?">
 <meta property="og:description" content="이름 3자 입력 · 1초 만에 오행·운세 풀이! 가입 없음 · 광고 없음 · 무료">
@@ -57,6 +57,10 @@ main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 16px 5
 .hero-rule::before,.hero-rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-line-strong))}
 .hero-rule::after{background:linear-gradient(90deg,var(--gold-line-strong),transparent)}
 .hero-rule span{font-size:11px;letter-spacing:.4em}
+.no-saju{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 14px;padding:9px 16px;max-width:100%;border:1.5px solid var(--seal);border-radius:6px;background:linear-gradient(180deg,#FFF8EC,#FBEFE0);color:var(--seal-deep);font-weight:800;font-size:clamp(13px,3.6vw,16px);letter-spacing:-.01em;line-height:1.45;word-break:keep-all;box-shadow:0 4px 12px rgba(169,55,43,.10)}
+.no-saju::before{content:"\2713";flex:none;width:20px;height:20px;border-radius:50%;background:var(--seal);color:#F7F3EA;font-family:var(--sans);font-size:12px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.safe-note{margin:10px auto 0;max-width:560px;font-size:12.5px;font-weight:700;color:var(--gold-deep);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+html[lang="ja"] .safe-note{word-break:normal}
 
 /* ---------- form card ---------- */
 .form-card{position:relative;max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--gold-line);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 22px 24px;overflow:hidden}
@@ -334,13 +338,15 @@ html[lang="ja"] .nw{white-space:nowrap}
   <section class="hero">
     <p class="eyebrow" id="heroEyebrow">전통 오행(五行) · 음양(陰陽) · 2027 정미년</p>
     <h1 id="heroTitle">내 이름에 숨은<br><span class="accent">2027</span> 대운은?</h1>
-    <p class="hero-sub" id="heroSub">이름과 출생연도만 넣으면 0.1초 만에 오행·기운·새해 운세를 풀어 드립니다. 가입 없음 · 광고 없음 · 무료</p>
+    <p class="no-saju" id="noSaju">생년월일 없음 · 사주풀이 X! 오직 이름만으로 1초 풀이</p>
+    <p class="hero-sub" id="heroSub">오직 이름만 넣으면 0.1초 만에 오행·음양·전통 성명학 4격과 2027 정미년 운세를 풀어 드립니다. 생년월일·태어난 시각은 받지 않아요. 가입 없음 · 광고 없음 · 무료</p>
     <div class="hero-rule" aria-hidden="true"><span>◆</span></div>
   </section>
 
   <section class="form-card" aria-labelledby="formTitle">
     <h2 id="formTitle">당신의 이름을 풀어 보세요</h2>
-    <p class="form-hint" id="formHint">한글 이름 1~5자를 넣어 주세요. 출생연도는 선택이에요.</p>
+    <p class="form-hint" id="formHint">한글 이름 1~5자만 넣어 주세요. 한자·획수는 아는 경우에만 선택이에요.</p>
+    <p class="safe-note" id="safeNote">생년월일·태어난 시각은 받지 않습니다 · 사주풀이가 아니라 이름의 소리와 획수로 보는 전통 성명학 풀이예요</p>
     <form id="nameForm" novalidate autocomplete="off">
       <div class="field">
         <label class="field-label" for="nameInput"><i class="dot" aria-hidden="true"></i><span id="nameLabel">이름</span></label>
@@ -360,11 +366,6 @@ html[lang="ja"] .nw{white-space:nowrap}
         <p class="field-note" id="strokeNote" role="status" hidden></p>
         <div class="hanja-picker" id="hanjaPicker" hidden></div>
         <p class="stroke-preview" id="strokePreview" hidden></p>
-      </div>
-      <div class="field">
-        <label class="field-label" for="yearSelect"><i class="dot" aria-hidden="true"></i><span id="yearLabel">출생연도</span> <span class="opt" id="yearOpt">선택</span></label>
-        <select class="year-select" id="yearSelect" name="year" aria-describedby="yearHelp"></select>
-        <p class="help" id="yearHelp">넣으면 띠와 간지(干支)까지 함께 풀어 드려요.</p>
       </div>
       <button type="submit" class="btn btn-primary" id="submitBtn"><span class="seal-glyph" aria-hidden="true">卜</span><span id="submitLabel">이름 풀이하기</span></button>
     </form>
@@ -441,14 +442,7 @@ const HIRA_ROWS = [
 const ROW_EL = {a:'木',ka:'火',sa:'土',ta:'金',na:'水',ha:'木',ma:'火',ya:'土',ra:'金',wa:'水'};
 const ROW_KANA = {a:'あ',ka:'か',sa:'さ',ta:'た',na:'な',ha:'は',ma:'ま',ya:'や',ra:'ら',wa:'わ'};
 
-/* 간지 */
-const STEMS_KR = ['갑','을','병','정','무','기','경','신','임','계'];
-const STEMS_H = ['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'];
-const BRANCH_KR = ['자','축','인','묘','진','사','오','미','신','유','술','해'];
-const BRANCH_H = ['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
-const ZODIAC_KR = ['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
-const ZODIAC_JP = ['ねずみ','うし','とら','うさぎ','たつ','へび','うま','ひつじ','さる','とり','いぬ','いのしし'];
-const STEM_EL = ['木','木','火','火','土','土','金','金','水','水'];
+/* 간지·띠 상수 없음 — 이 앱은 생년월일을 받지 않고 이름만으로 풀이합니다 */
 
 /* ---------- 문구 ---------- */
 const I18N = {
@@ -461,24 +455,21 @@ const I18N = {
     heroEyebrow:'전통 오행(五行) · 음양(陰陽) · 2027 정미년',
     heroTitle1:'내 이름에 숨은',
     heroTitle2:'2027 대운은?',
-    heroSub:'이름과 출생연도만 넣으면 0.1초 만에 오행·기운·새해 운세를 풀어 드립니다. 가입 없음 · 광고 없음 · 무료',
+    heroSub:'오직 이름만 넣으면 0.1초 만에 오행·음양·전통 성명학 4격과 2027 정미년 운세를 풀어 드립니다. 생년월일·태어난 시각은 받지 않아요. 가입 없음 · 광고 없음 · 무료',
     formTitle:'당신의 이름을 풀어 보세요',
-    formHint:'한글 이름 1~5자를 넣어 주세요. 출생연도는 선택이에요.',
+    formHint:'한글 이름 1~5자만 넣어 주세요. 한자·획수는 아는 경우에만 선택이에요.',
     nameLabel:'이름',
     namePlaceholder:'예: 박전석',
     clearAria:'입력 지우기',
     nameHelp:'한글 1~5자 (공백 제외)',
-    yearLabel:'출생연도',
-    yearOpt:'선택',
-    yearNone:'선택 안 함',
-    yearHelp:'넣으면 띠와 간지(干支)까지 함께 풀어 드려요.',
+    noSaju:'생년월일 없음 · 사주풀이 X! 오직 이름만으로 1초 풀이',
+    safeNote:'생년월일·태어난 시각은 받지 않습니다 · 사주풀이가 아니라 이름의 소리와 획수로 보는 전통 성명학 풀이예요',
     submit:'이름 풀이하기',
     samplesLabel:'바로 해 보기',
     errEmpty:'이름을 입력해 주세요.',
     errInvalid:'한글 이름 1~5자로 입력해 주세요. (예: 박전석)',
     errLong:'이름은 5자까지 풀 수 있어요.',
     resultEyebrow:'이름 풀이 결과',
-    resultNoYear:'출생연도 미입력 · 이름 기운만으로 풀이',
     metaMain:'주 기운',
     metaStrokes:'한자 획수',
     secElementTitle:'오행(五行) 기운',
@@ -491,7 +482,7 @@ const I18N = {
     yinLess:'음(陰)의 기운이 조금 앞서 차분하고 섬세한 이름입니다.',
     yinEven:'양과 음이 고르게 어우러져 균형 잡힌 이름입니다.',
     secFortuneTitle:'2027 정미년 종합 운세',
-    secFortuneSub:'丁未年 · 양(羊)띠 · 불이 흙을 데우는 해',
+    secFortuneSub:'丁未年 · 불(火)이 흙(土)을 데우는 해',
     secLuckyTitle:'행운 아이템',
     secLuckySub:(lack,desc)=>`이름에 가장 드문 ${lack} 기운(${desc})을 곁들여 균형을 맞춰 주는 색·숫자·방향·차`,
     secBlessTitle:'새해 한 줄 덕담',
@@ -511,11 +502,11 @@ const I18N = {
     methodSummary:'이 이름은 어떻게 풀이했나요?',
     methodText:'발음오행은 훈민정음 오음(아음 ㄱ·ㅋ=木, 설음 ㄴ·ㄷ·ㄹ·ㅌ=火, 후음 ㅇ·ㅎ=土, 치음 ㅅ·ㅈ·ㅊ=金, 순음 ㅁ·ㅂ·ㅍ=水)을 초성(1.0)과 받침(0.5)에 적용했습니다. 모음은 ㅏ·ㅑ·ㅗ·ㅛ·ㅐ·ㅒ·ㅘ·ㅙ·ㅚ를 양(陽), 나머지를 음(陰)으로 보았습니다. 2027년은 丁未(정미)년으로 천간 丁(火)과 지지 未(土)가 만나 火生土의 결을 이룹니다. 운세 점수는 이름의 오행 분포와 2027년 기운의 상생·상극을 바탕으로 계산한 참고용 수치입니다.',
     footerMain:'재미와 참고로 보는 전통 오행·이름풀이·새해 덕담입니다',
-    footerSub:'운세는 재미로만 보고, 건강·투자·법률 같은 중요한 결정의 근거로 삼지 마세요. 전통 성명학 풀이는 학파나 한자 획수 기준에 따라 차이가 있으니 재미와 참고로 보세요. 입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 풀이됩니다.',
+    footerSub:'운세는 재미로만 보고, 건강·투자·법률 같은 중요한 결정의 근거로 삼지 마세요. 전통 성명학 풀이는 학파나 한자 획수 기준에 따라 차이가 있으니 재미와 참고로 보세요. 입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 풀이되며, 생년월일·태어난 시각은 받지 않습니다.',
     stepsTitle:'이렇게 풀어 드려요',
     steps:[
-      {n:'01', t:'이름 입력', d:'한글 1~5자. 출생연도는 선택이에요.'},
-      {n:'02', t:'오행·음양 풀이', d:'초성·종성 발음오행과 모음 음양을 막대 그래프로 보여 드려요.'},
+      {n:'01', t:'이름 입력', d:'한글 이름 1~5자만. 생년월일 없이 이름만으로 풀어요.'},
+      {n:'02', t:'오행·음양·4격 풀이', d:'초성·종성 발음오행과 모음 음양, 한자 획수로 보는 원·형·이·정 4격을 막대로 보여 드려요.'},
       {n:'03', t:'2027 운세·행운', d:'정미년 네 가지 운세와 행운 아이템, 새해 덕담까지 한 번에.'}
     ],
     domains:{wealth:'재물운', health:'건강운', bond:'인연운', vitality:'활력운'},
@@ -560,24 +551,21 @@ const I18N = {
     heroEyebrow:'伝統の五行・陰陽・2027年 丁未年',
     heroTitle1:'名前に隠された',
     heroTitle2:'2027年の大運は？',
-    heroSub:'名前と生まれ年を入れるだけ。0.1秒で五行・気のバランス・新年の運勢を診断します。登録不要・広告なし・無料',
+    heroSub:'名前を入れるだけ。0.1秒で五行・陰陽・姓名判断の五格と2027年の運勢を診断します。生年月日・出生時刻は使いません。登録不要・広告なし・無料',
     formTitle:'あなたの名前を紐解きます',
-    formHint:'ひらがな・カタカナ・漢字で1〜8文字入力してください。生まれ年は任意です。',
+    formHint:'ひらがな・カタカナ・漢字で1〜8文字の名前だけを入力してください。漢字・画数はわかる場合だけ任意で入力できます。',
     nameLabel:'名前',
     namePlaceholder:'例：佐藤陽子',
     clearAria:'入力を消す',
     nameHelp:'ひらがな・カタカナ・漢字 1〜8文字（空白を除く）',
-    yearLabel:'生まれ年',
-    yearOpt:'任意',
-    yearNone:'選択しない',
-    yearHelp:'入れると干支と十二支もあわせて診断します。',
+    noSaju:'生年月日不要・四柱推命ではありません！名前だけで1秒診断',
+    safeNote:'生年月日・出生時刻は受け取りません・四柱推命ではなく、名前の音と画数から見る姓名判断です',
     submit:'名前を診断する',
     samplesLabel:'サンプル',
     errEmpty:'名前を入力してください。',
     errInvalid:'ひらがな・カタカナ・漢字で1〜8文字入力してください。（例：佐藤陽子）',
     errLong:'名前は8文字まで診断できます。',
     resultEyebrow:'診断結果',
-    resultNoYear:'生まれ年なし・名前の気だけで診断',
     metaMain:'主な気',
     metaStrokes:'漢字の総画',
     secElementTitle:'五行の気',
@@ -585,7 +573,7 @@ const I18N = {
     secCharTitle:'一文字ごとの気',
     secCharSub:'漢字は画数と読みの行、かなは五十音の行で判定しました',
     secFortuneTitle:'2027年 丁未年の総合運勢',
-    secFortuneSub:'丁未年・未（ひつじ）年・火が土を温める年',
+    secFortuneSub:'丁未年・火が土を温める年',
     secLuckyTitle:'幸運の色・数字・方角・お茶',
     secLuckySub:(lack,desc)=>`名前で足りない${lack}（${desc}）の気を補う色・数字・方角・お茶`,
     secBlessTitle:'新年のひとこと',
@@ -605,10 +593,10 @@ const I18N = {
     methodSummary:'この診断の計算方法',
     methodText:'五行の気は、ひらがな・カタカナは五十音の行（あ行＝木、か行＝火、さ行＝土、た行＝金、な行＝水、は行＝木、ま行＝火、や行＝土、ら行＝金、わ行＝水）による簡易判定、漢字は名前読みの行と画数（Unicode Unihan kTotalStrokes 基準）で近似しました。2027年は丁未年、天干の丁（火）と地支の未（土）が火生土の気をなす年です。運勢スコアは名前の五行分布と2027年の気の相性から算出した参考値です。',
     footerMain:'伝統の五行・名前診断・新年のご挨拶を楽しむための参考情報です',
-    footerSub:'運勢は楽しむためのもので、健康・投資・法律などの大切な判断の根拠にはしないでください。伝統的な姓名判断は学派や漢字の画数基準によって違いがあります。楽しみと参考までにご覧ください。入力した名前はサーバーに送信されず、このブラウザの中だけで診断されます。',
+    footerSub:'運勢は楽しむためのもので、健康・投資・法律などの大切な判断の根拠にはしないでください。伝統的な姓名判断は学派や漢字の画数基準によって違いがあります。楽しみと参考までにご覧ください。入力した名前はサーバーに送信されず、このブラウザの中だけで診断されます。生年月日・出生時刻は受け取りません。',
     stepsTitle:'診断の流れ',
     steps:[
-      {n:'01', t:'名前を入力', d:'かな・漢字1〜8文字。生まれ年は任意です。'},
+      {n:'01', t:'名前を入力', d:'かな・漢字1〜8文字の名前だけ。生年月日は要りません。'},
       {n:'02', t:'五行・気を読む', d:'五十音の行と画数から気のバランスを棒グラフで。'},
       {n:'03', t:'2027年の運勢', d:'4つの運勢と幸運アイテム、新年のひとことまで。'}
     ],
@@ -665,8 +653,8 @@ const DOM_TEXT = {
   }
 };
 const OPEN_TEXT = {
-  kr:'2027년은 丁未(정미)년, 불(火)이 흙(土)을 데워 주는 양(羊)띠 해입니다.',
-  jp:'2027年は丁未年、火が土を温める未（ひつじ）年の年にあたります。'
+  kr:'2027년은 丁未(정미)년, 불(火)이 흙(土)을 데워 주는 해입니다.',
+  jp:'2027年は丁未年、火が土を温める年にあたります。'
 };
 const ADVICE = {
   kr:{
@@ -725,16 +713,7 @@ function hashStr(s){let h=2166136261>>>0;for(let i=0;i<s.length;i++){h^=s.charCo
 function ucode(ch){return 'U+'+ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0');}
 function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
 
-/* ---------- 간지 계산 ---------- */
-function ganzhi(year){
-  const s=((year-4)%10+10)%10, b=((year-4)%12+12)%12;
-  return {s,b,hanja:STEMS_H[s]+BRANCH_H[b],kr:STEMS_KR[s]+BRANCH_KR[b],zodiacKr:ZODIAC_KR[b],zodiacJp:ZODIAC_JP[b],stemEl:STEM_EL[s]};
-}
-function yearLabel(year, lang){
-  const g=ganzhi(year);
-  if(lang==='kr') return `${year}년 · ${g.kr}(${g.hanja})년 · ${g.zodiacKr}띠`;
-  return `${year}年・${g.hanja}年・${BRANCH_H[g.b]}（${g.zodiacJp}）年`;
-}
+/* ---------- 생년월일·간지 계산 없음 — 이름만 풀이 ---------- */
 
 /* ---------- 전통 성명학 4격(원·형·이·정) · JP 五格 ---------- */
 const COMPOUND_SURNAMES = ['남궁','황보','선우','제갈','사공','서문','독고','동방','어금','강전'];
@@ -919,7 +898,7 @@ function analyzeJPChar(ch, prevEl){
 }
 
 /* ---------- 이름 분석 ---------- */
-function analyze(name, year, lang){
+function analyze(name, lang){
   const chars=[...name];
   const counts={'木':0,'火':0,'土':0,'金':0,'水':0};
   const infos=[];
@@ -951,16 +930,14 @@ function analyze(name, year, lang){
   const lacks=EL.filter(e=>counts[e]===minCnt);
   const lacking=lacks.find(e=>GEN[e]===dominant)||lacks[0];
 
-  const g = year ? ganzhi(year) : null;
   const scores={};
-  const seedBase=name+'|'+(year||'x');
+  const seedBase=name;
   for(const d of DOMAINS){
     let sc=70;
     sc+=Math.min(counts[d.fav],3)*6;
     sc+=Math.min(counts[d.gen],2)*3.5;
     sc-=Math.min(counts[d.conf],2)*2.5;
     if(d.fav==='火'||d.fav==='土') sc+=4; else if(d.gen==='火'||d.gen==='土') sc+=2;
-    if(g){ if(g.stemEl===d.fav) sc+=4; else if(g.stemEl===d.gen) sc+=2; else if(g.stemEl===d.conf) sc-=2; }
     sc+=hashStr(seedBase+'|'+d.key)%6;
     scores[d.key]=clamp(Math.round(sc),70,98);
   }
@@ -970,7 +947,7 @@ function analyze(name, year, lang){
   const overallTier=tierOf(avg);
 
   return {
-    name, lang, year, g, infos, counts, pct, total, dominant, lacking, yang, yin,
+    name, lang, infos, counts, pct, total, dominant, lacking, yang, yin,
     scores, fortunes, avg, overallTier,
     strokesTotal: anyKanji && !unknownKanji ? strokesTotal : null,
     unknownKanji
@@ -983,7 +960,7 @@ function analyze(name, year, lang){
 const state = { lang:'kr', result:null, lastQuery:null };
 const $=id=>document.getElementById(id);
 const el={};
-['brandEyebrow','brandName','heroEyebrow','heroTitle','heroSub','formTitle','formHint','nameLabel','nameInput','nameHelp','nameError','clearBtn','yearLabel','yearOpt','yearSelect','yearHelp','submitLabel','nameForm','sampleRow','result','stepsTitle','stepsGrid','footerMain','footerSub','toast','cardCanvas','langSwitch','submitBtn','strokeInput','strokeLabel','strokeOpt','strokeHelp','strokeField','strokeNote','hanjaPicker','strokePreview'].forEach(k=>el[k]=$(k));
+['brandEyebrow','brandName','heroEyebrow','heroTitle','heroSub','formTitle','formHint','nameLabel','nameInput','nameHelp','nameError','clearBtn','noSaju','safeNote','submitLabel','nameForm','sampleRow','result','stepsTitle','stepsGrid','footerMain','footerSub','toast','cardCanvas','langSwitch','submitBtn','strokeInput','strokeLabel','strokeOpt','strokeHelp','strokeField','strokeNote','hanjaPicker','strokePreview'].forEach(k=>el[k]=$(k));
 
 /* ---------- 언어 적용 ---------- */
 function applyLang(lang, opts){
@@ -1011,27 +988,19 @@ function applyLang(lang, opts){
   if(el.strokeOpt) el.strokeOpt.textContent=t.strokeOpt;
   if(el.strokeHelp) el.strokeHelp.textContent=t.strokeHelp;
   if(el.strokeInput){ el.strokeInput.placeholder=t.strokePlaceholder; el.strokeInput.setAttribute('aria-label',t.strokeLabel); }
-  el.yearLabel.textContent=t.yearLabel;
-  el.yearOpt.textContent=t.yearOpt;
-  el.yearHelp.textContent=t.yearHelp;
+  if(el.noSaju) el.noSaju.textContent=t.noSaju;
+  if(el.safeNote) el.safeNote.textContent=t.safeNote;
   el.submitLabel.textContent=t.submit;
   el.langSwitch.setAttribute('aria-label',t.langAria);
   el.stepsTitle.textContent=t.stepsTitle;
   el.footerMain.textContent=t.footerMain;
   el.footerSub.textContent=t.footerSub;
 
-  // 연도 셀렉트
-  const prevYear=el.yearSelect.value;
-  const years=[]; for(let y=2026;y>=1930;y--) years.push(y);
-  el.yearSelect.innerHTML='<option value="">'+esc(t.yearNone)+'</option>'+years.map(y=>`<option value="${y}">${esc(yearLabel(y,lang))}</option>`).join('');
-  if(prevYear) el.yearSelect.value=prevYear;
-
-  // 예시 칩
-  // 예시 칩 (이름, 출생연도, 한자 획수 선택값)
+  // 예시 칩 (이름, 한자 획수 선택값) — 생년월일 칸 없음
   const sampleMeta = lang==='kr'
-    ? [['모지율','2005','6 12 9'],['박전석','1966',''],['김민수','',''],['이영숙','','']]
-    : [['佐藤陽子','1990',''],['さくら','',''],['高橋美咲','','']];
-  el.sampleRow.innerHTML='<span class="samples-label">'+esc(t.samplesLabel)+'</span>'+sampleMeta.map(([n,y,s])=>`<button type="button" class="chip" data-name="${esc(n)}" data-year="${y}" data-strokes="${esc(s)}">${esc(n)}</button>`).join('');
+    ? [['모지율','6 12 9'],['박전석',''],['김민수',''],['이영숙','']]
+    : [['佐藤陽子',''],['さくら',''],['高橋美咲','']];
+  el.sampleRow.innerHTML='<span class="samples-label">'+esc(t.samplesLabel)+'</span>'+sampleMeta.map(([n,s])=>`<button type="button" class="chip" data-name="${esc(n)}" data-strokes="${esc(s)}">${esc(n)}</button>`).join('');
   el.sampleRow.setAttribute('aria-label',t.samplesLabel);
 
   // 단계
@@ -1051,7 +1020,7 @@ function applyLang(lang, opts){
 
   // 현재 입력이 새 언어에 유효하면 결과 재렌더, 아니면 숨김
   if(state.result){
-    if(validName(state.result.name,lang)){ runAnalyze(state.result.name, state.result.year, {lang, scroll:false, silent:true}); }
+    if(validName(state.result.name,lang)){ runAnalyze(state.result.name, {lang, scroll:false, silent:true}); }
     else { hideResult(); state.result=null; state.lastQuery=null; }
   } else if(opts.keepInput===false){
     el.nameInput.value='';
@@ -1207,8 +1176,7 @@ function renderResult(res){
   const nameVw=Math.min(82/Math.max(nameLen,1), 26);
   const domDisp = lang==='kr' ? I18N.kr.elDisp(res.dominant) : res.dominant;
   const lackDisp = lang==='kr' ? I18N.kr.elDisp(res.lacking) : res.lacking;
-  const birthChip = res.year ? esc(yearLabel(res.year,lang)) : esc(t.resultNoYear);
-  const metaChips = [birthChip, `<b>${esc(t.metaMain)}</b> ${esc(domDisp)}`];
+  const metaChips = [`<b>${esc(t.metaMain)}</b> ${esc(domDisp)}`];
   if(lang==='jp' && res.strokesTotal) metaChips.push(`<b>${esc(t.metaStrokes)}</b> ${res.strokesTotal}画`);
 
   const elBars = EL.map(e=>elRowHTML(e, res.pct[e], lang)).join('');
@@ -1315,22 +1283,21 @@ function renderResult(res){
 function hideResult(){ el.result.hidden=true; el.result.innerHTML=''; }
 
 /* ---------- 실행 ---------- */
-function runAnalyze(name, year, opts){
+function runAnalyze(name, opts){
   opts=opts||{};
   const lang=opts.lang||state.lang;
-  const t=I18N[lang];
-  const res=analyze(name, year||null, lang);
+  const res=analyze(name, lang);
   res.suri=buildSuri(name, lang, el.strokeInput.value);
   state.result=res;
-  state.lastQuery={name, year:year||null};
+  state.lastQuery={name};
   renderResult(res);
-  if(!opts.silent){ try{ history.replaceState(null,'', buildShareUrl(lang,name,year,el.strokeInput.value)); }catch(e){} }
+  if(!opts.silent){ try{ history.replaceState(null,'', buildShareUrl(lang,name,el.strokeInput.value)); }catch(e){} }
   if(opts.scroll!==false){ el.result.scrollIntoView({behavior:'smooth', block:'start'}); }
 }
 
-function buildShareUrl(lang, name, year, sRaw){
+function buildShareUrl(lang, name, sRaw){
   const base=location.href.split('#')[0].split('?')[0];
-  const p=new URLSearchParams(); p.set('lang',lang); p.set('name',name); if(year) p.set('y',String(year));
+  const p=new URLSearchParams(); p.set('lang',lang); p.set('name',name);
   if(sRaw && String(sRaw).trim()) p.set('s', String(sRaw).trim());
   return base+'?'+p.toString();
 }
@@ -1342,24 +1309,16 @@ el.nameForm.addEventListener('submit', e=>{
   if(!v.ok){ showError(v.msg); el.nameInput.focus(); return; }
   hideError();
   el.nameInput.value=v.name;
-  const y=el.yearSelect.value?parseInt(el.yearSelect.value,10):null;
-  runAnalyze(v.name, y, {scroll:true});
+  runAnalyze(v.name, {scroll:true});
 });
 el.nameInput.addEventListener('input', ()=>{ updateClearBtn(); if(!el.nameError.hidden) hideError(); updateStrokeAssist(); });
 el.clearBtn.addEventListener('click', ()=>{ el.nameInput.value=''; el.strokeInput.value=''; updateClearBtn(); hideError(); updateStrokeAssist(); el.nameInput.focus(); });
-el.yearSelect.addEventListener('change', ()=>{
-  if(state.result && state.lastQuery && state.result.name===normalizeName(el.nameInput.value,state.lang)){
-    const y=el.yearSelect.value?parseInt(el.yearSelect.value,10):null;
-    runAnalyze(state.result.name, y, {scroll:false, silent:true});
-  }
-});
 el.sampleRow.addEventListener('click', e=>{
   const b=e.target.closest('.chip'); if(!b) return;
   el.nameInput.value=b.dataset.name;
   el.strokeInput.value=b.dataset.strokes||'';
-  el.yearSelect.value=b.dataset.year||'';
   updateClearBtn(); hideError(); updateStrokeAssist();
-  runAnalyze(b.dataset.name, b.dataset.year?parseInt(b.dataset.year,10):null, {scroll:true});
+  runAnalyze(b.dataset.name, {scroll:true});
 });
 el.langSwitch.addEventListener('click', e=>{
   const b=e.target.closest('.lang-btn'); if(!b||b.dataset.lang===state.lang) return;
@@ -1380,7 +1339,7 @@ el.langSwitch.addEventListener('click', e=>{
 
 function resetForm(){
   hideResult(); state.result=null; state.lastQuery=null;
-  el.nameInput.value=''; el.strokeInput.value=''; el.yearSelect.value=''; hideError(); updateClearBtn(); updateStrokeAssist();
+  el.nameInput.value=''; el.strokeInput.value=''; hideError(); updateClearBtn(); updateStrokeAssist();
   try{ history.replaceState(null,'', location.href.split('?')[0]); }catch(e){}
   el.nameInput.focus();
   document.querySelector('.form-card').scrollIntoView({behavior:'smooth', block:'center'});
@@ -1631,11 +1590,10 @@ function drawCard(res){
   ctx.beginPath(); ctx.moveTo(W/2+12,ruleY); ctx.lineTo(W/2+72,ruleY); ctx.stroke();
   ctx.fillStyle=GOLD; ctx.beginPath(); ctx.moveTo(W/2,ruleY-8); ctx.lineTo(W/2+8,ruleY); ctx.lineTo(W/2,ruleY+8); ctx.lineTo(W/2-8,ruleY); ctx.closePath(); ctx.fill();
 
-  // 5) 생년·주 기운
+  // 5) 주 기운 (생년월일 없음 · 이름만으로 풀이)
   const metaY=ruleY+50;
-  const birth=res.year?yearLabel(res.year,lang):t.resultNoYear;
   const domDisp=lang==='kr'?I18N.kr.elDisp(res.dominant):res.dominant;
-  const metaText=birth+'  ·  '+(lang==='kr'?`주 기운 ${domDisp}`:`主な気 ${domDisp}`)+(lang==='jp'&&res.strokesTotal?`  ·  ${res.strokesTotal}画`:'');
+  const metaText=(lang==='kr'?`이름만으로 본 주 기운 ${domDisp}`:`名前だけの主な気 ${domDisp}`)+(lang==='jp'&&res.strokesTotal?`  ·  ${res.strokesTotal}画`:'');
   const metaSize=fitText(ctx, metaText, 900, 700, 32, SANS, 21);
   ctx.fillStyle=INK_S; ctx.font=`700 ${metaSize}px ${SANS}`; ctx.textAlign='center';
   ctx.fillText(metaText, W/2, metaY);
@@ -1762,7 +1720,7 @@ function drawCard(res){
   ctx.textAlign='center'; ctx.fillStyle=INK_S; ctx.font=`700 26px ${SERIF}`;
   ctx.fillText(t.footerMain, W/2, frY+36);
   ctx.fillStyle=MUTED; ctx.font=`600 20px ${SANS}`;
-  ctx.fillText(lang==='kr'?'운세는 재미로만 · 성명학은 학파별 차이 · 무료 이름풀이':'運勢は楽しむための参考・姓名判断は学派により差があります', W/2, frY+70);
+  ctx.fillText(lang==='kr'?'사주풀이 아님 · 생년월일 없음 · 운세는 재미로만 · 무료 이름풀이':'四柱推命ではありません・生年月日不要・楽しみのための参考情報', W/2, frY+70);
   ctx.textBaseline='alphabetic';
   return {nameSize, blessSize:bSize, blessLines:lines.length, blessEnd:textStart+(lines.length-1)*lh, footerRuleY:frY};
 }
@@ -1790,16 +1748,14 @@ function saveCard(){
   const qLang=params.get('lang')==='jp'?'jp':'kr';
   applyLang(qLang, {keepInput:false});
   const qName=params.get('name');
-  const qYear=params.get('y');
   const qS=params.get('s');
   if(qS) el.strokeInput.value=qS;
   if(qName){
     const v=validateInput(qName, qLang);
     if(v.ok){
       el.nameInput.value=v.name;
-      if(qYear && /^\d{4}$/.test(qYear)) el.yearSelect.value=qYear;
       updateClearBtn(); updateStrokeAssist();
-      runAnalyze(v.name, el.yearSelect.value?parseInt(el.yearSelect.value,10):null, {scroll:false, silent:true});
+      runAnalyze(v.name, {scroll:false, silent:true});
     }else{
       el.nameInput.value=qName;
       updateClearBtn(); updateStrokeAssist();
