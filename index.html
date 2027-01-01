@@ -57,7 +57,7 @@ main{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 16px 5
 .hero-rule::before,.hero-rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-line-strong))}
 .hero-rule::after{background:linear-gradient(90deg,var(--gold-line-strong),transparent)}
 .hero-rule span{font-size:11px;letter-spacing:.4em}
-.no-saju{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 14px;padding:9px 16px;max-width:100%;border:1.5px solid var(--seal);border-radius:6px;background:linear-gradient(180deg,#FFF8EC,#FBEFE0);color:var(--seal-deep);font-weight:800;font-size:clamp(13px,3.6vw,16px);letter-spacing:-.01em;line-height:1.45;word-break:keep-all;box-shadow:0 4px 12px rgba(169,55,43,.10)}
+.no-saju{display:inline-flex;align-items:center;justify-content:flex-start;gap:9px;margin:0 auto 14px;padding:10px 18px;max-width:100%;border:1.5px solid var(--seal);border-radius:6px;background:linear-gradient(180deg,#FFF8EC,#FBEFE0);color:var(--seal-deep);font-weight:800;font-size:clamp(14px,4.0vw,17px);letter-spacing:-.015em;line-height:1.42;word-break:keep-all;white-space:pre-line;text-align:left;box-shadow:0 4px 12px rgba(169,55,43,.10)}
 .no-saju::before{content:"\2713";flex:none;width:20px;height:20px;border-radius:50%;background:var(--seal);color:#F7F3EA;font-family:var(--sans);font-size:12px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;line-height:1}
 .safe-note{margin:10px auto 0;max-width:560px;font-size:12.5px;font-weight:700;color:var(--gold-deep);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
 html[lang="ja"] .safe-note{word-break:normal}
@@ -338,7 +338,8 @@ html[lang="ja"] .nw{white-space:nowrap}
   <section class="hero">
     <p class="eyebrow" id="heroEyebrow">전통 오행(五行) · 음양(陰陽) · 2027 정미년</p>
     <h1 id="heroTitle">내 이름에 숨은<br><span class="accent">2027</span> 대운은?</h1>
-    <p class="no-saju" id="noSaju">생년월일 없음 · 사주풀이 X! 오직 이름만으로 1초 풀이</p>
+    <p class="no-saju" id="noSaju">생년월일 없음 · 사주풀이 X!
+오직 이름만으로 1초 풀이</p>
     <p class="hero-sub" id="heroSub">오직 이름만 넣으면 0.1초 만에 오행·음양·전통 성명학 4격과 2027 정미년 운세를 풀어 드립니다. 생년월일·태어난 시각은 받지 않아요. 가입 없음 · 광고 없음 · 무료</p>
     <div class="hero-rule" aria-hidden="true"><span>◆</span></div>
   </section>
@@ -462,7 +463,7 @@ const I18N = {
     namePlaceholder:'예: 박전석',
     clearAria:'입력 지우기',
     nameHelp:'한글 1~5자 (공백 제외)',
-    noSaju:'생년월일 없음 · 사주풀이 X! 오직 이름만으로 1초 풀이',
+    noSaju:'생년월일 없음 · 사주풀이 X!\n오직 이름만으로 1초 풀이',
     safeNote:'생년월일·태어난 시각은 받지 않습니다 · 사주풀이가 아니라 이름의 소리와 획수로 보는 전통 성명학 풀이예요',
     submit:'이름 풀이하기',
     samplesLabel:'바로 해 보기',
@@ -558,7 +559,7 @@ const I18N = {
     namePlaceholder:'例：佐藤陽子',
     clearAria:'入力を消す',
     nameHelp:'ひらがな・カタカナ・漢字 1〜8文字（空白を除く）',
-    noSaju:'生年月日不要・四柱推命ではありません！名前だけで1秒診断',
+    noSaju:'生年月日不要・四柱推命ではありません！\n名前だけで1秒診断',
     safeNote:'生年月日・出生時刻は受け取りません・四柱推命ではなく、名前の音と画数から見る姓名判断です',
     submit:'名前を診断する',
     samplesLabel:'サンプル',
