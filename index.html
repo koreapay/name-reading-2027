@@ -137,8 +137,20 @@ html[lang="ja"] .btn-again{font-size:16px}
 .btn-soft{height:50px;border:1.5px solid #FFD3BF;border-radius:16px;background:#FFF8F3;color:#B0603F;font-family:inherit;font-size:14.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px}
 .btn-soft:hover{background:#FFEFE4}
 
+/* name story & blessing card (always visible) */
+.story-card{margin-top:16px;border:1.5px solid #FFD8C2;border-radius:18px;background:linear-gradient(160deg,#FFF8F2 0%,#FFF2EB 100%);padding:16px 15px 15px;box-shadow:0 6px 18px rgba(255,130,90,.09)}
+.story-head{display:flex;align-items:center;gap:7px;margin:0 0 10px}
+.story-pill{display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;background:#FFECE1;color:#D95838;font-size:11.5px;font-weight:900}
+.story-title{margin:0;font-size:16px;font-weight:900;color:var(--ink);letter-spacing:-.02em;word-break:keep-all}
+.story-row{margin:0 0 9px;font-size:13.5px;font-weight:600;color:#4B352D;line-height:1.68;word-break:keep-all;overflow-wrap:anywhere}
+.story-row strong{color:#C94D32;font-weight:900}
+.story-quote{margin:11px 0 0;padding:12px 13px;border-radius:14px;background:#FFFFFF;border:1px solid #FFE0CF;font-size:13.5px;font-weight:800;color:#3B2A24;line-height:1.65;text-align:center;word-break:keep-all;overflow-wrap:anywhere}
+.story-quote em{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:#E25B3F;margin-bottom:4px}
+
 /* detail accordion */
 .detail{margin-top:16px;border-top:1px dashed #FFD9C7;padding-top:12px}
+.detail>summary{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 14px;border-radius:12px;background:#FFF4EC;border:1px solid #FFD8C2;font-size:13px;font-weight:800;color:#A55635;cursor:pointer;list-style:none}
+.detail>summary::-webkit-details-marker{display:none}
 .detail-body{padding-top:10px}
 .dt-summary{margin:4px 2px 10px;font-size:13.5px;font-weight:800;color:#8A5B44;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
 .dt-list{display:grid;grid-template-columns:1fr;gap:8px}
@@ -229,6 +241,7 @@ html[lang="ja"] .hero-chip, html[lang="ja"] .res-warm, html[lang="ja"] .name-inp
       </div>
       <h3 class="sec-title" id="sixTitle">6대 대박 지수</h3>
       <div class="six-grid" id="sixGrid"></div>
+      <div class="story-card" id="storyCard"></div>
       <div class="actions">
         <button type="button" class="btn-primary btn-again" id="btnAgain"><span class="btn-ico" aria-hidden="true">↻</span><span id="againLabel">다시 다른 이름 체크하기</span></button>
         <div class="act-row">
@@ -618,7 +631,7 @@ const BIG_ICON={
  health:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.4 5.4l1.8 1.8M16.8 16.8l1.8 1.8M18.6 5.4l-1.8 1.8M7.2 16.8l-1.8 1.8"/></g></svg>',
  love:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C7.2 17 3.5 13.7 3.5 9.9 3.5 7.1 5.6 5 8.2 5c1.6 0 3 .8 3.8 2 .8-1.2 2.2-2 3.8-2 2.6 0 4.7 2.1 4.7 4.9 0 3.8-3.7 7.1-8.5 10.6z" fill="currentColor"/></svg>',
  joy:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 17.5V6.4c0-.5.3-.9.8-1l8-1.6c.6-.1 1.2.3 1.2 1v10.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.8" cy="17.6" r="2.7" fill="currentColor"/><circle cx="17" cy="16" r="2.7" fill="currentColor"/></svg>',
- money:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8.4 8.4L12 14.6l3.6-6.2M9.2 11.6h5.6M9.2 13.8h5.6M12 14.6v3.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ money:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 6.8l1.45 3.4 3.65.35-2.75 2.45.82 3.6L12 14.7l-3.17 1.9.82-3.6L6.9 10.55l3.65-.35z" fill="currentColor"/></svg>',
  happy:'<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="6.6" r="3"/><circle cx="17.3" cy="10.4" r="3"/><circle cx="15.2" cy="16.6" r="3"/><circle cx="8.8" cy="16.6" r="3"/><circle cx="6.7" cy="10.4" r="3"/></g><circle cx="12" cy="12.2" r="2.5" fill="#fff"/></svg>',
  sleep:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 14.6A8.8 8.8 0 1 1 9.4 3.7a7.1 7.1 0 0 0 10.9 10.9z" fill="currentColor"/></svg>'
 };
@@ -834,6 +847,46 @@ function renderDetail(res, t){
     <p class="dt-note">${esc(t.suriNote)}</p>`;
 }
 
+/* ---------- 이름 이야기 & 새해 덕담 카드 (항상 펼침) ---------- */
+function renderStory(res, t, sc){
+  const isKr = res.lang==='kr';
+  const name = res.name;
+  const h = hashStr(name+'|story');
+  const sorted = t.six.map(it=>({k:it.k, name:it.name, v:sc[it.k]})).sort((a,b)=>b.v-a.v);
+  const top1 = sorted[0], top2 = sorted[1];
+  const krVibes = ['따뜻하고 믿음직한','밝고 기분 좋은','부드럽고 단단한','맑고 반짝이는','편안하고 정겨운'];
+  const jpVibes = ['温かく頼もしい','明るく心地よい','やさしく芯のある','澄んで輝く','穏やかで親しみやすい'];
+  const vibe = (isKr ? krVibes : jpVibes)[h % 5];
+  let suriLine = '';
+  if(res.suri && res.suri.ok && res.suri.summary && res.suri.summary.best){
+    const b = res.suri.summary.best;
+    suriLine = isKr
+      ? `이름의 흐름을 보면 특히 <strong>${esc(b.flowStage)}</strong>(${esc(b.name)})에 밝은 기운이 모여 있어요.`
+      : `名前の流れでは、特に<strong>${esc(b.flowStage)}</strong>（${esc(b.name)}）に明るい気が集まっています。`;
+  }
+  const krBless = [
+    '건강 대박, 사랑 대박, 기쁨 대박, 돈주머니 대박, 행복 대박 — 올해는 웃다가 지쳐 잠드는 날이 더 많길 바라요!',
+    '당신은 사랑 받기 위해 태어난 사람이에요. 소중한 사람들과 웃음 가득한 한 해 보내세요!',
+    '하는 일마다 좋은 사람이 곁을 지키고, 마음먹은 만큼 따뜻하게 채워지는 2027년 되세요!'
+  ];
+  const jpBless = [
+    '健康大福・愛の大福・喜び大福・お財布大福・幸せ大福！今年は笑い疲れて眠る日が増えますように。',
+    'あなたは愛されるために生まれた人。大切な人たちと笑顔あふれる一年をお過ごしください。',
+    '進む道のそばに優しい人がいつもいて、心が温かく満たされる2027年になりますように。'
+  ];
+  const bless = (isKr ? krBless : jpBless)[((h>>>3) % 3)];
+  if(isKr){
+    return `<div class="story-head"><span class="story-pill">이름 해석 · 덕담</span><h3 class="story-title">${esc(name)}님 이름 이야기</h3></div>
+      <p class="story-row"><strong>${esc(name)}</strong>님 이름에서는 <strong>${esc(vibe)}</strong> 기운이 먼저 느껴져요. 곁에 있는 사람들이 자연스럽게 마음을 놓게 되는 타입이에요.</p>
+      <p class="story-row">올해 가장 크게 빛나는 자리는 <strong>${esc(top1.name)}(${top1.v}점)</strong>과 <strong>${esc(top2.name)}(${top2.v}점)</strong>! ${suriLine}</p>
+      <div class="story-quote"><em>친구·가족에게 그대로 선물하기 좋은 한 마디</em>“${esc(name)}님, ${esc(bless)}”</div>`;
+  }
+  return `<div class="story-head"><span class="story-pill">名前の読み解き</span><h3 class="story-title">${esc(name)}さんへのお祝いメッセージ</h3></div>
+    <p class="story-row"><strong>${esc(name)}</strong>さんのお名前からは、<strong>${esc(vibe)}</strong>雰囲気を感じます。そばにいる人が自然と安心できるタイプです。</p>
+    <p class="story-row">今年いちばん輝くのは<strong>${esc(top1.name)}（${top1.v}点）</strong>と<strong>${esc(top2.name)}（${top2.v}点）</strong>！${suriLine}</p>
+    <div class="story-quote"><em>大切な家族や友達へそのまま贈れる一言</em>「${esc(name)}さん、${esc(bless)}」</div>`;
+}
+
 function fillResult(res){
   const t=I18N[res.lang];
   el.resChip.textContent=t.resChip;
@@ -844,6 +897,8 @@ function fillResult(res){
   el.avgLine.textContent=t.avgLine(sc.avg);
   el.sixTitle.textContent=t.sixTitle;
   el.sixGrid.innerHTML=renderSix(res, t);
+  const scard = document.getElementById('storyCard');
+  if(scard) scard.innerHTML=renderStory(res, t, sc);
   el.againLabel.textContent=t.again;
   el.saveLabel.textContent=t.save;
   el.shareLabel.textContent=t.share;
