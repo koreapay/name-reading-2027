@@ -48,11 +48,12 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 40
 
 /* hero */
 .hero{text-align:center;padding:26px 4px 14px}
-.hero-chip{display:inline-flex;align-items:center;gap:7px;margin:0 0 12px;padding:6px 14px;border-radius:999px;background:#FFF0E4;border:1px solid #FFD2BD;color:#E2553F;font-weight:800;font-size:13px;letter-spacing:-.01em;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.hero-chip{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;padding:9px 20px;border-radius:999px;background:#FFE9E2;border:2px solid #FF6F61;color:#E2412B;font-weight:900;font-size:clamp(16px,4.6vw,22px);letter-spacing:-.02em;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere}
 .hero-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#FF6F61,#FFB347);flex:none}
-.hero h1{margin:0 0 10px;font-weight:900;font-size:clamp(31px,8.4vw,46px);line-height:1.18;letter-spacing:-.04em;color:var(--ink);word-break:keep-all}
+.hero h1{margin:4px 0 14px;font-weight:900;font-size:clamp(50px,14.6vw,88px);line-height:1.07;letter-spacing:-.05em;color:var(--ink);word-break:keep-all}
+.hero h1 span{display:block}
+html[lang="ja"] .hero h1{font-size:clamp(40px,12.0vw,78px);letter-spacing:-.055em}
 .hero h1 .gr{background:linear-gradient(92deg,#FF5F52 0%,#FF8A4C 45%,#F5A623 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-lead{margin:0 auto;max-width:520px;font-size:15.5px;font-weight:700;color:var(--ink2);line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
 
 /* stage & views */
 .stage{position:relative;margin-top:8px;perspective:1400px}
@@ -65,15 +66,15 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 40
 
 /* form */
 .input-wrap{position:relative}
-.name-input{width:100%;height:64px;border:2px solid #FFD3BF;border-radius:20px;background:#FFF9F5;padding:0 54px 0 20px;font-family:inherit;font-size:24px;font-weight:800;color:var(--ink);letter-spacing:.01em;outline:none;transition:border-color .18s, box-shadow .18s, background .18s}
+.name-input{width:100%;height:88px;border:2.5px solid #FFC7AE;border-radius:24px;background:#FFF9F5;padding:0 60px 0 24px;font-family:inherit;font-size:32px;font-weight:900;color:var(--ink);letter-spacing:.01em;outline:none;transition:border-color .18s, box-shadow .18s, background .18s}
 .name-input::placeholder{color:#C9B2A4;font-weight:700}
 .name-input:focus{border-color:#FF8A6F;background:#fff;box-shadow:0 0 0 5px rgba(255,138,111,.16)}
-.clear-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:#FFECE2;color:#D98065;font-size:22px;line-height:1;display:none;place-items:center;cursor:pointer}
+.clear-btn{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:46px;height:46px;border:0;border-radius:50%;background:#FFECE2;color:#D98065;font-size:22px;line-height:1;display:none;place-items:center;cursor:pointer}
 .clear-btn.show{display:grid}
 .help{margin:8px 2px 0;font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
 .error{margin:8px 2px 0;font-size:13.5px;font-weight:800;color:#E2412B;display:flex;align-items:flex-start;gap:6px;line-height:1.5}
 .error::before{content:"!";flex:none;width:18px;height:18px;border-radius:50%;background:#FF5F52;color:#fff;font-size:11px;font-weight:900;display:grid;place-items:center;margin-top:2px;line-height:1}
-.btn-primary{width:100%;height:64px;margin-top:14px;border:0;border-radius:999px;background:linear-gradient(92deg,#FF6F61 0%,#FF8C55 52%,#FFB347 100%);color:#fff;font-family:inherit;font-size:20px;font-weight:900;letter-spacing:-.01em;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;box-shadow:0 12px 26px rgba(255,120,90,.36);transition:transform .12s, box-shadow .18s, filter .18s}
+.btn-primary{width:100%;height:84px;margin-top:14px;border:0;border-radius:999px;background:linear-gradient(92deg,#FF6F61 0%,#FF8C55 52%,#FFB347 100%);color:#fff;font-family:inherit;font-size:28px;font-weight:900;letter-spacing:-.01em;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;box-shadow:0 12px 26px rgba(255,120,90,.36);transition:transform .12s, box-shadow .18s, filter .18s}
 .btn-primary:hover{filter:brightness(1.04)}
 .btn-primary:active{transform:translateY(1px) scale(.995)}
 .btn-primary:disabled{filter:saturate(.6) opacity(.7);cursor:default}
@@ -85,7 +86,7 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 40
 
 /* fold (stroke details) */
 .fold{margin-top:16px;border-top:1px dashed #FFD9C7;padding-top:12px}
-.fold>summary, .detail>summary{cursor:pointer;list-style:none;font-size:13.5px;font-weight:800;color:#B07B63;display:flex;align-items:center;gap:6px;line-height:1.5}
+.fold>summary, .detail>summary{cursor:pointer;list-style:none;font-size:14.5px;font-weight:800;color:#B07B63;display:flex;align-items:center;gap:6px;line-height:1.5}
 .fold>summary::-webkit-details-marker, .detail>summary::-webkit-details-marker{display:none}
 .fold>summary::before, .detail>summary::before{content:"▸";display:inline-block;color:#FF9A6A;font-size:12px;transition:transform .2s}
 .fold[open]>summary::before, .detail[open]>summary::before{transform:rotate(90deg)}
@@ -129,7 +130,9 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 40
 .six-score em{font-size:12px;font-style:normal;font-weight:800;color:var(--muted)}
 
 .actions{margin-top:16px;display:flex;flex-direction:column;gap:10px}
-.btn-again{margin-top:0;height:58px;font-size:18px}
+.btn-again{margin-top:0;height:60px;font-size:19px;padding:0 10px;white-space:nowrap}
+.btn-primary{overflow:hidden}
+html[lang="ja"] .btn-again{font-size:16px}
 .act-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .btn-soft{height:50px;border:1.5px solid #FFD3BF;border-radius:16px;background:#FFF8F3;color:#B0603F;font-family:inherit;font-size:14.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:5px}
 .btn-soft:hover{background:#FFEFE4}
@@ -161,7 +164,8 @@ main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 40
 .dt-hint{margin:4px 2px 0;font-size:12.5px;font-weight:700;color:#8A5B44;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
 
 /* notice & footer */
-.notice{margin:18px 4px 0;text-align:center;font-size:12.5px;font-weight:800;color:#9C7A66;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.notice{margin:16px 4px 22px;text-align:center;font-size:13px;font-weight:800;color:#A98A78;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.view.form-view{padding:18px 16px 16px}
 .site-footer{position:relative;z-index:1;text-align:center;padding:14px 18px 30px;color:var(--muted)}
 .footer-privacy{margin:0 auto;max-width:560px;font-size:11.5px;font-weight:700;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
 .footer-mark{margin:8px 0 0;font-size:10.5px;letter-spacing:.18em;font-weight:800;color:#CDB3A3}
@@ -199,35 +203,21 @@ html[lang="ja"] .hero-chip, html[lang="ja"] .res-warm, html[lang="ja"] .name-inp
 </header>
 <main>
   <section class="hero" id="heroSec">
-    <p class="hero-chip" id="heroChip">생년월일 필요 없음 · 사주풀이 아님</p>
-    <h1 id="heroTitle">내 이름으로<br><span class="gr">사랑·대박</span> 체크</h1>
-    <p class="hero-lead" id="heroLead">이름만 넣으면 끝! 생년월일은 필요 없어요.</p>
+    <p class="hero-chip" id="heroChip">사주풀이 아닙니다!</p>
+    <h1 id="heroTitle"><span>이름만 넣어서</span><span class="gr">바로 체크!</span></h1>
   </section>
 
   <div class="stage" id="cardStage">
-    <section class="card view" id="viewForm" aria-labelledby="heroTitle">
+    <section class="card view form-view" id="viewForm" aria-labelledby="heroTitle">
       <form id="nameForm" novalidate autocomplete="off">
         <label class="sr-only" for="nameInput" id="nameLabel">이름</label>
         <div class="input-wrap">
-          <input class="name-input" id="nameInput" name="name" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="16" placeholder="예: 모지율" aria-describedby="nameHelp nameError">
+          <input class="name-input" id="nameInput" name="name" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="16" placeholder="이름 입력" aria-describedby="nameError">
           <button type="button" class="clear-btn" id="clearBtn" aria-label="입력 지우기">×</button>
         </div>
-        <p class="help" id="nameHelp">한글 1~5자 (공백 제외)</p>
         <p class="error" id="nameError" role="alert" hidden></p>
-        <button type="submit" class="btn-primary" id="submitBtn"><span class="btn-ico" aria-hidden="true">✦</span><span id="submitLabel">내 사랑·대박 체크하기</span></button>
+        <button type="submit" class="btn-primary" id="submitBtn"><span class="btn-ico" aria-hidden="true">✦</span><span id="submitLabel">체크하기</span></button>
       </form>
-      <p class="samples" id="sampleRow" aria-label="예시 이름"></p>
-      <details class="fold" id="strokeFold">
-        <summary id="foldLabel">한자·획수 직접 넣기 (선택)</summary>
-        <div class="fold-body">
-          <label class="fold-label" for="strokeInput" id="strokeLabel">한자·획수</label>
-          <input class="stroke-input" id="strokeInput" name="strokes" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="예: 牟 6, 智 12, 律 9" aria-describedby="strokeHelp strokeNote">
-          <p class="help" id="strokeHelp">비워 두면 대표 인명 한자로 자동으로 계산해요.</p>
-          <p class="field-note" id="strokeNote" role="status" hidden></p>
-          <div class="hanja-picker" id="hanjaPicker" hidden></div>
-          <p class="stroke-preview" id="strokePreview" hidden></p>
-        </div>
-      </details>
     </section>
 
     <section class="card view result" id="viewResult" hidden aria-live="polite">
@@ -248,17 +238,21 @@ html[lang="ja"] .hero-chip, html[lang="ja"] .res-warm, html[lang="ja"] .name-inp
       </div>
       <details class="detail" id="detailFold">
         <summary id="detailSummary">상세 이름풀이(4격·81수리) 자세히 보기</summary>
+        <div class="fold-body">
+          <label class="fold-label" for="strokeInput" id="strokeLabel">한자·획수 (선택)</label>
+          <input class="stroke-input" id="strokeInput" name="strokes" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60" placeholder="예: 牟 6, 智 12, 12 9" aria-describedby="strokeHelp strokeNote">
+          <p class="help" id="strokeHelp">비워 두면 대표 인명 한자로 자동으로 계산해요.</p>
+          <p class="field-note" id="strokeNote" role="status" hidden></p>
+          <div class="hanja-picker" id="hanjaPicker" hidden></div>
+          <p class="stroke-preview" id="strokePreview" hidden></p>
+        </div>
         <div class="detail-body" id="detailBody"></div>
       </details>
     </section>
   </div>
 
-  <p class="notice" id="noticeLine">생년월일 필요 없음 · 사주풀이 아님 · 재미로 보는 새해 덕담 이름 체크</p>
+  <p class="notice" id="noticeLine">생년월일 입력 없음 · 재미로 보는 이름 체크</p>
 </main>
-<footer class="site-footer">
-  <p class="footer-privacy" id="footerPrivacy">입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 계산돼요.</p>
-  <p class="footer-mark">2027 · NAME CHECK</p>
-</footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <canvas id="cardCanvas" width="1080" height="1920" hidden aria-hidden="true"></canvas>
 <noscript><p style="text-align:center;padding:20px">이 이름 체크는 자바스크립트가 켜져 있어야 동작합니다.</p></noscript>
@@ -632,23 +626,20 @@ const BIG_ICON={
 const I18N = {
   kr: {
     htmlLang:'ko',
-    title:'사랑·대박 이름 체크 | 생년월일 없이 이름만',
-    desc:'생년월일 필요 없음 · 사주풀이 아님. 이름만 넣으면 그 자리에서 6대 대박 지수(건강·사랑·기쁨·돈주머니·행복·웃다가 지쳐 잠들 대박)를 확인하는 무료 이름 체크.',
+    title:'사랑·대박 이름 체크 | 이름만 넣어서 바로 체크',
+    desc:'사주풀이 아닙니다! 이름만 넣으면 그 자리에서 6대 대박 지수(건강·사랑·기쁨·돈주머니·행복·웃다가 지쳐 잠들 대박)를 확인하는 무료 이름 체크. 생년월일 입력 없음.',
     brand:'사랑·대박 이름 체크',
     langAria:'언어 선택',
-    heroChip:'생년월일 필요 없음 · 사주풀이 아님',
-    heroTitle1:'내 이름으로', heroTitle2:'사랑·대박 체크',
-    heroLead:'이름만 넣으면 끝! 생년월일은 필요 없어요.',
-    nameLabel:'이름', namePh:'예: 모지율', clearAria:'입력 지우기',
-    nameHelp:'한글 1~5자 (공백 제외)',
-    submit:'내 사랑·대박 체크하기',
+    heroChip:'사주풀이 아닙니다!',
+    heroTitle1:'이름만 넣어서', heroTitle2:'바로 체크!',
+    nameLabel:'이름', namePh:'이름 입력', clearAria:'입력 지우기',
+    submit:'체크하기',
     errEmpty:'이름을 입력해 주세요.',
     errInvalid:'한글 이름 1~5자로 입력해 주세요. (예: 박전석)',
     errLong:'이름은 5자까지 체크할 수 있어요.',
     samplesLabel:'예시:',
     samples:['모지율','박전석','김민수','이영숙'],
-    foldLabel:'한자·획수 직접 넣기 (선택)',
-    strokeLabel:'한자·획수', strokePh:'예: 牟 6, 智 12, 律 9',
+    strokeLabel:'한자·획수 (선택)', strokePh:'예: 牟 6, 智 12, 律 9',
     strokeHelp:'비워 두면 대표 인명 한자로 자동으로 계산해요. 아는 한자나 획수를 넣으면 상세 4격이 더 정확해져요.',
     strokePickHint:'자주 쓰는 인명 한자로 고르기',
     strokePreviewInput:'직접 입력', strokePreviewAuto:'대표 한자 자동 추정',
@@ -671,8 +662,8 @@ const I18N = {
       {k:'happy', name:'행복 대박', glyph:'행', phrases:['하루가 포근하고 따뜻해요','행복이 차올라요','미소가 번지는 한 해']},
       {k:'sleep', name:'웃다가 지쳐 잠들 대박!', glyph:'웃', phrases:['웃다 지쳐 스르르 쿨쿨','배꼽 잡고 자는 잠!','꿈에도 웃음이 만발']}
     ],
-    again:'다시 다른 이름 체크하기',
-    save:'결과 카드 저장', share:'공유하기',
+    again:'다른 친구 이름 체크하기',
+    save:'결과 카드 저장', share:'친구에게 보내기',
     toastSaved:'결과 카드를 저장했어요.', toastShared:'공유 창을 열었어요.', toastCopied:'결과 링크를 복사했어요.',
     toastCopyFail:'링크를 복사하지 못했어요. 주소창의 주소를 복사해 주세요.', toastSaveFail:'카드를 저장하지 못했어요. 다시 시도해 주세요.',
     detailSummary:'상세 이름풀이(4격·81수리) 자세히 보기',
@@ -680,34 +671,32 @@ const I18N = {
     suriUnit:'획',
     suriNote:'전통 성명학 81수리는 학파나 한자 획수 기준에 따라 차이가 있으니 재미와 참고로 보세요. 사주풀이가 아닙니다.',
     suriFormula:'원격=이름1+이름2(외자 이름+1) · 형격=성+이름1 · 이격=성+이름2(외자 성+1) · 정격=성+이름1+이름2. 81을 넘으면 80을 뺀 수리로 봅니다.',
-    notice:'생년월일 필요 없음 · 사주풀이 아님 · 재미로 보는 새해 덕담 이름 체크',
+    notice:'생년월일 입력 없음 · 사주·점·미신 아님 · 100% 무료 · 따뜻한 새해 덕담',
     privacy:'입력한 이름은 서버로 전송되지 않고 이 브라우저 안에서만 계산돼요.',
     shareTitle:(n)=>`${n} · 사랑·대박 이름 체크`,
-    shareText:(n)=>`${n} 이름으로 본 2027 사랑·대박 지수! 너도 확인해 봐`,
+    shareText:(n)=>`${n} 이름으로 본 2027 사랑·대박 지수! 내 이름 말고도 사랑하는 친구·가족 이름 넣어서 선물로 보내 보세요`,
+    cardBadge:'사주풀이 아닙니다!',
     cardWarm1:'당신은 사랑 받기 위해',
     cardWarm2:'태어난 사람이에요',
     cardAvg:(avg)=>`6대 대박 지수 평균 ${avg}점!`,
-    cardNotice:'생년월일 필요 없음 · 사주풀이 아님 · 재미로 보는 새해 덕담 이름 체크'
+    cardNotice:'생년월일 입력 없음 · 사주·점·미신 아님 · 100% 무료 · 따뜻한 새해 덕담'
   },
   jp: {
     htmlLang:'ja',
-    title:'愛と大福の名前チェック｜生年月日不要・名前だけ',
-    desc:'生年月日不要・四柱推命ではありません。名前を入れるだけで、その場で6大ラッキー指数（健康・恋愛・喜び・お財布・幸せ・笑いすぎて眠る）をチェックできる無料名前診断。',
+    title:'愛と大福の名前チェック｜名前だけ入れてすぐチェック',
+    desc:'四柱推命ではありません！名前を入れるだけで、その場で6大ラッキー指数（健康・恋愛・喜び・お財布・幸せ・笑いすぎて眠る）をチェックできる無料名前チェック。生年月日入力なし。',
     brand:'愛と大福の名前チェック',
     langAria:'言語選択',
-    heroChip:'生年月日不要・四柱推命ではありません',
-    heroTitle1:'名前だけで', heroTitle2:'愛と大福チェック',
-    heroLead:'名前を入れるだけ。生年月日は要りません。',
-    nameLabel:'名前', namePh:'例：佐藤陽子', clearAria:'入力を消す',
-    nameHelp:'ひらがな・カタカナ・漢字 1〜8文字（空白を除く）',
-    submit:'愛と大福をチェック！',
+    heroChip:'四柱推命ではありません！',
+    heroTitle1:'名前だけ入れて', heroTitle2:'すぐチェック！',
+    nameLabel:'名前', namePh:'名前を入力', clearAria:'入力を消す',
+    submit:'チェック！',
     errEmpty:'名前を入力してください。',
     errInvalid:'ひらがな・カタカナ・漢字で1〜8文字入力してください。（例：佐藤陽子）',
     errLong:'名前は8文字までチェックできます。',
     samplesLabel:'例：',
     samples:['佐藤陽子','さくら','高橋美咲'],
-    foldLabel:'漢字・画数を入力（任意）',
-    strokeLabel:'漢字・画数', strokePh:'例：7 18 12 3',
+    strokeLabel:'漢字・画数（任意）', strokePh:'例：7 18 12 3',
     strokeHelp:'空欄なら漢字の画数（Unicode Unihan 基準）で自動計算します。かなの名前は画数を入力してください。',
     strokePickHint:'よく使う名前の漢字',
     strokePreviewInput:'入力した画数', strokePreviewAuto:'漢字の画数から自動計算',
@@ -730,8 +719,8 @@ const I18N = {
       {k:'happy', name:'幸せ大吉', glyph:'幸', phrases:['ふんわり温かい毎日','幸せがじんわりあふれる','笑顔が広がる一年']},
       {k:'sleep', name:'笑いすぎて眠る大吉', glyph:'笑', phrases:['笑いすぎてすやすや','おなか抱えて眠る夜','夢の中でもにっこり']}
     ],
-    again:'別の名前でもう一度チェック',
-    save:'結果カードを保存', share:'シェアする',
+    again:'別の友達の名前もチェック',
+    save:'結果カードを保存', share:'友達に送る',
     toastSaved:'結果カードを保存しました。', toastShared:'シェア画面を開きました。', toastCopied:'結果リンクをコピーしました。',
     toastCopyFail:'リンクをコピーできませんでした。アドレスバーのURLをコピーしてください。', toastSaveFail:'カードを保存できませんでした。もう一度お試しください。',
     detailSummary:'詳しい名前診断（五格・81数理）を見る',
@@ -739,14 +728,15 @@ const I18N = {
     suriUnit:'画',
     suriNote:'伝統的な姓名判断は学派や漢字の画数基準によって違いがあります。楽しみと参考までにご覧ください。四柱推命ではありません。',
     suriFormula:'天格＝姓の画数、人格＝姓＋名の1字目、地格＝名の画数（一字名は＋1）、外格＝総格−人格＋1、総格＝全体の画数。81を超える数は80を引いて数理を見ます。',
-    notice:'生年月日不要・四柱推命ではありません・新年の楽しい参考名前チェック',
+    notice:'生年月日入力なし・占い・四柱推命ではありません・完全無料・新年の応援メッセージ',
     privacy:'入力した名前はサーバーに送信されず、このブラウザの中だけで計算されます。',
     shareTitle:(n)=>`${n}・愛と大福の名前チェック`,
-    shareText:(n)=>`${n}さんの名前で見る2027年の愛と大福指数！`,
+    shareText:(n)=>`${n}さんの名前で見る2027年の愛と大福指数！大切な家族や友達の名前も入れて送ってあげよう！`,
+    cardBadge:'四柱推命ではありません！',
     cardWarm1:'あなたは愛されるために',
     cardWarm2:'生まれた人です',
     cardAvg:(avg)=>`6大ラッキー指数 平均 ${avg}点！`,
-    cardNotice:'生年月日不要・四柱推命ではありません・新年の楽しい参考チェック',
+    cardNotice:'生年月日入力なし・占いではありません・完全無料',
     flowStage:{chi:'初年運',jin:'中年運',gai:'晩年運',sou:'総運'}
   }
 };
@@ -755,7 +745,7 @@ const I18N = {
 const state={lang:'kr', view:'form', result:null, busy:false};
 const $=id=>document.getElementById(id);
 const el={};
-['brandName','langSwitch','heroChip','heroTitle','heroLead','viewForm','viewResult','nameForm','nameInput','clearBtn','nameLabel','nameHelp','nameError','submitBtn','submitLabel','sampleRow','strokeFold','foldLabel','strokeInput','strokeLabel','strokeHelp','strokeNote','hanjaPicker','strokePreview','resChip','resultWarm','resultName','nameDeco','avgLine','sixTitle','sixGrid','btnAgain','againLabel','btnSave','saveLabel','btnShare','shareLabel','detailFold','detailSummary','detailBody','noticeLine','footerPrivacy','toast','cardCanvas'].forEach(k=>{ el[k]=$(k); });
+['brandName','langSwitch','heroChip','heroTitle','viewForm','viewResult','nameForm','nameInput','clearBtn','nameLabel','nameError','submitBtn','submitLabel','strokeInput','strokeLabel','strokeHelp','strokeNote','hanjaPicker','strokePreview','resChip','resultWarm','resultName','nameDeco','avgLine','sixTitle','sixGrid','btnAgain','againLabel','btnSave','saveLabel','btnShare','shareLabel','detailFold','detailSummary','detailBody','noticeLine','toast','cardCanvas'].forEach(k=>{ el[k]=$(k); });
 const MQ_REDUCED=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
 /* ---------- 검증 ---------- */
@@ -859,9 +849,7 @@ function fillResult(res){
   el.shareLabel.textContent=t.share;
   el.detailSummary.textContent=t.detailSummary;
   el.detailBody.innerHTML=renderDetail(res, t);
-  el.detailFold.open=false;
   el.noticeLine.textContent=t.notice;
-  el.footerPrivacy.textContent=t.privacy;
   paintBars();
 }
 function paintBars(){
@@ -892,6 +880,7 @@ function startResult(name, opts){
   const res=analyze(name, lang);
   res.suri=buildSuri(name, lang, el.strokeInput.value);
   state.result=res;
+  if(!opts.instant && !opts.silent) el.detailFold.open=false;
   fillResult(res);
   if(!opts.silent){ try{ history.replaceState(null,'', buildShareUrl(lang, name, el.strokeInput.value)); }catch(e){} }
   if(opts.instant){ // 언어 전환 등: 애니메이션 없이 즉시
@@ -905,7 +894,7 @@ function startResult(name, opts){
 function backToForm(){
   hideResult();
   state.lastQuery=null;
-  if(el.strokeFold) el.strokeFold.open=false;
+  el.detailFold.open=false;
   switchView('form');
   el.nameInput.value=''; el.strokeInput.value=''; hideError(); updateClearBtn();
   try{ updateStrokeAssist(); }catch(e){}
@@ -924,29 +913,22 @@ function applyLang(lang, opts){
   el.brandName.textContent=t.brand;
   el.langSwitch.setAttribute('aria-label', t.langAria);
   el.heroChip.textContent=t.heroChip;
-  el.heroTitle.innerHTML=esc(t.heroTitle1)+'<br><span class="gr">'+esc(t.heroTitle2)+'</span>';
-  el.heroLead.textContent=t.heroLead;
+  el.heroTitle.innerHTML='<span>'+esc(t.heroTitle1)+'</span><span class="gr">'+esc(t.heroTitle2)+'</span>';
   el.nameLabel.textContent=t.nameLabel;
   el.nameInput.placeholder=t.namePh;
   el.nameInput.setAttribute('aria-label', t.nameLabel);
   el.clearBtn.setAttribute('aria-label', t.clearAria);
-  el.nameHelp.textContent=t.nameHelp;
   el.submitLabel.textContent=t.submit;
-  el.foldLabel.textContent=t.foldLabel;
   el.strokeLabel.textContent=t.strokeLabel;
   el.strokeInput.placeholder=t.strokePh;
   el.strokeInput.setAttribute('aria-label', t.strokeLabel);
   el.strokeHelp.textContent=t.strokeHelp;
   el.noticeLine.textContent=t.notice;
-  el.footerPrivacy.textContent=t.privacy;
   el.langSwitch.querySelectorAll('.lang-btn').forEach(b=>{
     const on=b.dataset.lang===lang;
     b.classList.toggle('is-active', on);
     b.setAttribute('aria-pressed', on?'true':'false');
   });
-  // 예시 칩
-  el.sampleRow.innerHTML='<span class="samples-label">'+esc(t.samplesLabel)+'</span>'+t.samples.map(n=>`<button type="button" class="chip" data-name="${esc(n)}">${esc(n)}</button>`).join('');
-  el.sampleRow.setAttribute('aria-label', t.samplesLabel);
   // 토스트 초기화
   if(el.toast){ el.toast.classList.remove('show'); el.toast.textContent=''; clearTimeout(toastTimer); }
   hideError();
@@ -1030,13 +1012,6 @@ el.nameForm.addEventListener('submit', e=>{
 });
 el.nameInput.addEventListener('input', ()=>{ updateClearBtn(); if(!el.nameError.hidden) hideError(); updateStrokeAssist(); });
 el.clearBtn.addEventListener('click', ()=>{ el.nameInput.value=''; el.strokeInput.value=''; updateClearBtn(); hideError(); updateStrokeAssist(); el.nameInput.focus(); });
-el.sampleRow.addEventListener('click', e=>{
-  const b=e.target.closest('.chip'); if(!b) return;
-  el.nameInput.value=b.dataset.name;
-  el.strokeInput.value='';
-  updateClearBtn(); hideError(); updateStrokeAssist();
-  startResult(b.dataset.name, {});
-});
 el.btnAgain.addEventListener('click', backToForm);
 el.langSwitch.addEventListener('click', e=>{
   const b=e.target.closest('.lang-btn'); if(!b||b.dataset.lang===state.lang) return;
@@ -1167,18 +1142,18 @@ function drawCard(res){
   ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
   function blob(x,y,r,c){ const rg=ctx.createRadialGradient(x,y,0,x,y,r); rg.addColorStop(0,c); rg.addColorStop(1,'rgba(255,255,255,0)'); ctx.fillStyle=rg; ctx.beginPath(); ctx.arc(x,y,r,0,Math.PI*2); ctx.fill(); }
   blob(110,150,420,'rgba(255,170,150,.50)'); blob(980,360,360,'rgba(255,214,120,.50)'); blob(930,1740,460,'rgba(255,180,200,.45)'); blob(90,1540,360,'rgba(255,214,140,.45)');
-  // top pill
-  ctx.fillStyle='#FF6F61'; drawRoundRect(ctx,270,96,540,76,38); ctx.fill();
-  ctx.fillStyle='#fff'; ctx.font=`800 34px ${SANS}`; ctx.textAlign='center'; ctx.fillText(t.brand, 540, 146);
+  // top badge: 사주풀이 아닙니다! / 四柱推命ではありません！
+  ctx.fillStyle='#FF6F61'; drawRoundRect(ctx,240,84,600,86,43); ctx.fill();
+  ctx.fillStyle='#fff'; ctx.font=`900 42px ${SANS}`; ctx.textAlign='center'; ctx.fillText(t.cardBadge, 540, 143);
   // warm lines
-  ctx.fillStyle='#6B5448'; ctx.font=`800 46px ${SANS}`;
+  ctx.fillStyle='#6B5448'; ctx.font=`800 44px ${SANS}`;
   ctx.fillText(t.cardWarm1, 540, 268);
-  ctx.fillText(t.cardWarm2, 540, 330);
+  ctx.fillText(t.cardWarm2, 540, 326);
   // name
-  const nameSize=fitText(ctx, res.name, 900, 900, 168, SANS, 70);
+  const nameSize=fitText(ctx, res.name, 900, 900, 160, SANS, 68);
   ctx.fillStyle='#3B2A24'; ctx.font=`900 ${nameSize}px ${SANS}`;
-  ctx.fillText(res.name, 540, 330+nameSize*0.72+38);
-  let y=330+nameSize*0.72+38+42;
+  ctx.fillText(res.name, 540, 326+nameSize*0.72+34);
+  let y=326+nameSize*0.72+34+40;
   // avg
   ctx.fillStyle='#C46A2B'; ctx.font=`900 44px ${SANS}`;
   ctx.fillText(t.cardAvg(sc.avg), 540, y+20);
